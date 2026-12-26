@@ -1,0 +1,445 @@
+<?xml version='1.0' encoding='utf-8'?><WarGearXML><board boardid="9425" boardname="January 6, 2021" version_major="0" version_minor="1" min_players="0" max_players="0" available_players="2,3,4,5,6,7,8,9,10,11,12,13,14,15,16" designer="b12085ba5f6028d6a90a2468ef14cf64" description="0" blocked_colors="0" price="0" boardstatus="Dev" rating_average="0" rating_bayesian="0" num_ratings="0" favorites="0" hides="0" image_extension="png" image_version="3" card_version="0" board_version="26" fill_extension="png" fog_extension="png" neutral_extension="0" fill_mode="Fill Mode" layers="Dual Layer" fog_image="Custom" gameplay_type="Turn Based" createstamp="1624339825" submitstamp="0" betastamp="0" livestamp="0" updatestamp="0" gamecount="0" panel_x="0" panel_y="0" panel_width="0" panel_height="0" promoter="0" player_border="On" player_bgtransparency="Transparent" player_bgcolor="0" player_type="Default" flags="0" last_host="0" imageversion="0" cardversion="0" attack_border_display="Arrows" fortify_border_display="Arrows" scenario_name="0" scenario_boardid="0" scenario_flags="0" restricted="0" board_width="1000" board_height="800" tags="0" difficulty="0" neutral_color="0" win_conditions="0" medal="0" board_admin="1" panel_enable="1" /><territories><territory id="2685772" tid="111" boardid="9425" name="Hirshorn Sculpture Garden" xpos="489" ypos="731" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685771" tid="112" boardid="9425" name="US EPA Office of General Counsel" xpos="337" ypos="582" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685770" tid="101" boardid="9425" name="National Children's Museum" xpos="284" ypos="575" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685769" tid="102" boardid="9425" name="Canada OAS" xpos="602" ypos="618" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685768" tid="103" boardid="9425" name="DC Police Dept." xpos="665" ypos="578" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685766" tid="105" boardid="9425" name="DC Court of Appeals" xpos="638" ypos="529" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685767" tid="104" boardid="9425" name="DC Attorney General" xpos="682" ypos="531" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685765" tid="106" boardid="9425" name="SEC" xpos="583" ypos="535" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685764" tid="110" boardid="9425" name="Hirshorn Museum" xpos="488" ypos="775" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685763" tid="107" boardid="9425" name="DOJ Civil Rights Division" xpos="546" ypos="535" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685762" tid="108" boardid="9425" name="Goldman Sachs &amp; Co" xpos="753" ypos="626" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685761" tid="100" boardid="9425" name="Parking" xpos="77" ypos="598" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685760" tid="99" boardid="9425" name="Original Patentees of DC" xpos="202" ypos="591" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685759" tid="98" boardid="9425" name="Ellipse Visitor Pavilion" xpos="175" ypos="552" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685758" tid="97" boardid="9425" name="1st Infantry Monument" xpos="100" ypos="552" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685757" tid="96" boardid="9425" name="Restrooms" xpos="242" ypos="730" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685756" tid="95" boardid="9425" name="Capital Bikeshare" xpos="238" ypos="776" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685755" tid="94" boardid="9425" name="Natl Musm of the American Indian" xpos="658" ypos="779" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685754" tid="93" boardid="9425" name="Natl Gallery of Art - East" xpos="661" ypos="678" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685753" tid="92" boardid="9425" name="West Mall" xpos="305" ypos="730" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685751" tid="90" boardid="9425" name="East Mall" xpos="574" ypos="727" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685752" tid="91" boardid="9425" name="Center Mall" xpos="441" ypos="726" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685750" tid="89" boardid="9425" name="South Lawn" xpos="850" ypos="785" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685748" tid="87" boardid="9425" name="3rd St. Tunnel" xpos="745" ypos="668" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685749" tid="88" boardid="9425" name="Bus Stop" xpos="679" ypos="656" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685747" tid="86" boardid="9425" name="West Wing Cafe" xpos="787" ypos="586" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685746" tid="85" boardid="9425" name="Robert A. Taft Memorial" xpos="796" ypos="628" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685745" tid="84" boardid="9425" name="DC Attorney General" xpos="713" ypos="533" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685744" tid="83" boardid="9425" name="DC Labor Dept" xpos="600" ypos="576" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685743" tid="82" boardid="9425" name="US District Court" xpos="645" ypos="624" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685740" tid="79" boardid="9425" name="Natl Council of Negro Women" xpos="549" ypos="599" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685739" tid="78" boardid="9425" name="Federal Trade Commission" xpos="540" ypos="632" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685738" tid="77" boardid="9425" name="8th St NW" xpos="486" ypos="533" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685736" tid="75" boardid="9425" name="National Archives" xpos="487" ypos="625" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685711" tid="50" boardid="9425" name="Natl Gallery of Art" xpos="576" ypos="672" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685712" tid="51" boardid="9425" name="Natl Galry Art - Sculpture Gardn" xpos="491" ypos="674" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685735" tid="74" boardid="9425" name="IRS Criminal Investigation" xpos="383" ypos="611" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685734" tid="73" boardid="9425" name="US Department of Justice" xpos="433" ypos="617" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685704" tid="43" boardid="9425" name="Capitol Green" xpos="798" ypos="725" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685705" tid="44" boardid="9425" name="Lower Senate Park" xpos="850" ypos="600" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685706" tid="45" boardid="9425" name="Russell Senate Office Building" xpos="912" ypos="619" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685702" tid="41" boardid="9425" name="Northeast Dr." xpos="906" ypos="673" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685701" tid="40" boardid="9425" name="House Triangle" xpos="905" ypos="773" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685697" tid="36" boardid="9425" name="Peace Monument" xpos="794" ypos="680" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685698" tid="37" boardid="9425" name="Garfield Monument" xpos="791" ypos="763" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685699" tid="38" boardid="9425" name="Union Square" xpos="662" ypos="730" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685700" tid="39" boardid="9425" name="Ulysses S. Grant Memorial" xpos="747" ypos="727" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685677" tid="16" boardid="9425" name="S-207" xpos="714" ypos="211" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685678" tid="17" boardid="9425" name="Senate Hall" xpos="712" ypos="167" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685679" tid="18" boardid="9425" name="Old Senate Chamber" xpos="639" ypos="196" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685680" tid="19" boardid="9425" name="Small Senate Rotunda" xpos="585" ypos="166" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685681" tid="20" boardid="9425" name="House's Private Offices" xpos="428" ypos="50" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685682" tid="21" boardid="9425" name="Senate's Private Office" xpos="562" ypos="53" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685683" tid="22" boardid="9425" name="Speaker's office" xpos="359" ypos="262" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685684" tid="23" boardid="9425" name="Foreign Affairs" xpos="429" ypos="153" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685685" tid="24" boardid="9425" name="West Offices" xpos="498" ypos="50" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685686" tid="25" boardid="9425" name="Rotunda Offices" xpos="495" ypos="97" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685687" tid="26" boardid="9425" name="Entryway" xpos="499" ypos="244" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685688" tid="27" boardid="9425" name="East Offices" xpos="628" ypos="255" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685689" tid="28" boardid="9425" name="More offices" xpos="634" ypos="129" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685690" tid="29" boardid="9425" name="H-235" xpos="431" ypos="219" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685691" tid="30" boardid="9425" name="S-229" xpos="558" ypos="207" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685692" tid="31" boardid="9425" name="Stairs" xpos="569" ypos="133" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685693" tid="32" boardid="9425" name="S-227" xpos="669" ypos="168" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685694" tid="33" boardid="9425" name="H-238" xpos="384" ypos="230" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685668" tid="6" boardid="9425" name="Vice President's Office" xpos="852" ypos="267" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685669" tid="5" boardid="9425" name="Marble Room" xpos="874" ypos="133" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685670" tid="4" boardid="9425" name="Senate West Offices" xpos="800" ypos="75" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685671" tid="3" boardid="9425" name="Senate Hallway" xpos="768" ypos="176" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685672" tid="2" boardid="9425" name="Great Rotunda" xpos="499" ypos="171" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685732" tid="71" boardid="9425" name="Horinko Group" xpos="398" ypos="538" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685731" tid="70" boardid="9425" name="Morgan, Lewis &amp; Bockius LLP" xpos="369" ypos="537" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685730" tid="69" boardid="9425" name="Hudson Institute" xpos="338" ypos="529" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685729" tid="68" boardid="9425" name="US Treasury Dept" xpos="199" ypos="475" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685728" tid="67" boardid="9425" name="Eisenhower Office Bldg" xpos="87" ypos="472" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685727" tid="66" boardid="9425" name="The White House" xpos="143" ypos="454" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="7" unit_placement="Enabled" />
+<territory id="2685726" tid="65" boardid="9425" name="White House South Lawn" xpos="142" ypos="488" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685724" tid="63" boardid="9425" name="Pershing Park" xpos="239" ypos="521" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685725" tid="64" boardid="9425" name="The President's Park" xpos="135" ypos="523" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685723" tid="62" boardid="9425" name="Freedom Plaza" xpos="286" ypos="524" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685722" tid="61" boardid="9425" name="US Env Protect Agency" xpos="310" ypos="631" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685721" tid="60" boardid="9425" name="US Dept of Commerce" xpos="238" ypos="580" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685719" tid="58" boardid="9425" name="The Ellipse" xpos="139" ypos="590" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685720" tid="59" boardid="9425" name="Haupt Fountains" xpos="173" ypos="639" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685716" tid="55" boardid="9425" name="Smithsonian Castle" xpos="417" ypos="771" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685717" tid="56" boardid="9425" name="Natl Mus of African American H&amp;C" xpos="237" ypos="674" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685718" tid="57" boardid="9425" name="Washington Monument" xpos="169" ypos="731" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685715" tid="54" boardid="9425" name="Us Dept Agriculture" xpos="308" ypos="781" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685714" tid="53" boardid="9425" name="Smith Nat Msm of American Histry" xpos="313" ypos="674" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685713" tid="52" boardid="9425" name="Smith Natl Museum of Nat History" xpos="417" ypos="675" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685710" tid="49" boardid="9425" name="Smith Natl Air &amp; Space Museum" xpos="569" ypos="779" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685709" tid="48" boardid="9425" name="US Botanic Garden" xpos="746" ypos="779" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685708" tid="47" boardid="9425" name="Frances Perkins Building" xpos="715" ypos="583" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685707" tid="46" boardid="9425" name="Natl Japanese American Memorial" xpos="816" ypos="572" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685733" tid="72" boardid="9425" name="FBI" xpos="438" ypos="546" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685703" tid="42" boardid="9425" name="U.S. Capitol Cafe" xpos="901" ypos="724" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685696" tid="35" boardid="9425" name="Summerhouse" xpos="851" ypos="666" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685695" tid="34" boardid="9425" name="H-226" xpos="392" ypos="126" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685676" tid="15" boardid="9425" name="South Hall" xpos="282" ypos="171" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685675" tid="14" boardid="9425" name="H-207" xpos="274" ypos="207" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685674" tid="0" boardid="9425" name="Senate" xpos="812" ypos="169" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="7" unit_placement="Enabled" />
+<territory id="2685673" tid="1" boardid="9425" name="House of Representatives" xpos="179" ypos="166" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="7" unit_placement="Enabled" />
+<territory id="2685667" tid="7" boardid="9425" name="Senate South East Offices" xpos="777" ypos="263" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685666" tid="8" boardid="9425" name="House Hallway" xpos="180" ypos="92" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="2" unit_placement="Enabled" />
+<territory id="2685665" tid="9" boardid="9425" name="House West Offices" xpos="166" ypos="58" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685664" tid="10" boardid="9425" name="Ways and Means Committee" xpos="240" ypos="208" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685663" tid="11" boardid="9425" name="House South Offices" xpos="117" ypos="171" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685662" tid="12" boardid="9425" name="Speaker's Formal Office" xpos="167" ypos="279" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="3" unit_placement="Enabled" />
+<territory id="2685661" tid="13" boardid="9425" name="National Statuary Hall" xpos="354" ypos="168" max_units="0" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685741" tid="80" boardid="9425" name="US Court of Appeals for Veterans" xpos="536" ypos="568" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685737" tid="76" boardid="9425" name="US Navy Memorial Plaza" xpos="490" ypos="580" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="2685989" tid="113" boardid="9425" name="DC Central Kitchen" xpos="749" ypos="534" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+</territories><continents><continent continentid="31393750" boardid="9425" name="White House South Lawn" bonus="1" members="66,65,68,67,64" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393749" boardid="9425" name="West Wing Cafe" bonus="1" members="86,85,47,46" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393748" boardid="9425" name="West Offices" bonus="1" members="20,24,43,21,25" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393747" boardid="9425" name="West Mall" bonus="1" members="92,54,91,53,96" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393746" boardid="9425" name="Ways and Means Committee" bonus="1" members="8,12,9,10,15,14" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393745" boardid="9425" name="Washington Monument" bonus="1" members="57,95,59,56,96" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393744" boardid="9425" name="Vice President's Office" bonus="1" members="7,3,6,5" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393743" boardid="9425" name="Us Dept Agriculture" bonus="1" members="95,92,55,54" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393742" boardid="9425" name="Union Square" bonus="1" members="93,90,94,38,39" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393741" boardid="9425" name="Ulysses S. Grant Memorial" bonus="1" members="39,87,43,38,94,48,93" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393740" boardid="9425" name="US Treasury Dept" bonus="1" members="68,66,65,64" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393732" boardid="9425" name="US Botanic Garden" bonus="1" members="37,94,39,48" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393733" boardid="9425" name="US Court of Appeals for Veterans" bonus="1" members="76,107,79,83,80" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393734" boardid="9425" name="US Department of Justice" bonus="1" members="75,52,73,72,74" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393735" boardid="9425" name="US Dept of Commerce" bonus="1" members="99,101,61,63,60,56" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393736" boardid="9425" name="US District Court" bonus="1" members="102,88,103,47,82" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393737" boardid="9425" name="US EPA Office of General Counsel" bonus="1" members="101,69,61,74,112" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393738" boardid="9425" name="US Env Protect Agency" bonus="1" members="101,62,69,61,53,60,74,112" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393739" boardid="9425" name="US Navy Memorial Plaza" bonus="1" members="75,76,79,72,77,80" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393731" boardid="9425" name="U.S. Capitol Cafe" bonus="1" members="26,41,40,42" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393730" boardid="9425" name="The White House" bonus="1" members="68,67,66,65" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393729" boardid="9425" name="The President's Park" bonus="1" members="65,98,68,63,97,67,64" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393728" boardid="9425" name="The Ellipse" bonus="1" members="58,99,59,98,97,100" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393727" boardid="9425" name="Summerhouse" bonus="1" members="85,45,35,41,5,44,36" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393726" boardid="9425" name="Stairs" bonus="1" members="30,31,2,28,21,25,19" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393725" boardid="9425" name="Speaker's office" bonus="1" members="29,22,33" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393723" boardid="9425" name="South Lawn" bonus="1" members="37,11,89,40" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393724" boardid="9425" name="Speaker's Formal Office" bonus="1" members="8,12,10,40,11" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393722" boardid="9425" name="South Hall" bonus="1" members="37,13,10,15,14" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393721" boardid="9425" name="Smithsonian Castle" bonus="1" members="49,55,91,54" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393720" boardid="9425" name="Smith Natl Museum of Nat History" bonus="1" members="52,73,51,91,53,74" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393716" boardid="9425" name="Senate's Private Office" bonus="1" members="21,31,24,25" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393717" boardid="9425" name="Small Senate Rotunda" bonus="1" members="30,31,28,32,19" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393718" boardid="9425" name="Smith Nat Msm of American Histry" bonus="1" members="52,92,61,53,56" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393719" boardid="9425" name="Smith Natl Air &amp; Space Museum" bonus="1" members="94,49,55,90" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393715" boardid="9425" name="Senate West Offices" bonus="1" members="3,5,4" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393714" boardid="9425" name="Senate South East Offices" bonus="1" members="7,41,3,6" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393713" boardid="9425" name="Senate Hallway" bonus="1" members="16,3,6,0,17,5,4,7" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393712" boardid="9425" name="Senate Hall" bonus="1" members="16,3,17,32,36" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393711" boardid="9425" name="Senate" bonus="1" members="0,3" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393710" boardid="9425" name="SEC" bonus="1" members="105,106,83,107" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393709" boardid="9425" name="S-229" bonus="1" members="30,27,31,2,32,26,19" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393708" boardid="9425" name="S-227" bonus="1" members="30,16,27,17,28,32,18,19" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393707" boardid="9425" name="S-207" bonus="1" members="16,32,17,3" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393706" boardid="9425" name="Russell Senate Office Building" bonus="1" members="45,35,41,44" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393705" boardid="9425" name="Rotunda Offices" bonus="1" members="23,20,31,24,2,21,25" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393704" boardid="9425" name="Robert A. Taft Memorial" bonus="1" members="85,35,108,44,86,47,36" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393703" boardid="9425" name="Restrooms" bonus="1" members="92,57,95,56,96" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393701" boardid="9425" name="Peace Monument" bonus="1" members="85,35,87,17,43,36" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393702" boardid="9425" name="Pershing Park" bonus="1" members="60,63,64,62" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393700" boardid="9425" name="Parking" bonus="1" members="58,59,97,100" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393699" boardid="9425" name="Original Patentees of DC" bonus="1" members="58,99,59,98,60" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393698" boardid="9425" name="Old Senate Chamber" bonus="1" members="32,18" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393697" boardid="9425" name="Northeast Dr." bonus="1" members="45,35,41,42,7" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393694" boardid="9425" name="Natl Japanese American Memorial" bonus="1" members="86,46,44" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393695" boardid="9425" name="Natl Mus of African American H&amp;C" bonus="1" members="57,53,60,56,96" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393696" boardid="9425" name="Natl Musm of the American Indian" bonus="1" members="49,38,94,48,39" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393692" boardid="9425" name="Natl Gallery of Art - East" bonus="1" members="50,93,88,38,39" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393693" boardid="9425" name="Natl Galry Art - Sculpture Gardn" bonus="1" members="52,75,50,51,111" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393691" boardid="9425" name="Natl Gallery of Art" bonus="1" members="50,90,78,51,93" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393690" boardid="9425" name="Natl Council of Negro Women" bonus="1" members="76,79,78,102,83,80" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393689" boardid="9425" name="National Statuary Hall" bonus="1" members="34,13,15,33,14" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393688" boardid="9425" name="National Children's Museum" bonus="1" members="101,62,61,60,112" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393687" boardid="9425" name="National Archives" bonus="1" members="75,76,73,78,51" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393686" boardid="9425" name="Morgan, Lewis &amp; Bockius LLP" bonus="1" members="69,74,71,70" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393685" boardid="9425" name="More offices" bonus="1" members="31,32,19,28" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393683" boardid="9425" name="Lower Senate Park" bonus="1" members="85,35,45,46,44" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393684" boardid="9425" name="Marble Room" bonus="1" members="35,6,3,5,4" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393682" boardid="9425" name="IRS Criminal Investigation" bonus="1" members="52,73,61,71,74,112,70" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393681" boardid="9425" name="Hudson Institute" bonus="1" members="62,69,61,112,70" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393680" boardid="9425" name="House's Private Offices" bonus="1" members="23,20,24,34,25" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393679" boardid="9425" name="House of Representatives" bonus="1" members="1,8" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393678" boardid="9425" name="House West Offices" bonus="1" members="8,9,10,11" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393677" boardid="9425" name="House Triangle" bonus="1" members="40,12,89,42" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393675" boardid="9425" name="House Hallway" bonus="1" members="8,12,9,1,10,11" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393676" boardid="9425" name="House South Offices" bonus="1" members="89,8,12,9,11" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393674" boardid="9425" name="Horinko Group" bonus="1" members="71,74,72,70" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393669" boardid="9425" name="H-235" bonus="1" members="23,2,29,22,33,26" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393670" boardid="9425" name="H-238" bonus="1" members="13,22,33,29" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393671" boardid="9425" name="Haupt Fountains" bonus="1" members="58,99,57,59,100" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393672" boardid="9425" name="Hirshorn Museum" bonus="1" members="110,111" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393673" boardid="9425" name="Hirshorn Sculpture Garden" bonus="1" members="111,51,110" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393668" boardid="9425" name="H-226" bonus="1" members="13,23,34,20" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393667" boardid="9425" name="H-207" bonus="1" members="13,10,15,14" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393666" boardid="9425" name="Great Rotunda" bonus="1" members="30,23,31,2,25,29,26" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393665" boardid="9425" name="Goldman Sachs &amp; Co" bonus="1" members="85,47,108" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393662" boardid="9425" name="Frances Perkins Building" bonus="1" members="85,87,84,113,108,83,86,47,82" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393663" boardid="9425" name="Freedom Plaza" bonus="1" members="101,62,69,61,63" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393664" boardid="9425" name="Garfield Monument" bonus="1" members="37,43,48,15,89" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393660" boardid="9425" name="Federal Trade Commission" bonus="1" members="75,79,50,78,102" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393661" boardid="9425" name="Foreign Affairs" bonus="1" members="23,20,2,34,25,29" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393659" boardid="9425" name="FBI" bonus="1" members="76,73,72,71,77" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393658" boardid="9425" name="Entryway" bonus="1" members="30,27,2,42,29,26" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393657" boardid="9425" name="Ellipse Visitor Pavilion" bonus="1" members="58,99,98,64" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393656" boardid="9425" name="Eisenhower Office Bldg" bonus="1" members="67,66,65,64" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393655" boardid="9425" name="East Offices" bonus="1" members="30,32,26,27" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393654" boardid="9425" name="East Mall" bonus="1" members="49,50,90,38,91" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393653" boardid="9425" name="DOJ Civil Rights Division" bonus="1" members="77,80,106,107" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393652" boardid="9425" name="DC Police Dept." bonus="1" members="103,105,104,82" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393651" boardid="9425" name="DC Labor Dept" bonus="1" members="105,79,102,106,83,80,47" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393650" boardid="9425" name="DC Court of Appeals" bonus="1" members="105,104,106,83,103" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393649" boardid="9425" name="DC Central Kitchen" bonus="1" members="113,84,47" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393648" boardid="9425" name="DC Attorney General" bonus="1" members="103,105,104,84" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393647" boardid="9425" name="DC Attorney General" bonus="1" members="84,104,113,47" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393646" boardid="9425" name="Center Mall" bonus="1" members="52,92,90,55,91" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393645" boardid="9425" name="Capitol Green" bonus="1" members="37,24,43,39,36" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393644" boardid="9425" name="Capital Bikeshare" bonus="1" members="95,54,57,96" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393643" boardid="9425" name="Canada OAS" bonus="1" members="79,102,78,83,82" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393642" boardid="9425" name="Bus Stop" bonus="1" members="88,93,82,87" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393641" boardid="9425" name="8th St NW" bonus="1" members="77,76,107,72" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393639" boardid="9425" name="1st Infantry Monument" bonus="1" members="97,58,64,100" factory="-1" factory_type="Standard" factory_cap="0" />
+<continent continentid="31393640" boardid="9425" name="3rd St. Tunnel" bonus="1" members="87,88,39,47,36" factory="-1" factory_type="Standard" factory_cap="0" />
+</continents><borders><border borderid="62905910" boardid="9425" fromid="108" toid="86" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905909" boardid="9425" fromid="83" toid="103" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905908" boardid="9425" fromid="103" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905907" boardid="9425" fromid="33" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905906" boardid="9425" fromid="108" toid="87" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905905" boardid="9425" fromid="101" toid="61" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905904" boardid="9425" fromid="62" toid="101" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905903" boardid="9425" fromid="111" toid="110" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905902" boardid="9425" fromid="51" toid="111" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905901" boardid="9425" fromid="77" toid="107" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905900" boardid="9425" fromid="107" toid="106" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905899" boardid="9425" fromid="106" toid="105" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905898" boardid="9425" fromid="105" toid="83" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905897" boardid="9425" fromid="105" toid="103" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905896" boardid="9425" fromid="106" toid="83" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905895" boardid="9425" fromid="107" toid="80" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905894" boardid="9425" fromid="104" toid="105" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905893" boardid="9425" fromid="104" toid="103" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905892" boardid="9425" fromid="84" toid="104" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905891" boardid="9425" fromid="113" toid="84" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905890" boardid="9425" fromid="113" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905889" boardid="9425" fromid="83" toid="102" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905888" boardid="9425" fromid="102" toid="79" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905887" boardid="9425" fromid="102" toid="82" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905886" boardid="9425" fromid="102" toid="78" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905885" boardid="9425" fromid="5" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905884" boardid="9425" fromid="36" toid="17" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905883" boardid="9425" fromid="98" toid="64" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905882" boardid="9425" fromid="97" toid="58" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905881" boardid="9425" fromid="58" toid="100" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905880" boardid="9425" fromid="59" toid="58" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905879" boardid="9425" fromid="100" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905878" boardid="9425" fromid="97" toid="100" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905877" boardid="9425" fromid="64" toid="97" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905876" boardid="9425" fromid="64" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905875" boardid="9425" fromid="67" toid="64" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905874" boardid="9425" fromid="67" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905873" boardid="9425" fromid="66" toid="67" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905872" boardid="9425" fromid="66" toid="68" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905871" boardid="9425" fromid="65" toid="66" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905870" boardid="9425" fromid="68" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905869" boardid="9425" fromid="64" toid="68" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905868" boardid="9425" fromid="63" toid="64" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905867" boardid="9425" fromid="58" toid="99" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905866" boardid="9425" fromid="98" toid="58" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905865" boardid="9425" fromid="99" toid="98" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905864" boardid="9425" fromid="63" toid="62" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905863" boardid="9425" fromid="60" toid="63" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905862" boardid="9425" fromid="61" toid="60" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905861" boardid="9425" fromid="60" toid="56" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905860" boardid="9425" fromid="99" toid="60" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905859" boardid="9425" fromid="59" toid="99" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905858" boardid="9425" fromid="57" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905857" boardid="9425" fromid="56" toid="57" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905856" boardid="9425" fromid="57" toid="95" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905855" boardid="9425" fromid="96" toid="57" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905854" boardid="9425" fromid="95" toid="96" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905853" boardid="9425" fromid="54" toid="95" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905852" boardid="9425" fromid="54" toid="55" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905851" boardid="9425" fromid="92" toid="54" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905850" boardid="9425" fromid="96" toid="92" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905849" boardid="9425" fromid="56" toid="96" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905848" boardid="9425" fromid="53" toid="56" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905847" boardid="9425" fromid="92" toid="53" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905846" boardid="9425" fromid="91" toid="92" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905845" boardid="9425" fromid="52" toid="91" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905844" boardid="9425" fromid="53" toid="52" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905843" boardid="9425" fromid="61" toid="53" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905842" boardid="9425" fromid="74" toid="61" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905841" boardid="9425" fromid="69" toid="62" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905840" boardid="9425" fromid="70" toid="69" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905839" boardid="9425" fromid="74" toid="71" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905838" boardid="9425" fromid="70" toid="74" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905837" boardid="9425" fromid="71" toid="70" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905836" boardid="9425" fromid="72" toid="71" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905835" boardid="9425" fromid="73" toid="72" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905834" boardid="9425" fromid="74" toid="73" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905833" boardid="9425" fromid="52" toid="74" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905832" boardid="9425" fromid="72" toid="76" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905831" boardid="9425" fromid="77" toid="72" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905830" boardid="9425" fromid="73" toid="75" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905829" boardid="9425" fromid="52" toid="73" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905828" boardid="9425" fromid="51" toid="52" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905827" boardid="9425" fromid="55" toid="49" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905826" boardid="9425" fromid="91" toid="55" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905825" boardid="9425" fromid="90" toid="91" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905824" boardid="9425" fromid="49" toid="90" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905823" boardid="9425" fromid="94" toid="49" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905822" boardid="9425" fromid="38" toid="94" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905821" boardid="9425" fromid="39" toid="38" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905820" boardid="9425" fromid="93" toid="39" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905819" boardid="9425" fromid="38" toid="93" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905818" boardid="9425" fromid="90" toid="38" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905817" boardid="9425" fromid="50" toid="90" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905816" boardid="9425" fromid="51" toid="50" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905815" boardid="9425" fromid="75" toid="51" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905814" boardid="9425" fromid="75" toid="78" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905813" boardid="9425" fromid="76" toid="75" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905812" boardid="9425" fromid="79" toid="76" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905811" boardid="9425" fromid="76" toid="80" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905810" boardid="9425" fromid="77" toid="76" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905809" boardid="9425" fromid="93" toid="88" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905808" boardid="9425" fromid="50" toid="93" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905807" boardid="9425" fromid="78" toid="50" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905806" boardid="9425" fromid="79" toid="78" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905805" boardid="9425" fromid="80" toid="79" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905804" boardid="9425" fromid="83" toid="80" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905803" boardid="9425" fromid="79" toid="83" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905802" boardid="9425" fromid="88" toid="82" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905801" boardid="9425" fromid="87" toid="88" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905800" boardid="9425" fromid="47" toid="82" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905799" boardid="9425" fromid="47" toid="84" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905798" boardid="9425" fromid="87" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905797" boardid="9425" fromid="47" toid="86" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905796" boardid="9425" fromid="94" toid="48" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905795" boardid="9425" fromid="39" toid="94" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905794" boardid="9425" fromid="48" toid="39" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905793" boardid="9425" fromid="37" toid="48" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905792" boardid="9425" fromid="39" toid="43" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905791" boardid="9425" fromid="87" toid="39" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905790" boardid="9425" fromid="36" toid="87" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905789" boardid="9425" fromid="85" toid="36" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905788" boardid="9425" fromid="86" toid="85" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905787" boardid="9425" fromid="46" toid="86" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905786" boardid="9425" fromid="44" toid="46" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905785" boardid="9425" fromid="45" toid="44" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905784" boardid="9425" fromid="35" toid="44" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905783" boardid="9425" fromid="44" toid="85" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905782" boardid="9425" fromid="85" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905781" boardid="9425" fromid="45" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905780" boardid="9425" fromid="41" toid="45" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905779" boardid="9425" fromid="43" toid="37" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905778" boardid="9425" fromid="36" toid="43" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905777" boardid="9425" fromid="35" toid="36" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905776" boardid="9425" fromid="41" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905775" boardid="9425" fromid="42" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905774" boardid="9425" fromid="40" toid="42" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905773" boardid="9425" fromid="89" toid="40" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905772" boardid="9425" fromid="37" toid="89" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905771" boardid="9425" fromid="1" toid="8" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905770" boardid="9425" fromid="8" toid="9" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905769" boardid="9425" fromid="9" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905768" boardid="9425" fromid="11" toid="12" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905767" boardid="9425" fromid="12" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905766" boardid="9425" fromid="10" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905765" boardid="9425" fromid="14" toid="15" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905764" boardid="9425" fromid="15" toid="13" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905763" boardid="9425" fromid="13" toid="33" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905762" boardid="9425" fromid="33" toid="22" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905761" boardid="9425" fromid="22" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905760" boardid="9425" fromid="29" toid="26" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905759" boardid="9425" fromid="26" toid="27" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905758" boardid="9425" fromid="27" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905757" boardid="9425" fromid="32" toid="18" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905756" boardid="9425" fromid="10" toid="8" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905755" boardid="9425" fromid="8" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905754" boardid="9425" fromid="12" toid="8" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905753" boardid="9425" fromid="10" toid="15" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905752" boardid="9425" fromid="14" toid="13" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905751" boardid="9425" fromid="13" toid="34" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905750" boardid="9425" fromid="34" toid="20" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905749" boardid="9425" fromid="20" toid="24" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905748" boardid="9425" fromid="24" toid="21" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905747" boardid="9425" fromid="21" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905746" boardid="9425" fromid="25" toid="24" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905745" boardid="9425" fromid="20" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905744" boardid="9425" fromid="25" toid="23" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905743" boardid="9425" fromid="23" toid="34" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905742" boardid="9425" fromid="33" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905741" boardid="9425" fromid="29" toid="23" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905740" boardid="9425" fromid="23" toid="2" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905739" boardid="9425" fromid="2" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905738" boardid="9425" fromid="25" toid="31" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905737" boardid="9425" fromid="31" toid="2" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905736" boardid="9425" fromid="2" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905735" boardid="9425" fromid="30" toid="26" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905734" boardid="9425" fromid="26" toid="2" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905733" boardid="9425" fromid="2" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905732" boardid="9425" fromid="21" toid="31" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905731" boardid="9425" fromid="31" toid="28" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905730" boardid="9425" fromid="28" toid="19" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905729" boardid="9425" fromid="19" toid="31" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905728" boardid="9425" fromid="31" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905727" boardid="9425" fromid="30" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905726" boardid="9425" fromid="32" toid="19" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905725" boardid="9425" fromid="28" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905724" boardid="9425" fromid="32" toid="17" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905723" boardid="9425" fromid="17" toid="16" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905722" boardid="9425" fromid="16" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905721" boardid="9425" fromid="17" toid="3" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905720" boardid="9425" fromid="3" toid="16" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905719" boardid="9425" fromid="4" toid="3" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905718" boardid="9425" fromid="3" toid="7" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905717" boardid="9425" fromid="108" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905716" boardid="9425" fromid="85" toid="108" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905715" boardid="9425" fromid="101" toid="60" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905714" boardid="9425" fromid="112" toid="74" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905713" boardid="9425" fromid="103" toid="82" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905712" boardid="9425" fromid="101" toid="112" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905711" boardid="9425" fromid="61" toid="112" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905710" boardid="9425" fromid="112" toid="69" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905709" boardid="9425" fromid="7" toid="6" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905708" boardid="9425" fromid="6" toid="3" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905707" boardid="9425" fromid="3" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905706" boardid="9425" fromid="5" toid="4" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905705" boardid="9425" fromid="5" toid="6" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905704" boardid="9425" fromid="0" toid="3" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905703" boardid="9425" fromid="20" toid="23" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905702" boardid="9425" fromid="19" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905701" boardid="9425" fromid="41" toid="7" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905700" boardid="9425" fromid="42" toid="26" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905699" boardid="9425" fromid="40" toid="12" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905698" boardid="9425" fromid="89" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905697" boardid="9425" fromid="37" toid="15" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905696" boardid="9425" fromid="43" toid="24" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905695" boardid="9425" fromid="9" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="62905694" boardid="9425" fromid="27" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+</borders><cards><card cardid="30104" boardid="9425" cardtype="A" cardname="Troops" cardext="0" />
+<card cardid="30105" boardid="9425" cardtype="B" cardname="Tanks" cardext="0" />
+<card cardid="30106" boardid="9425" cardtype="C" cardname="Planes" cardext="0" />
+</cards><rules boardid="9425" card_switch="On" card_escalation="c1" card_capture="On" card_non_empty="On" card_max_accrual="Unlimited" card_start="1" card_increment="2" card_reset="0" card_rampup_value="0" card_rampup_amount="0" card_acount="18" card_bcount="18" card_ccount="18" card_wcount="2" teamplay_enabled="Yes" team_vision="On" team_unit_placement="On" team_unit_transfer="On" team_card_transfer="Off" attacker_dice_sides="6" defender_dice_sides="6" attack_chance="60" defend_chance="75" resolution_type="0" return_to_placement="Off" return_to_attack="On" num_attacks="Unlimited" num_fortifies="2" fortify_type="connected" multiple_attack="On" bonus_multiplier="1" bonus_per_x_territories="2" min_bonus_units="2" elimination_bonus="15" reserves_capture="On" reinforce_allow="Unlimited" turn_order="seat" max_reserve_units="0" max_territory_units="Unlimited" initial_setup="Scenario based" capital_cities="Off" capital_capture="On" capital_assimilation="0" capital_destroy_unallocated="On" initial_units_type="Territory" initial_units_count="3" decrement_initial="5" decrement_floor="20" initial_territory_selection="Automatic" initial_unit_placement="Automatic" neutral_count="Low" abandon_territories="Off" abandon_revert="Immediately" fog="Medium" fog_override="No" game_history="Show" lock_seat_colors="Off" lock_seat_order="Off" lock_starting_bonus="Seat" allow_seat_selection="None" predefined_teams="Off" reinforce_attack="Off" unit_pumping="On" fatigue_amount="0" fatigue_turns="1" order_overloading="Off" order_limit="Unlimited" team_factory_production="On" factory_auto_assign="0" lock_win_condition="Off" /><colors><color color_name="Team MAGA" color_code="16711680" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="1" /><color color_name="The Proud Boys" color_code="32768" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="2" /><color color_name="Capital Police" color_code="4474111" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="3" /><color color_name="Oathkeepers " color_code="0" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="4" /><color color_name="Neo-Nazis" color_code="16753920" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="5" /><color color_name="Fascists" color_code="8388736" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="6" /><color color_name="White Supremacists" color_code="6710886" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="7" /><color color_name="Antifa" color_code="65535" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="8" /><color color_name="Republicans" color_code="65280" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="9" /><color color_name="Women for America First" color_code="16761035" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="10" /><color color_name="Tea Party" color_code="16776960" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="11" /><color color_name="MAGA Shaman" color_code="1118592" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="12" /><color color_name="Stop The Steal" color_code="10824234" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="13" /><color color_name="MyPillow " color_code="15631086" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="14" /><color color_name="FBI" color_code="39321" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="15" /><color color_name="Three Percenters " color_code="8900346" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="16" /></colors></WarGearXML>

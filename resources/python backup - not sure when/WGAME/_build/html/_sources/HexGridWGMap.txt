@@ -1,0 +1,10 @@
+.. HexGridWGMap documentation master file, created by
+   hand
+ 
+Documentation for HexGridWGMap
+===================================
+.. automodule:: WGLib
+
+.. autoclass:: HexGridWGMap
+   :members:
+

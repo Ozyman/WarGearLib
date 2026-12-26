@@ -1,0 +1,27 @@
+In a parallel universe, McCain/Palin win the 2008 U.S. Presidential election. Shortly after the election, McCain suffers a medical emergency, and in accordance with Article Two of the Constitution, Palin steps into the Presidency.
+
+Putin, still pulling the strings back in Russia, takes this opportunity to launch his attack!
+
+
+==Factories==
+
+Industrial capacity is what wins wars.  Each side has some domestic (white) factories which will be easier for them to control, but the real prize are the international factories (black).  
+
+Although most factories are not part of a continent, the "Bonus army per" is set to 2, so every factory is essentially worth +1/2 units/turn.  Blue Factories are super factories and are each worth +2 all by themselves.
+
+Red factories have unseen** borders with other territories on the map.  Your red domestic factories can be attacked by your head, and by the enemy plane (at -1).  The red international factories can be attacked by the military.  Your military can only attack the red factories on your side of the international territory.
+
+==Head & Walls==
+
+Your head is of primary importance.  It gives a huge unit bonus (+8), and you can attack your domestic factories from it.  If your walls are taken, your head also gets a small bonus (+1 to attack) to retake them.
+
+Your head is defended by three walls, which defend at +2 (but not if attacked by your head), but watch out, because once your walls are taken your head defends at -2 against them.
+
+==Military==
+All military units defend at +2 for attacks from outside the country
+
+Each division (plane, tank, missile) of the military has an associated set of international (black) factories. These can be identified by their proximity (i.e. Factories the airplane can attack are in the group near the top of the map).
+
+Each branch of the military has its own specialty. Tanks have more than twice as many factories under their control as the other military units, and they attack their red factories at +1. Planes are the only territories that can attack enemy domestic factories, although they do so at -1. And missiles can actually attack enemy heads directly, although they do so at -2.
+
+Each of your military units can attack any enemy military unit, but there is a rock/paper/scissors dynamic to the military. Tanks attack Missiles at +1. Planes attack Tanks at +1. Missiles attack Planes at +1.

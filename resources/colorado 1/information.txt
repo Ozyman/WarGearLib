@@ -1,0 +1,113 @@
+Territories:
+	Aspen
+	Vail
+	Breckenridge
+	Telluride
+	Crested Butte
+	Steamboat Springs
+	Durango
+	Trindad
+	Walsenburg
+	Pueblo
+	Colorado Springs
+	Castle Rock
+	Denver
+	Grand Junction
+	Burlington
+	DIA
+	Boulder	
+	Alamosa
+	Fort Collins
+	Greeley
+	Loveland
+	Longmont
+	Canon City
+	Cripple Creek
+	Littleton
+	Arvada
+	Blackhawk/Central City
+	Kit Carson
+	Yuma
+
+Continents
+-----------
+
+Ski Resorts:	
+	Aspen
+	Vail
+	Breckenridge
+	Telluride
+	Crested Butte
+	Steamboat Springs
+	Durango
+
+I-25 Corridor:
+	Trindad
+	Walsenburg
+	Pueblo
+	Colorado Springs
+	Castle Rock
+	Denver
+
+	
+
+I-70 Corridor:
+	Denver
+	Grand Junction
+	Vail
+	Burlington
+
+CD 1:
+	Denver
+	DIA
+
+CD 2:
+	Boulder	
+	Breckenridge
+	Vail
+	
+CD 3:
+	Durango
+	Telluride
+	Alamosa
+	Crested Butte
+	Aspen
+	Steamboat Springs
+	Walsenburg
+	Pueblo
+
+CD 4:
+	Fort Collins
+	Greeley
+	Loveland
+	Longmont
+	Burlington
+	Kit Carson
+	Yuma
+
+CD 5:
+	Colorado Springs
+	Canon City
+	Cripple Creek
+
+CD 6:
+	Castle Rock
+	Littleton
+
+CD 7:
+	Arvada
+
+Front Range:
+	Boulder	
+	Colorado Springs
+	Ft. Collins
+	Pueblo (maybe - it's kinda east)
+
+Gambling Towns:
+	Blackhawk/Central City
+	Cripple Creek
+
+Western Slope:
+	Grand Junction?
+	Rocky Ford
+

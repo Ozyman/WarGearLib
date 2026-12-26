@@ -1,0 +1,10 @@
+ContientsByNeighbors [M]    0 -1 Factory base Standard
+ContientsByNeighbors [O]    0 -1 Factory base Standard
+ContientsByNeighbors [D]    0 -1 Factory base Standard
+ContientsByNeighbors [OO]    0 -2 Factory base Standard
+ContientsByNeighbors [DD]    0 -2 Factory base Standard
+ContientsByNeighbors [BL]    0 1 Factory base Standard
+ContientsByNeighbors [SL]    0 1 Factory base Standard
+ContientsByNeighbors [FD]    0 2 Factory base Standard
+ContientsByNeighbors [DE]    0 2 Factory base Standard
+

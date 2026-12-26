@@ -1,0 +1,513 @@
+<?xml version='1.0' encoding='utf-8'?><WarGearXML><board boardid="2849" boardname="There Will Be Blood!" version_major="0" version_minor="1" min_players="0" max_players="0" available_players="2,3,4,5,6,7,8,9,10,11,12,13,14,15,16" designer="b12085ba5f6028d6a90a2468ef14cf64" description="0" blocked_colors="0" price="0" boardstatus="Dev" rating_average="0" rating_bayesian="0" num_ratings="0" favorites="0" hides="0" image_extension="png" image_version="14" card_version="0" board_version="29" fill_extension="png" fog_extension="0" fill_mode="Fill Mode" layers="Dual Layer" fog_image="Default" gameplay_type="Turn Based" createstamp="1317179875" submitstamp="0" betastamp="0" livestamp="0" gamecount="0" panel_x="0" panel_y="0" panel_width="0" panel_height="0" promoter="0" player_border="On" player_bgtransparency="Transparent" player_bgcolor="0" flags="0" last_host="0" imageversion="0" cardversion="0" attack_border_display="Arrows" fortify_border_display="Arrows" scenario_name="0" scenario_boardid="0" scenario_flags="0" restricted="0" board_width="0" board_height="0" tags="0" difficulty="0" panel_enable="1" /><territories><territory id="1565191" tid="54" boardid="2849" name="Land 4.7" xpos="457" ypos="127" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565144" tid="7" boardid="2849" name="Land 1.8" xpos="563" ypos="12" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565163" tid="26" boardid="2849" name="Land 2.10" xpos="615" ypos="48" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565164" tid="27" boardid="2849" name="Land 2.11" xpos="657" ypos="57" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565165" tid="28" boardid="2849" name="Land 2.12" xpos="685" ypos="48" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565166" tid="29" boardid="2849" name="Land 2.13" xpos="726" ypos="48" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565167" tid="30" boardid="2849" name="Land 2.14" xpos="771" ypos="48" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565168" tid="31" boardid="2849" name="Land 2.15" xpos="833" ypos="47" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565169" tid="32" boardid="2849" name="Land 2.16" xpos="930" ypos="50" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565170" tid="33" boardid="2849" name="Land 2.17" xpos="1099" ypos="50" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565171" tid="34" boardid="2849" name="Land 3.2" xpos="20" ypos="81" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565172" tid="35" boardid="2849" name="Land 3.3" xpos="190" ypos="86" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565173" tid="36" boardid="2849" name="Land 3.4" xpos="304" ypos="81" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565174" tid="37" boardid="2849" name="Land 3.5" xpos="385" ypos="83" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565175" tid="38" boardid="2849" name="Land 3.6" xpos="439" ypos="85" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565176" tid="39" boardid="2849" name="Land 3.7" xpos="493" ypos="83" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565139" tid="1" boardid="2849" name="Land 1.2" xpos="210" ypos="11" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565200" tid="63" boardid="2849" name="Land 4.16" xpos="1139" ypos="124" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565195" tid="58" boardid="2849" name="Land 4.11" xpos="678" ypos="123" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565194" tid="57" boardid="2849" name="Land 4.10" xpos="638" ypos="123" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565193" tid="56" boardid="2849" name="Land 4.9" xpos="576" ypos="122" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565192" tid="55" boardid="2849" name="Land 4.8" xpos="519" ypos="129" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565190" tid="53" boardid="2849" name="Land 4.6" xpos="399" ypos="132" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565189" tid="52" boardid="2849" name="Land 4.5" xpos="333" ypos="124" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565188" tid="51" boardid="2849" name="Land 4.4" xpos="234" ypos="128" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565187" tid="50" boardid="2849" name="Land 4.3" xpos="84" ypos="126" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565186" tid="49" boardid="2849" name="Land 3.17" xpos="1186" ypos="83" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565185" tid="48" boardid="2849" name="Land 3.16" xpos="1026" ypos="82" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565184" tid="47" boardid="2849" name="Land 3.15" xpos="895" ypos="83" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565183" tid="46" boardid="2849" name="Land 3.14" xpos="816" ypos="85" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565182" tid="45" boardid="2849" name="Land 3.13" xpos="759" ypos="84" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565181" tid="44" boardid="2849" name="Land 3.12" xpos="709" ypos="84" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565180" tid="43" boardid="2849" name="Land 3.11" xpos="662" ypos="84" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565179" tid="42" boardid="2849" name="Land 3.10" xpos="622" ypos="82" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565178" tid="41" boardid="2849" name="Land 3.9" xpos="577" ypos="83" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565177" tid="40" boardid="2849" name="Land 3.8" xpos="538" ypos="89" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565162" tid="25" boardid="2849" name="Land 2.9" xpos="582" ypos="48" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565161" tid="24" boardid="2849" name="Land 2.8" xpos="549" ypos="47" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565160" tid="23" boardid="2849" name="Land 2.7" xpos="515" ypos="49" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565159" tid="22" boardid="2849" name="Land 2.6" xpos="475" ypos="50" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565158" tid="21" boardid="2849" name="Land 2.5" xpos="432" ypos="47" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565157" tid="20" boardid="2849" name="Land 2.4" xpos="366" ypos="56" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565156" tid="19" boardid="2849" name="Land 2.3" xpos="257" ypos="49" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565155" tid="18" boardid="2849" name="Land 2.2" xpos="92" ypos="46" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565154" tid="17" boardid="2849" name="Land 1.18" xpos="1178" ypos="12" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565153" tid="16" boardid="2849" name="Land 1.17" xpos="1009" ypos="11" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565152" tid="15" boardid="2849" name="Land 1.16" xpos="839" ypos="12" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565151" tid="14" boardid="2849" name="Land 1.15" xpos="760" ypos="10" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565150" tid="13" boardid="2849" name="Land 1.14" xpos="722" ypos="13" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565149" tid="12" boardid="2849" name="Land 1.13" xpos="691" ypos="13" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565148" tid="11" boardid="2849" name="Land 1.12" xpos="663" ypos="14" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565147" tid="10" boardid="2849" name="Land 1.11" xpos="635" ypos="12" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565146" tid="9" boardid="2849" name="Land 1.10" xpos="612" ypos="13" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565145" tid="8" boardid="2849" name="Land 1.9" xpos="589" ypos="11" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565143" tid="5" boardid="2849" name="Land 1.6" xpos="512" ypos="12" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565142" tid="4" boardid="2849" name="Land 1.5" xpos="481" ypos="11" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565141" tid="3" boardid="2849" name="Land 1.4" xpos="432" ypos="13" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1561171" tid="6" boardid="2849" name="Land 1.7" xpos="538" ypos="13" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565196" tid="59" boardid="2849" name="Land 4.12" xpos="742" ypos="127" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565197" tid="60" boardid="2849" name="Land 4.13" xpos="800" ypos="126" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565198" tid="61" boardid="2849" name="Land 4.14" xpos="871" ypos="120" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565199" tid="62" boardid="2849" name="Land 4.15" xpos="995" ypos="122" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1561165" tid="0" boardid="2849" name="Land 1.1" xpos="20" ypos="11" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565925" tid="237" boardid="2849" name="Oil Deposit 11.6" xpos="1037" ypos="808" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565924" tid="238" boardid="2849" name="Oil Deposit 11.7" xpos="1062" ypos="808" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565923" tid="239" boardid="2849" name="Oil Deposit 11.8" xpos="1087" ypos="808" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565922" tid="240" boardid="2849" name="Oil Deposit 11.9" xpos="1012" ypos="828" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565921" tid="250" boardid="2849" name="Oil Deposit 11.10" xpos="1037" ypos="828" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565920" tid="251" boardid="2849" name="Oil Deposit 11.11" xpos="1062" ypos="828" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565919" tid="252" boardid="2849" name="Oil Deposit 11.12" xpos="1087" ypos="828" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565684" tid="123" boardid="2849" name="Oil Deposit 1.12" xpos="160" ypos="542" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565683" tid="122" boardid="2849" name="Oil Deposit 1.11" xpos="134" ypos="542" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565682" tid="121" boardid="2849" name="Oil Deposit 1.10" xpos="110" ypos="542" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565681" tid="120" boardid="2849" name="Oil Deposit 1.9" xpos="84" ypos="542" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565680" tid="119" boardid="2849" name="Oil Deposit 1.8" xpos="160" ypos="522" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565679" tid="118" boardid="2849" name="Oil Deposit 1.7" xpos="134" ypos="522" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565678" tid="117" boardid="2849" name="Oil Deposit 1.6" xpos="110" ypos="522" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565677" tid="116" boardid="2849" name="Oil Deposit 1.5" xpos="84" ypos="522" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565676" tid="115" boardid="2849" name="Oil Deposit 1.4" xpos="160" ypos="502" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565675" tid="114" boardid="2849" name="Oil Deposit 1.3" xpos="134" ypos="502" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565674" tid="113" boardid="2849" name="Oil Deposit 1.2" xpos="110" ypos="502" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565673" tid="112" boardid="2849" name="Oil Deposit 1.1" xpos="84" ypos="502" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565672" tid="111" boardid="2849" name="Land 8.15" xpos="1138" ypos="341" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565671" tid="110" boardid="2849" name="Land 8.14" xpos="1032" ypos="345" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565670" tid="109" boardid="2849" name="Land 8.13" xpos="878" ypos="342" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565669" tid="108" boardid="2849" name="Land 8.12" xpos="748" ypos="341" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565668" tid="107" boardid="2849" name="Land 8.11" xpos="670" ypos="339" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565667" tid="106" boardid="2849" name="Land 8.10" xpos="560" ypos="342" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565666" tid="105" boardid="2849" name="Land 8.9" xpos="436" ypos="344" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565665" tid="104" boardid="2849" name="Land 8.8" xpos="341" ypos="345" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565664" tid="103" boardid="2849" name="Land 8.7" xpos="204" ypos="341" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565663" tid="102" boardid="2849" name="Land 8.6" xpos="77" ypos="342" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565662" tid="101" boardid="2849" name="Land 7.15" xpos="1177" ypos="275" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565661" tid="100" boardid="2849" name="Land 7.14" xpos="1070" ypos="284" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565660" tid="99" boardid="2849" name="Land 7.13" xpos="940" ypos="278" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565659" tid="98" boardid="2849" name="Land 7.12" xpos="840" ypos="281" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565658" tid="97" boardid="2849" name="Land 7.11" xpos="746" ypos="288" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565657" tid="96" boardid="2849" name="Land 7.10" xpos="643" ypos="279" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565656" tid="95" boardid="2849" name="Land 7.9" xpos="558" ypos="285" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565655" tid="94" boardid="2849" name="Land 7.8" xpos="464" ypos="284" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565654" tid="93" boardid="2849" name="Land 7.7" xpos="367" ypos="283" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565653" tid="92" boardid="2849" name="Land 7.6" xpos="260" ypos="289" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565652" tid="91" boardid="2849" name="Land 7.5" xpos="125" ypos="285" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565651" tid="90" boardid="2849" name="Land 7.4" xpos="23" ypos="272" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565650" tid="89" boardid="2849" name="Land 6.15" xpos="1130" ypos="229" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565649" tid="88" boardid="2849" name="Land 6.14" xpos="992" ypos="228" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565648" tid="87" boardid="2849" name="Land 6.13" xpos="923" ypos="228" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565647" tid="86" boardid="2849" name="Land 6.12" xpos="798" ypos="230" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565646" tid="85" boardid="2849" name="Land 6.11" xpos="730" ypos="219" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565645" tid="84" boardid="2849" name="Land 6.10" xpos="636" ypos="222" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565644" tid="83" boardid="2849" name="Land 6.9" xpos="566" ypos="222" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565643" tid="82" boardid="2849" name="Land 6.8" xpos="483" ypos="224" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565642" tid="81" boardid="2849" name="Land 6.7" xpos="400" ypos="238" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565641" tid="80" boardid="2849" name="Land 6.6" xpos="308" ypos="225" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565640" tid="79" boardid="2849" name="Land 6.5" xpos="192" ypos="228" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565639" tid="78" boardid="2849" name="Land 6.4" xpos="63" ypos="226" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565201" tid="64" boardid="2849" name="Land 5.3" xpos="22" ypos="167" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565202" tid="65" boardid="2849" name="Land 5.4" xpos="139" ypos="169" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565203" tid="66" boardid="2849" name="Land 5.5" xpos="259" ypos="184" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565204" tid="67" boardid="2849" name="Land 5.6" xpos="356" ypos="172" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565205" tid="68" boardid="2849" name="Land 5.7" xpos="432" ypos="175" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565206" tid="69" boardid="2849" name="Land 5.8" xpos="499" ypos="183" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565207" tid="70" boardid="2849" name="Land 5.9" xpos="568" ypos="175" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565208" tid="71" boardid="2849" name="Land 5.10" xpos="638" ypos="178" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565209" tid="72" boardid="2849" name="Land 5.11" xpos="702" ypos="174" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565210" tid="73" boardid="2849" name="Land 5.12" xpos="764" ypos="176" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565211" tid="74" boardid="2849" name="Land 5.13" xpos="848" ypos="175" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565212" tid="75" boardid="2849" name="Land 5.14" xpos="941" ypos="174" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565213" tid="76" boardid="2849" name="Land 5.15" xpos="1068" ypos="174" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565214" tid="77" boardid="2849" name="Land 5.16" xpos="1182" ypos="169" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565140" tid="2" boardid="2849" name="Land 1.3" xpos="359" ypos="11" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1565926" tid="236" boardid="2849" name="Oil Deposit 11.5" xpos="1012" ypos="808" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565927" tid="235" boardid="2849" name="Oil Deposit 11.4" xpos="1087" ypos="788" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565928" tid="234" boardid="2849" name="Oil Deposit 11.3" xpos="1062" ypos="788" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565929" tid="233" boardid="2849" name="Oil Deposit 11.2" xpos="1037" ypos="788" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565930" tid="232" boardid="2849" name="Oil Deposit 11.1" xpos="1012" ypos="788" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565931" tid="231" boardid="2849" name="Oil Deposit 10.12" xpos="782" ypos="814" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565932" tid="230" boardid="2849" name="Oil Deposit 10.11" xpos="757" ypos="814" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565933" tid="229" boardid="2849" name="Oil Deposit 10.10" xpos="732" ypos="814" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565934" tid="228" boardid="2849" name="Oil Deposit 10.9" xpos="707" ypos="814" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565935" tid="227" boardid="2849" name="Oil Deposit 10.8" xpos="782" ypos="794" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565936" tid="226" boardid="2849" name="Oil Deposit 10.7" xpos="757" ypos="794" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565937" tid="225" boardid="2849" name="Oil Deposit 10.6" xpos="732" ypos="794" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565938" tid="224" boardid="2849" name="Oil Deposit 10.5" xpos="707" ypos="794" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565939" tid="223" boardid="2849" name="Oil Deposit 10.4" xpos="782" ypos="774" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565940" tid="222" boardid="2849" name="Oil Deposit 10.3" xpos="757" ypos="774" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565941" tid="221" boardid="2849" name="Oil Deposit 10.2" xpos="732" ypos="774" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565942" tid="220" boardid="2849" name="Oil Deposit 10.1" xpos="707" ypos="774" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565943" tid="219" boardid="2849" name="Oil Deposit 9.12" xpos="464" ypos="858" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565944" tid="218" boardid="2849" name="Oil Deposit 9.11" xpos="439" ypos="858" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565945" tid="217" boardid="2849" name="Oil Deposit 9.10" xpos="414" ypos="858" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565946" tid="216" boardid="2849" name="Oil Deposit 9.9" xpos="389" ypos="858" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565947" tid="215" boardid="2849" name="Oil Deposit 9.8" xpos="464" ypos="838" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565948" tid="214" boardid="2849" name="Oil Deposit 9.7" xpos="439" ypos="838" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565949" tid="213" boardid="2849" name="Oil Deposit 9.6" xpos="414" ypos="838" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565950" tid="212" boardid="2849" name="Oil Deposit 9.5" xpos="389" ypos="838" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565951" tid="211" boardid="2849" name="Oil Deposit 9.4" xpos="464" ypos="818" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565952" tid="210" boardid="2849" name="Oil Deposit 9.3" xpos="439" ypos="818" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565953" tid="209" boardid="2849" name="Oil Deposit 9.2" xpos="414" ypos="818" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565954" tid="208" boardid="2849" name="Oil Deposit 9.1" xpos="389" ypos="818" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565955" tid="207" boardid="2849" name="Oil Deposit 8.12" xpos="181" ypos="813" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565956" tid="206" boardid="2849" name="Oil Deposit 8.11" xpos="156" ypos="813" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565957" tid="205" boardid="2849" name="Oil Deposit 8.10" xpos="131" ypos="813" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565958" tid="204" boardid="2849" name="Oil Deposit 8.9" xpos="106" ypos="813" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565959" tid="203" boardid="2849" name="Oil Deposit 8.8" xpos="181" ypos="793" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565960" tid="202" boardid="2849" name="Oil Deposit 8.7" xpos="156" ypos="793" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565961" tid="201" boardid="2849" name="Oil Deposit 8.6" xpos="131" ypos="793" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565962" tid="200" boardid="2849" name="Oil Deposit 8.5" xpos="106" ypos="793" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565963" tid="199" boardid="2849" name="Oil Deposit 8.4" xpos="181" ypos="773" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565964" tid="198" boardid="2849" name="Oil Deposit 8.3" xpos="156" ypos="773" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565965" tid="197" boardid="2849" name="Oil Deposit 8.2" xpos="131" ypos="773" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565966" tid="196" boardid="2849" name="Oil Deposit 8.1" xpos="106" ypos="773" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565967" tid="195" boardid="2849" name="Oil Deposit 7.12" xpos="915" ypos="667" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565968" tid="194" boardid="2849" name="Oil Deposit 7.11" xpos="890" ypos="667" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565969" tid="193" boardid="2849" name="Oil Deposit 7.10" xpos="865" ypos="667" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565970" tid="192" boardid="2849" name="Oil Deposit 7.9" xpos="840" ypos="667" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565971" tid="191" boardid="2849" name="Oil Deposit 7.8" xpos="915" ypos="647" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565972" tid="190" boardid="2849" name="Oil Deposit 7.7" xpos="890" ypos="647" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565973" tid="189" boardid="2849" name="Oil Deposit 7.6" xpos="865" ypos="647" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565974" tid="188" boardid="2849" name="Oil Deposit 7.5" xpos="840" ypos="647" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565975" tid="187" boardid="2849" name="Oil Deposit 7.4" xpos="915" ypos="627" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565976" tid="186" boardid="2849" name="Oil Deposit 7.3" xpos="890" ypos="627" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565977" tid="185" boardid="2849" name="Oil Deposit 7.2" xpos="865" ypos="627" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565978" tid="184" boardid="2849" name="Oil Deposit 7.1" xpos="840" ypos="627" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565979" tid="183" boardid="2849" name="Oil Deposit 6.12" xpos="584" ypos="688" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565980" tid="182" boardid="2849" name="Oil Deposit 6.11" xpos="559" ypos="688" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565981" tid="181" boardid="2849" name="Oil Deposit 6.10" xpos="534" ypos="688" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565982" tid="180" boardid="2849" name="Oil Deposit 6.9" xpos="509" ypos="688" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565983" tid="179" boardid="2849" name="Oil Deposit 6.8" xpos="584" ypos="668" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565984" tid="178" boardid="2849" name="Oil Deposit 6.7" xpos="559" ypos="668" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565985" tid="177" boardid="2849" name="Oil Deposit 6.6" xpos="534" ypos="668" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565986" tid="176" boardid="2849" name="Oil Deposit 6.5" xpos="509" ypos="668" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565987" tid="175" boardid="2849" name="Oil Deposit 6.4" xpos="584" ypos="648" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565988" tid="174" boardid="2849" name="Oil Deposit 6.3" xpos="559" ypos="648" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565989" tid="173" boardid="2849" name="Oil Deposit 6.2" xpos="534" ypos="648" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565990" tid="172" boardid="2849" name="Oil Deposit 6.1" xpos="509" ypos="648" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565991" tid="171" boardid="2849" name="Oil Deposit 5.12" xpos="260" ypos="676" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565992" tid="170" boardid="2849" name="Oil Deposit 5.11" xpos="235" ypos="676" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565993" tid="169" boardid="2849" name="Oil Deposit 5.10" xpos="210" ypos="676" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565994" tid="168" boardid="2849" name="Oil Deposit 5.9" xpos="185" ypos="676" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565995" tid="167" boardid="2849" name="Oil Deposit 5.8" xpos="260" ypos="656" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565996" tid="166" boardid="2849" name="Oil Deposit 5.7" xpos="235" ypos="656" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565997" tid="165" boardid="2849" name="Oil Deposit 5.6" xpos="210" ypos="656" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565998" tid="164" boardid="2849" name="Oil Deposit 5.5" xpos="185" ypos="656" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1565999" tid="163" boardid="2849" name="Oil Deposit 5.4" xpos="260" ypos="636" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566000" tid="162" boardid="2849" name="Oil Deposit 5.3" xpos="235" ypos="636" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566001" tid="161" boardid="2849" name="Oil Deposit 5.2" xpos="210" ypos="636" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566002" tid="160" boardid="2849" name="Oil Deposit 5.1" xpos="185" ypos="636" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566003" tid="159" boardid="2849" name="Oil Deposit 4.12" xpos="1111" ypos="571" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566004" tid="158" boardid="2849" name="Oil Deposit 4.11" xpos="1086" ypos="571" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566005" tid="157" boardid="2849" name="Oil Deposit 4.10" xpos="1061" ypos="571" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566006" tid="156" boardid="2849" name="Oil Deposit 4.9" xpos="1036" ypos="571" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566007" tid="155" boardid="2849" name="Oil Deposit 4.8" xpos="1111" ypos="551" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566008" tid="154" boardid="2849" name="Oil Deposit 4.7" xpos="1086" ypos="551" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566009" tid="153" boardid="2849" name="Oil Deposit 4.6" xpos="1061" ypos="551" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566010" tid="152" boardid="2849" name="Oil Deposit 4.5" xpos="1036" ypos="551" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566011" tid="151" boardid="2849" name="Oil Deposit 4.4" xpos="1111" ypos="531" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566012" tid="150" boardid="2849" name="Oil Deposit 4.3" xpos="1086" ypos="531" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566013" tid="149" boardid="2849" name="Oil Deposit 4.2" xpos="1061" ypos="531" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566014" tid="148" boardid="2849" name="Oil Deposit 4.1" xpos="1036" ypos="531" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566015" tid="147" boardid="2849" name="Oil Deposit 3.12" xpos="737" ypos="558" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566016" tid="146" boardid="2849" name="Oil Deposit 3.11" xpos="712" ypos="558" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566017" tid="145" boardid="2849" name="Oil Deposit 3.10" xpos="687" ypos="558" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566018" tid="144" boardid="2849" name="Oil Deposit 3.9" xpos="662" ypos="558" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566019" tid="143" boardid="2849" name="Oil Deposit 3.8" xpos="737" ypos="538" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566020" tid="142" boardid="2849" name="Oil Deposit 3.7" xpos="712" ypos="538" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566021" tid="141" boardid="2849" name="Oil Deposit 3.6" xpos="687" ypos="538" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566022" tid="140" boardid="2849" name="Oil Deposit 3.5" xpos="662" ypos="538" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566023" tid="139" boardid="2849" name="Oil Deposit 3.4" xpos="737" ypos="518" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566024" tid="138" boardid="2849" name="Oil Deposit 3.3" xpos="712" ypos="518" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566025" tid="137" boardid="2849" name="Oil Deposit 3.2" xpos="687" ypos="518" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566026" tid="136" boardid="2849" name="Oil Deposit 3.1" xpos="662" ypos="518" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566027" tid="135" boardid="2849" name="Oil Deposit 2.12" xpos="424" ypos="573" max_units="0" scenario_type="Allocated" scenario_seat="12" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566028" tid="134" boardid="2849" name="Oil Deposit 2.11" xpos="399" ypos="573" max_units="0" scenario_type="Allocated" scenario_seat="11" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566029" tid="133" boardid="2849" name="Oil Deposit 2.10" xpos="374" ypos="573" max_units="0" scenario_type="Allocated" scenario_seat="10" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566030" tid="132" boardid="2849" name="Oil Deposit 2.9" xpos="349" ypos="573" max_units="0" scenario_type="Allocated" scenario_seat="9" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566031" tid="131" boardid="2849" name="Oil Deposit 2.8" xpos="424" ypos="553" max_units="0" scenario_type="Allocated" scenario_seat="8" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566032" tid="130" boardid="2849" name="Oil Deposit 2.7" xpos="399" ypos="553" max_units="0" scenario_type="Allocated" scenario_seat="7" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566033" tid="129" boardid="2849" name="Oil Deposit 2.6" xpos="374" ypos="553" max_units="0" scenario_type="Allocated" scenario_seat="6" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566034" tid="128" boardid="2849" name="Oil Deposit 2.5" xpos="349" ypos="553" max_units="0" scenario_type="Allocated" scenario_seat="5" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566035" tid="127" boardid="2849" name="Oil Deposit 2.4" xpos="424" ypos="533" max_units="0" scenario_type="Allocated" scenario_seat="4" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566036" tid="126" boardid="2849" name="Oil Deposit 2.3" xpos="399" ypos="533" max_units="0" scenario_type="Allocated" scenario_seat="3" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566037" tid="125" boardid="2849" name="Oil Deposit 2.2" xpos="374" ypos="533" max_units="0" scenario_type="Allocated" scenario_seat="2" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566038" tid="124" boardid="2849" name="Oil Deposit 2.1" xpos="349" ypos="533" max_units="0" scenario_type="Allocated" scenario_seat="1" scenario_units="10" unit_placement="Enabled" />
+<territory id="1566039" tid="253" boardid="2849" name="Pipe A1" xpos="21" ypos="446" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566040" tid="254" boardid="2849" name="Pipe A2" xpos="60" ypos="454" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566041" tid="255" boardid="2849" name="Pipe A3" xpos="21" ypos="581" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566042" tid="256" boardid="2849" name="Pipe A4" xpos="20" ypos="649" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566043" tid="257" boardid="2849" name="Pipe A5" xpos="88" ypos="647" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566044" tid="258" boardid="2849" name="Pipe A6" xpos="31" ypos="769" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566045" tid="259" boardid="2849" name="Pipe B1" xpos="147" ypos="437" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566046" tid="260" boardid="2849" name="Pipe C1" xpos="276" ypos="429" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566047" tid="261" boardid="2849" name="Pipe C2" xpos="277" ypos="479" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566048" tid="262" boardid="2849" name="Pipe C3" xpos="278" ypos="538" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566049" tid="263" boardid="2849" name="Pipe C4" xpos="278" ypos="588" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566050" tid="264" boardid="2849" name="Pipe D1" xpos="405" ypos="435" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566051" tid="265" boardid="2849" name="Pipe D2" xpos="402" ypos="483" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566052" tid="266" boardid="2849" name="Pipe D3" xpos="467" ypos="499" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566053" tid="267" boardid="2849" name="Pipe D4" xpos="487" ypos="551" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566054" tid="268" boardid="2849" name="Pipe D5" xpos="475" ypos="607" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566055" tid="269" boardid="2849" name="Pipe D6" xpos="416" ypos="637" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566056" tid="270" boardid="2849" name="Pipe D7" xpos="403" ypos="706" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566057" tid="271" boardid="2849" name="Pipe D8" xpos="401" ypos="773" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566058" tid="272" boardid="2849" name="Pipe D9" xpos="316" ypos="778" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566059" tid="273" boardid="2849" name="Pipe D10" xpos="238" ypos="777" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566060" tid="274" boardid="2849" name="Pipe E1" xpos="531" ypos="438" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566061" tid="275" boardid="2849" name="Pipe E2" xpos="532" ypos="507" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566062" tid="276" boardid="2849" name="Pipe E3" xpos="531" ypos="581" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566063" tid="277" boardid="2849" name="Pipe E4" xpos="593" ypos="607" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566064" tid="278" boardid="2849" name="Pipe E5" xpos="664" ypos="606" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566065" tid="279" boardid="2849" name="Pipe E6" xpos="729" ypos="620" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566066" tid="280" boardid="2849" name="Pipe E7" xpos="741" ypos="668" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566067" tid="281" boardid="2849" name="Pipe E8" xpos="741" ypos="725" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566068" tid="282" boardid="2849" name="Pipe F1" xpos="657" ypos="453" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566069" tid="283" boardid="2849" name="Pipe G1" xpos="786" ypos="448" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566070" tid="284" boardid="2849" name="Pipe G2" xpos="787" ypos="506" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566071" tid="285" boardid="2849" name="Pipe G3" xpos="832" ypos="521" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566072" tid="286" boardid="2849" name="Pipe G4" xpos="844" ypos="569" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566073" tid="287" boardid="2849" name="Pipe H1" xpos="914" ypos="438" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566074" tid="288" boardid="2849" name="Pipe H2" xpos="914" ypos="483" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566075" tid="289" boardid="2849" name="Pipe H3" xpos="915" ypos="539" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566076" tid="290" boardid="2849" name="Pipe H4" xpos="948" ypos="554" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566077" tid="291" boardid="2849" name="Pipe H5" xpos="958" ypos="616" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566078" tid="292" boardid="2849" name="Pipe H6" xpos="960" ypos="683" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566079" tid="293" boardid="2849" name="Pipe H7" xpos="949" ypos="746" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566080" tid="294" boardid="2849" name="Pipe H8" xpos="874" ypos="761" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566081" tid="295" boardid="2849" name="Pipe H9" xpos="826" ypos="763" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566082" tid="296" boardid="2849" name="Pipe H10" xpos="861" ypos="841" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566083" tid="297" boardid="2849" name="Pipe H11" xpos="776" ypos="855" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566084" tid="298" boardid="2849" name="Pipe H12" xpos="690" ypos="855" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566085" tid="299" boardid="2849" name="Pipe H13" xpos="597" ypos="841" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566086" tid="300" boardid="2849" name="Pipe H14" xpos="586" ypos="761" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566087" tid="301" boardid="2849" name="Pipe I1" xpos="1041" ypos="433" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566088" tid="302" boardid="2849" name="Pipe I2" xpos="1043" ypos="477" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566089" tid="303" boardid="2849" name="Pipe I3" xpos="1007" ypos="485" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566090" tid="304" boardid="2849" name="Pipe I4" xpos="990" ypos="558" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566091" tid="305" boardid="2849" name="Pipe I5" xpos="997" ypos="627" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566092" tid="306" boardid="2849" name="Pipe I6" xpos="1062" ypos="659" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566093" tid="307" boardid="2849" name="Pipe I7" xpos="1072" ypos="712" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566094" tid="308" boardid="2849" name="Pipe J1" xpos="1171" ypos="464" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566095" tid="309" boardid="2849" name="Pipe J2" xpos="1170" ypos="542" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566096" tid="310" boardid="2849" name="Pipe J3" xpos="1170" ypos="627" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566097" tid="311" boardid="2849" name="Pipe J4" xpos="1172" ypos="714" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566098" tid="312" boardid="2849" name="Pipe J5" xpos="1173" ypos="808" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566099" tid="313" boardid="2849" name="Pipe J6" xpos="1161" ypos="865" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566100" tid="314" boardid="2849" name="Pipe J7" xpos="1059" ypos="880" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566101" tid="315" boardid="2849" name="Pipe J8" xpos="943" ypos="880" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566102" tid="316" boardid="2849" name="Pipe J9" xpos="809" ypos="879" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566103" tid="317" boardid="2849" name="Pipe J10" xpos="656" ypos="882" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566104" tid="318" boardid="2849" name="Pipe J11" xpos="548" ypos="872" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1566105" tid="319" boardid="2849" name="Pipe J12" xpos="519" ypos="814" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+</territories><continents></continents><borders><border borderid="9251526" boardid="2849" fromid="33" toid="16" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251525" boardid="2849" fromid="49" toid="33" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251524" boardid="2849" fromid="63" toid="77" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251523" boardid="2849" fromid="48" toid="63" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251522" boardid="2849" fromid="32" toid="48" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251521" boardid="2849" fromid="15" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251520" boardid="2849" fromid="31" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251519" boardid="2849" fromid="47" toid="31" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251518" boardid="2849" fromid="62" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251517" boardid="2849" fromid="76" toid="62" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251516" boardid="2849" fromid="89" toid="76" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251515" boardid="2849" fromid="101" toid="89" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251514" boardid="2849" fromid="100" toid="111" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251513" boardid="2849" fromid="88" toid="100" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251512" boardid="2849" fromid="75" toid="88" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251511" boardid="2849" fromid="61" toid="75" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251510" boardid="2849" fromid="46" toid="61" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251509" boardid="2849" fromid="30" toid="46" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251508" boardid="2849" fromid="13" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251507" boardid="2849" fromid="12" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251506" boardid="2849" fromid="45" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251505" boardid="2849" fromid="60" toid="45" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251504" boardid="2849" fromid="74" toid="60" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251503" boardid="2849" fromid="87" toid="74" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251502" boardid="2849" fromid="99" toid="87" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251501" boardid="2849" fromid="110" toid="99" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251500" boardid="2849" fromid="98" toid="109" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251499" boardid="2849" fromid="86" toid="98" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251498" boardid="2849" fromid="73" toid="86" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251497" boardid="2849" fromid="59" toid="73" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251496" boardid="2849" fromid="44" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251495" boardid="2849" fromid="28" toid="44" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251494" boardid="2849" fromid="11" toid="28" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251493" boardid="2849" fromid="27" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251492" boardid="2849" fromid="43" toid="27" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251491" boardid="2849" fromid="58" toid="43" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251490" boardid="2849" fromid="72" toid="58" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251489" boardid="2849" fromid="85" toid="72" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251488" boardid="2849" fromid="97" toid="85" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251487" boardid="2849" fromid="108" toid="97" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251486" boardid="2849" fromid="96" toid="107" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251485" boardid="2849" fromid="84" toid="96" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251484" boardid="2849" fromid="71" toid="84" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251483" boardid="2849" fromid="57" toid="71" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251482" boardid="2849" fromid="42" toid="57" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251481" boardid="2849" fromid="26" toid="42" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251480" boardid="2849" fromid="9" toid="26" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251479" boardid="2849" fromid="8" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251478" boardid="2849" fromid="41" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251477" boardid="2849" fromid="56" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251476" boardid="2849" fromid="70" toid="56" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251475" boardid="2849" fromid="83" toid="70" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251474" boardid="2849" fromid="95" toid="83" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251473" boardid="2849" fromid="106" toid="95" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251472" boardid="2849" fromid="94" toid="105" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251471" boardid="2849" fromid="82" toid="94" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251470" boardid="2849" fromid="69" toid="82" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251469" boardid="2849" fromid="55" toid="69" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251468" boardid="2849" fromid="40" toid="55" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251467" boardid="2849" fromid="24" toid="40" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251466" boardid="2849" fromid="7" toid="24" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251465" boardid="2849" fromid="23" toid="6" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251464" boardid="2849" fromid="39" toid="23" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251463" boardid="2849" fromid="54" toid="39" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251462" boardid="2849" fromid="68" toid="54" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251461" boardid="2849" fromid="81" toid="68" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251460" boardid="2849" fromid="93" toid="81" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251459" boardid="2849" fromid="104" toid="93" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251458" boardid="2849" fromid="92" toid="103" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251457" boardid="2849" fromid="80" toid="92" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251456" boardid="2849" fromid="67" toid="80" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251455" boardid="2849" fromid="53" toid="67" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251454" boardid="2849" fromid="38" toid="53" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251453" boardid="2849" fromid="22" toid="38" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251452" boardid="2849" fromid="5" toid="22" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251451" boardid="2849" fromid="21" toid="4" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251450" boardid="2849" fromid="37" toid="21" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251449" boardid="2849" fromid="52" toid="37" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251448" boardid="2849" fromid="66" toid="52" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251447" boardid="2849" fromid="79" toid="66" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251446" boardid="2849" fromid="91" toid="79" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251445" boardid="2849" fromid="102" toid="91" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251444" boardid="2849" fromid="78" toid="90" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251443" boardid="2849" fromid="65" toid="78" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251442" boardid="2849" fromid="51" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251441" boardid="2849" fromid="36" toid="51" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251440" boardid="2849" fromid="20" toid="36" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251439" boardid="2849" fromid="3" toid="20" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251438" boardid="2849" fromid="50" toid="64" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251437" boardid="2849" fromid="35" toid="50" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251436" boardid="2849" fromid="19" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251435" boardid="2849" fromid="2" toid="19" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251434" boardid="2849" fromid="18" toid="34" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251433" boardid="2849" fromid="1" toid="18" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251432" boardid="2849" fromid="103" toid="102" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251431" boardid="2849" fromid="104" toid="103" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251430" boardid="2849" fromid="105" toid="104" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251429" boardid="2849" fromid="106" toid="105" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251428" boardid="2849" fromid="107" toid="106" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251427" boardid="2849" fromid="108" toid="107" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251426" boardid="2849" fromid="109" toid="108" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251425" boardid="2849" fromid="110" toid="109" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251424" boardid="2849" fromid="111" toid="110" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251423" boardid="2849" fromid="100" toid="101" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251422" boardid="2849" fromid="99" toid="100" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251421" boardid="2849" fromid="98" toid="99" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251420" boardid="2849" fromid="97" toid="98" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251419" boardid="2849" fromid="96" toid="97" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251418" boardid="2849" fromid="95" toid="96" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251417" boardid="2849" fromid="94" toid="95" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251416" boardid="2849" fromid="93" toid="94" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251415" boardid="2849" fromid="92" toid="93" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251414" boardid="2849" fromid="91" toid="92" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251413" boardid="2849" fromid="90" toid="91" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251412" boardid="2849" fromid="79" toid="78" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251411" boardid="2849" fromid="80" toid="79" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251410" boardid="2849" fromid="81" toid="80" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251409" boardid="2849" fromid="82" toid="81" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251408" boardid="2849" fromid="83" toid="82" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251407" boardid="2849" fromid="84" toid="83" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251406" boardid="2849" fromid="85" toid="84" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251405" boardid="2849" fromid="86" toid="85" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251404" boardid="2849" fromid="87" toid="86" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251403" boardid="2849" fromid="88" toid="87" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251402" boardid="2849" fromid="89" toid="88" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251401" boardid="2849" fromid="76" toid="77" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251400" boardid="2849" fromid="75" toid="76" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251399" boardid="2849" fromid="74" toid="75" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251398" boardid="2849" fromid="73" toid="74" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251397" boardid="2849" fromid="72" toid="73" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251396" boardid="2849" fromid="71" toid="72" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251395" boardid="2849" fromid="70" toid="71" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251394" boardid="2849" fromid="69" toid="70" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251393" boardid="2849" fromid="68" toid="69" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251392" boardid="2849" fromid="67" toid="68" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251391" boardid="2849" fromid="66" toid="67" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251390" boardid="2849" fromid="65" toid="66" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251389" boardid="2849" fromid="64" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251388" boardid="2849" fromid="51" toid="50" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251387" boardid="2849" fromid="52" toid="51" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251386" boardid="2849" fromid="53" toid="52" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251385" boardid="2849" fromid="54" toid="53" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251384" boardid="2849" fromid="55" toid="54" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251383" boardid="2849" fromid="56" toid="55" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251382" boardid="2849" fromid="57" toid="56" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251381" boardid="2849" fromid="58" toid="57" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251380" boardid="2849" fromid="59" toid="58" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251379" boardid="2849" fromid="60" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251378" boardid="2849" fromid="61" toid="60" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251377" boardid="2849" fromid="62" toid="61" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251376" boardid="2849" fromid="63" toid="62" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251375" boardid="2849" fromid="48" toid="49" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251374" boardid="2849" fromid="47" toid="48" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251373" boardid="2849" fromid="46" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251372" boardid="2849" fromid="45" toid="46" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251371" boardid="2849" fromid="44" toid="45" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251370" boardid="2849" fromid="43" toid="44" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251369" boardid="2849" fromid="42" toid="43" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251368" boardid="2849" fromid="41" toid="42" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251367" boardid="2849" fromid="40" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251366" boardid="2849" fromid="39" toid="40" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251365" boardid="2849" fromid="38" toid="39" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251364" boardid="2849" fromid="37" toid="38" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251363" boardid="2849" fromid="36" toid="37" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251362" boardid="2849" fromid="35" toid="36" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251361" boardid="2849" fromid="34" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251360" boardid="2849" fromid="19" toid="18" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251359" boardid="2849" fromid="20" toid="19" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251358" boardid="2849" fromid="21" toid="20" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251357" boardid="2849" fromid="22" toid="21" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251356" boardid="2849" fromid="23" toid="22" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251355" boardid="2849" fromid="24" toid="23" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251354" boardid="2849" fromid="25" toid="24" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251353" boardid="2849" fromid="26" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251352" boardid="2849" fromid="27" toid="26" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251351" boardid="2849" fromid="28" toid="27" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251350" boardid="2849" fromid="29" toid="28" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251349" boardid="2849" fromid="30" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251348" boardid="2849" fromid="31" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251347" boardid="2849" fromid="32" toid="31" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251346" boardid="2849" fromid="33" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251345" boardid="2849" fromid="16" toid="17" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251344" boardid="2849" fromid="15" toid="16" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251343" boardid="2849" fromid="14" toid="15" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251342" boardid="2849" fromid="13" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251341" boardid="2849" fromid="12" toid="13" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251340" boardid="2849" fromid="11" toid="12" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251339" boardid="2849" fromid="10" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251338" boardid="2849" fromid="9" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251337" boardid="2849" fromid="8" toid="9" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251336" boardid="2849" fromid="7" toid="8" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251335" boardid="2849" fromid="6" toid="7" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251334" boardid="2849" fromid="5" toid="6" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251333" boardid="2849" fromid="4" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251332" boardid="2849" fromid="3" toid="4" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251330" boardid="2849" fromid="1" toid="2" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251331" boardid="2849" fromid="2" toid="3" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="9251329" boardid="2849" fromid="0" toid="1" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+</borders><cards><card cardid="7813" boardid="2849" cardtype="C" cardname="Planes" cardext="0" />
+<card cardid="7811" boardid="2849" cardtype="A" cardname="Troops" cardext="0" />
+<card cardid="7812" boardid="2849" cardtype="B" cardname="Tanks" cardext="0" />
+</cards><rules boardid="2849" card_switch="On" card_escalation="c1" card_capture="On" card_non_empty="On" card_max_accrual="5" card_start="1" card_increment="1" card_reset="0" card_rampup_value="0" card_rampup_amount="0" card_acount="18" card_bcount="18" card_ccount="18" card_wcount="2" teamplay_enabled="Yes" team_vision="On" team_unit_placement="Off" team_unit_transfer="Off" team_card_transfer="Off" attacker_dice_sides="6" defender_dice_sides="6" attack_chance="60" defend_chance="75" resolution_type="0" return_to_placement="Off" return_to_attack="Off" num_attacks="Unlimited" num_fortifies="1" fortify_type="bordered" multiple_attack="On" bonus_multiplier="1" bonus_per_x_territories="3" min_bonus_units="20" elimination_bonus="0" reserves_capture="On" reinforce_allow="Unlimited" turn_order="seat" max_reserve_units="0" max_territory_units="Unlimited" initial_setup="Scenario based" capital_cities="Off" capital_capture="On" capital_assimilation="0" capital_destroy_unallocated="On" initial_units_type="Territory" initial_units_count="3" decrement_initial="5" decrement_floor="20" initial_territory_selection="Automatic" initial_unit_placement="Automatic" neutral_count="Low" abandon_territories="Off" abandon_revert="Immediately" fog="None" fog_override="Yes" game_history="Show" lock_seat_colors="Off" lock_seat_order="Off" lock_starting_bonus="Color" allow_seat_selection="None" predefined_teams="Off" reinforce_attack="Off" unit_pumping="On" fatigue_amount="0" fatigue_turns="1" order_overloading="Off" order_limit="Unlimited" team_factory_production="Off" factory_auto_assign="0" /><colors><color color_name="Red" color_code="16711680" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="1" /><color color_name="Green" color_code="32768" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="2" /><color color_name="Blue" color_code="4474111" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="3" /><color color_name="Black" color_code="0" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="4" /><color color_name="Orange" color_code="16753920" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="5" /><color color_name="Purple" color_code="8388736" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="6" /><color color_name="Grey" color_code="6710886" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="7" /><color color_name="Cyan" color_code="65535" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="8" /><color color_name="Lime" color_code="65280" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="9" /><color color_name="Pink" color_code="16761035" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="10" /><color color_name="Yellow" color_code="16776960" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="11" /><color color_name="Navy" color_code="1118592" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="12" /><color color_name="Brown" color_code="10824234" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="13" /><color color_name="Violet" color_code="15631086" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="14" /><color color_name="Khaki" color_code="39321" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="15" /><color color_name="SkyBlue" color_code="8900346" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="16" /></colors></WarGearXML>

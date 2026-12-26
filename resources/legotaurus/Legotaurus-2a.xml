@@ -1,0 +1,843 @@
+<?xml version='1.0' encoding='utf-8'?><WarGearXML><board boardid="4147" boardname="Legotaurus" version_major="0" version_minor="1" min_players="0" max_players="0" available_players="2,3,4" designer="558baf49c45e3cc9081a2763b6536158" description="PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+cm91Z2ggaWRlYXM6PC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+LSAzIHVuaXRzIHRoYXQgY2FuIG1vdmUgZnJvbSBjb3JuZXJzIHRvIGNlbnRlciAobGltaXQgNT8gbW92ZXMuIGV2ZW4gZGljZT8pPC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+LSBzcGlkZXJzIHdpbGwgaGF2ZSB3ZWJzIG9mIG5ldXRyYWwgMXMgYmxvY2tpbmcgdGhlIHdheTwvRk9OVD48L1A+PC9URVhURk9STUFUPjxURVhURk9STUFUIExFQURJTkc9IjIiPjxQIEFMSUdOPSJMRUZUIj48Rk9OVCBGQUNFPSJWZXJkYW5hIiBTSVpFPSIxMCIgQ09MT1I9IiMwMDAwMDAiIExFVFRFUlNQQUNJTkc9IjAiIEtFUk5JTkc9IjAiPiogYWJpbGl0eSB0byAmYXBvcztibG9jayZhcG9zOyB1c2luZyBibG9ja3Mgb2YgMiBmcm9tIGVkZ2VzIC0gd2lsbCBhdHRhY2sgZnJvbSBsaWdodCBncmV5IHR1cnJldHMgPC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+ICAgICAgLSBnZXQgMiB1bml0cyBwZXIgdHVybiB0byBwbGFjZSBpbiBvbmUgb2YgdGhlIHR1cnJldHMsIHdpbGwgbmVlZCB0byB1c2UgMiBhdHRhY2tzIHRvIHVzZTwvRk9OVD48L1A+PC9URVhURk9STUFUPjxURVhURk9STUFUIExFQURJTkc9IjIiPjxQIEFMSUdOPSJMRUZUIj48Rk9OVCBGQUNFPSJWZXJkYW5hIiBTSVpFPSIxMCIgQ09MT1I9IiMwMDAwMDAiIExFVFRFUlNQQUNJTkc9IjAiIEtFUk5JTkc9IjAiPiAgICAgIC0gZmFjdG9yaWVzPyBwbGFjZW1lbnQ/IGlmIG1heCBvZiAxIG9uIGJvYWQsIGhvdyB0byBnZXQgYm90aCB1bml0cyBzaWRlIGJ5IHNpZGUsIGFzIG9wcG9zZWQgdG8gY29ybmVyIHRvIGNvcm5lciBvciBzaW5nbGVzIGFsbCBvdmVyLi4uLjwvRk9OVD48L1A+PC9URVhURk9STUFUPjxURVhURk9STUFUIExFQURJTkc9IjIiPjxQIEFMSUdOPSJMRUZUIj48Rk9OVCBGQUNFPSJWZXJkYW5hIiBTSVpFPSIxMCIgQ09MT1I9IiMwMDAwMDAiIExFVFRFUlNQQUNJTkc9IjAiIEtFUk5JTkc9IjAiPi0gbG9zZSBhbGwgMyB1bml0cyB5b3UmYXBvcztyZSBzY3Jld2VkPzwvRk9OVD48L1A+PC9URVhURk9STUFUPjxURVhURk9STUFUIExFQURJTkc9IjIiPjxQIEFMSUdOPSJMRUZUIj48Rk9OVCBGQUNFPSJWZXJkYW5hIiBTSVpFPSIxMCIgQ09MT1I9IiMwMDAwMDAiIExFVFRFUlNQQUNJTkc9IjAiIEtFUk5JTkc9IjAiPi0gZ2V0IG9udG8geW91ciBwZWRlc3RhbCB0byBlbnRlciB0ZW1wbGUsIGdldCBhIGJvbnVzIHRvIGF0dGFjayB0ZW1wbGU8L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD48VEVYVEZPUk1BVCBMRUFESU5HPSIyIj48UCBBTElHTj0iTEVGVCI+PEZPTlQgRkFDRT0iVmVyZGFuYSIgU0laRT0iMTAiIENPTE9SPSIjMDAwMDAwIiBMRVRURVJTUEFDSU5HPSIwIiBLRVJOSU5HPSIwIj4tIHRlbXBsZSBkZWZlbnNlIGJvbnVzLCBhdHRhY2tzIGFueXdoZXJlIHdpdGggZ2F1cmFudGVlZCB3aW4gKHRvIGVsaW0gb3RoZXIgcGxheWVycyk8L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD48VEVYVEZPUk1BVCBMRUFESU5HPSIyIj48UCBBTElHTj0iTEVGVCI+PEZPTlQgRkFDRT0iVmVyZGFuYSIgU0laRT0iMTAiIENPTE9SPSIjMDAwMDAwIiBMRVRURVJTUEFDSU5HPSIwIiBLRVJOSU5HPSIwIj48L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD48VEVYVEZPUk1BVCBMRUFESU5HPSIyIj48UCBBTElHTj0iTEVGVCI+PEZPTlQgRkFDRT0iVmVyZGFuYSIgU0laRT0iMTAiIENPTE9SPSIjMDAwMDAwIiBMRVRURVJTUEFDSU5HPSIwIiBLRVJOSU5HPSIwIj4qPEZPTlQgS0VSTklORz0iMSI+KHdvcmtpbmcga2lua3Mgb3V0IGluIHRoaXMpIDwvRk9OVD48L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD4=" blocked_colors="0" price="0" boardstatus="Dev" rating_average="0" rating_bayesian="0" num_ratings="0" favorites="0" hides="0" image_extension="png" image_version="5" card_version="5" board_version="19" fill_extension="png" fog_extension="0" neutral_extension="0" fill_mode="Fill Mode" layers="Dual Layer" fog_image="Default" gameplay_type="Turn Based" createstamp="1350926707" submitstamp="0" betastamp="0" livestamp="0" updatestamp="0" gamecount="0" panel_x="0" panel_y="0" panel_width="0" panel_height="0" promoter="0" player_border="On" player_bgtransparency="Transparent" player_bgcolor="0" flags="0" last_host="0" imageversion="0" cardversion="0" attack_border_display="Circles" fortify_border_display="Arrows" scenario_name="0" scenario_boardid="0" scenario_flags="0" restricted="0" board_width="800" board_height="800" tags="0" difficulty="0" neutral_color="0" panel_enable="1" />
+<territories>
+<territory id="1719582" tid="828" boardid="4147" name="Attack1 " xpos="147" ypos="27 " max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="827" boardid="4147" name="Attack2 " xpos="651" ypos="27 " max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="826" boardid="4147" name="Attack3 " xpos="147" ypos="679" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="825" boardid="4147" name="Attack4 " xpos="651" ypos="679" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="824" boardid="4147" name="Capital1" xpos="73 " ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="823" boardid="4147" name="Capital2" xpos="726" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="822" boardid="4147" name="Capital3" xpos="73 " ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="821" boardid="4147" name="Capital4" xpos="726" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719582" tid="820" boardid="4147" name="Top6    " xpos="200" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719581" tid="819" boardid="4147" name="Top7    " xpos="221" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719580" tid="818" boardid="4147" name="Top8    " xpos="242" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719579" tid="817" boardid="4147" name="Top9    " xpos="263" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719578" tid="816" boardid="4147" name="Top10   " xpos="284" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719577" tid="815" boardid="4147" name="Top11   " xpos="305" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719576" tid="814" boardid="4147" name="Top12   " xpos="326" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719575" tid="813" boardid="4147" name="Top13   " xpos="347" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719574" tid="812" boardid="4147" name="Top14   " xpos="368" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719573" tid="811" boardid="4147" name="Top15   " xpos="389" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719572" tid="810" boardid="4147" name="Top16   " xpos="410" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719571" tid="809" boardid="4147" name="Top17   " xpos="431" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719570" tid="808" boardid="4147" name="Top18   " xpos="452" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719569" tid="807" boardid="4147" name="Top19   " xpos="473" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719568" tid="806" boardid="4147" name="Top20   " xpos="494" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719567" tid="805" boardid="4147" name="Top21   " xpos="515" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719566" tid="804" boardid="4147" name="Top22   " xpos="536" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719565" tid="803" boardid="4147" name="Top23   " xpos="557" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719564" tid="802" boardid="4147" name="Top24   " xpos="578" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719563" tid="801" boardid="4147" name="Top25   " xpos="599" ypos="27 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719562" tid="800" boardid="4147" name="Bottom6 " xpos="200" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719561" tid="799" boardid="4147" name="Bottom7 " xpos="221" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719560" tid="798" boardid="4147" name="Bottom8 " xpos="242" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719559" tid="797" boardid="4147" name="Bottom9 " xpos="263" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719558" tid="796" boardid="4147" name="Bottom10" xpos="284" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719557" tid="795" boardid="4147" name="Bottom11" xpos="305" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719556" tid="794" boardid="4147" name="Bottom12" xpos="326" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719555" tid="793" boardid="4147" name="Bottom13" xpos="347" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719554" tid="792" boardid="4147" name="Bottom14" xpos="368" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719553" tid="791" boardid="4147" name="Bottom15" xpos="389" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719552" tid="790" boardid="4147" name="Bottom16" xpos="410" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719551" tid="789" boardid="4147" name="Bottom17" xpos="431" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719550" tid="788" boardid="4147" name="Bottom18" xpos="452" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719549" tid="787" boardid="4147" name="Bottom19" xpos="473" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719548" tid="786" boardid="4147" name="Bottom20" xpos="494" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719547" tid="785" boardid="4147" name="Bottom21" xpos="515" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719546" tid="784" boardid="4147" name="Bottom22" xpos="536" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719545" tid="783" boardid="4147" name="Bottom23" xpos="557" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719544" tid="782" boardid="4147" name="Bottom24" xpos="578" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719543" tid="781" boardid="4147" name="Bottom25" xpos="599" ypos="679" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719542" tid="780" boardid="4147" name="Left_c  " xpos="73 " ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719541" tid="779" boardid="4147" name="Left_d  " xpos="73 " ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719540" tid="778" boardid="4147" name="Left_e  " xpos="73 " ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719539" tid="777" boardid="4147" name="Left_f  " xpos="73 " ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719538" tid="776" boardid="4147" name="Left_g  " xpos="73 " ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719537" tid="775" boardid="4147" name="Left_h  " xpos="73 " ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719536" tid="774" boardid="4147" name="Left_i  " xpos="73 " ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719535" tid="773" boardid="4147" name="Left_j  " xpos="73 " ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719534" tid="772" boardid="4147" name="Left_k  " xpos="73 " ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719533" tid="771" boardid="4147" name="Left_l  " xpos="73 " ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719532" tid="770" boardid="4147" name="Left_m  " xpos="73 " ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719531" tid="769" boardid="4147" name="Left_n  " xpos="73 " ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719530" tid="768" boardid="4147" name="Left_o  " xpos="73 " ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719529" tid="767" boardid="4147" name="Left_p  " xpos="73 " ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719528" tid="766" boardid="4147" name="Left_q  " xpos="73 " ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719527" tid="765" boardid="4147" name="Left_r  " xpos="73 " ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719526" tid="764" boardid="4147" name="Left_s  " xpos="73 " ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719525" tid="763" boardid="4147" name="Left_t  " xpos="73 " ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719524" tid="762" boardid="4147" name="Left_u  " xpos="73 " ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719523" tid="761" boardid="4147" name="Left_v  " xpos="73 " ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719522" tid="760" boardid="4147" name="Left_w  " xpos="73 " ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719521" tid="759" boardid="4147" name="Left_x  " xpos="73 " ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719520" tid="758" boardid="4147" name="Left_y  " xpos="73 " ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719519" tid="757" boardid="4147" name="Left_z  " xpos="73 " ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719518" tid="756" boardid="4147" name="Left_aa " xpos="73 " ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719514" tid="755" boardid="4147" name="Left_bb " xpos="73 " ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719513" tid="754" boardid="4147" name="Right_c " xpos="726" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719508" tid="753" boardid="4147" name="Right_d " xpos="726" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719507" tid="752" boardid="4147" name="Right_e " xpos="726" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719502" tid="751" boardid="4147" name="Right_f " xpos="726" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719501" tid="750" boardid="4147" name="Right_g " xpos="726" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719497" tid="749" boardid="4147" name="Right_h " xpos="726" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719496" tid="748" boardid="4147" name="Right_i " xpos="726" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719495" tid="747" boardid="4147" name="Right_j " xpos="726" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719494" tid="746" boardid="4147" name="Right_k " xpos="726" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719493" tid="745" boardid="4147" name="Right_l " xpos="726" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719492" tid="744" boardid="4147" name="Right_m " xpos="726" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719491" tid="743" boardid="4147" name="Right_n " xpos="726" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719490" tid="742" boardid="4147" name="Right_o " xpos="726" ypos="342" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1719489" tid="741" boardid="4147" name="Right_p " xpos="726" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719488" tid="740" boardid="4147" name="Right_q " xpos="726" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719486" tid="739" boardid="4147" name="Right_r " xpos="726" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719485" tid="738" boardid="4147" name="Right_s " xpos="726" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719484" tid="737" boardid="4147" name="Right_t " xpos="726" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719483" tid="736" boardid="4147" name="Right_u " xpos="726" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719481" tid="735" boardid="4147" name="Right_v " xpos="726" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719480" tid="734" boardid="4147" name="Right_w " xpos="726" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719479" tid="733" boardid="4147" name="Right_x " xpos="726" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719478" tid="732" boardid="4147" name="Right_y " xpos="726" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719477" tid="731" boardid="4147" name="Right_z " xpos="726" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719476" tid="730" boardid="4147" name="Right_aa" xpos="726" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719475" tid="729" boardid="4147" name="Right_bb" xpos="726" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719474" tid="728" boardid="4147" name="dd30    " xpos="705" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719472" tid="727" boardid="4147" name="dd29    " xpos="684" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719471" tid="726" boardid="4147" name="dd28    " xpos="663" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719470" tid="725" boardid="4147" name="dd27    " xpos="642" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719469" tid="724" boardid="4147" name="dd26    " xpos="621" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719467" tid="723" boardid="4147" name="dd25    " xpos="600" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719466" tid="722" boardid="4147" name="dd24    " xpos="579" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719465" tid="721" boardid="4147" name="dd23    " xpos="558" ypos="657" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1719464" tid="720" boardid="4147" name="dd22    " xpos="537" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719463" tid="719" boardid="4147" name="dd21    " xpos="516" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719462" tid="718" boardid="4147" name="dd20    " xpos="495" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719461" tid="717" boardid="4147" name="dd19    " xpos="474" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719460" tid="716" boardid="4147" name="dd18    " xpos="453" ypos="657" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1719459" tid="715" boardid="4147" name="dd17    " xpos="432" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719458" tid="714" boardid="4147" name="dd16    " xpos="411" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719457" tid="713" boardid="4147" name="dd15    " xpos="390" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719456" tid="712" boardid="4147" name="dd14    " xpos="369" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719455" tid="711" boardid="4147" name="dd13    " xpos="348" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719454" tid="710" boardid="4147" name="dd12    " xpos="327" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719453" tid="709" boardid="4147" name="dd11    " xpos="306" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719451" tid="708" boardid="4147" name="dd10    " xpos="285" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719450" tid="707" boardid="4147" name="dd9     " xpos="264" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719449" tid="706" boardid="4147" name="dd8     " xpos="243" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719448" tid="705" boardid="4147" name="dd7     " xpos="222" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719447" tid="704" boardid="4147" name="dd6     " xpos="201" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719446" tid="703" boardid="4147" name="dd5     " xpos="180" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719445" tid="702" boardid="4147" name="dd4     " xpos="159" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719444" tid="701" boardid="4147" name="dd3     " xpos="138" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719442" tid="700" boardid="4147" name="dd2     " xpos="117" ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719441" tid="699" boardid="4147" name="dd1     " xpos="96 " ypos="657" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719440" tid="698" boardid="4147" name="cc30    " xpos="705" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719439" tid="697" boardid="4147" name="cc29    " xpos="684" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719438" tid="696" boardid="4147" name="cc28    " xpos="663" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719437" tid="695" boardid="4147" name="cc27    " xpos="642" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719436" tid="694" boardid="4147" name="cc26    " xpos="621" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719435" tid="693" boardid="4147" name="cc25    " xpos="600" ypos="636" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1719434" tid="692" boardid="4147" name="cc24    " xpos="579" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719433" tid="691" boardid="4147" name="cc23    " xpos="558" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719432" tid="690" boardid="4147" name="cc22    " xpos="537" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719431" tid="689" boardid="4147" name="cc21    " xpos="516" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719430" tid="688" boardid="4147" name="cc20    " xpos="495" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719429" tid="687" boardid="4147" name="cc19    " xpos="474" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719428" tid="686" boardid="4147" name="cc18    " xpos="453" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719427" tid="685" boardid="4147" name="cc17    " xpos="432" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719426" tid="684" boardid="4147" name="cc16    " xpos="411" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719425" tid="683" boardid="4147" name="cc15    " xpos="390" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719421" tid="682" boardid="4147" name="cc14    " xpos="369" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719420" tid="681" boardid="4147" name="cc13    " xpos="348" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719419" tid="680" boardid="4147" name="cc12    " xpos="327" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719418" tid="679" boardid="4147" name="cc11    " xpos="306" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719417" tid="678" boardid="4147" name="cc10    " xpos="285" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719416" tid="677" boardid="4147" name="cc9     " xpos="264" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719415" tid="676" boardid="4147" name="cc8     " xpos="243" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719414" tid="675" boardid="4147" name="cc7     " xpos="222" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719410" tid="674" boardid="4147" name="cc6     " xpos="201" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719409" tid="673" boardid="4147" name="cc5     " xpos="180" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719408" tid="672" boardid="4147" name="cc4     " xpos="159" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719407" tid="671" boardid="4147" name="cc3     " xpos="138" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719406" tid="670" boardid="4147" name="cc2     " xpos="117" ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719405" tid="669" boardid="4147" name="cc1     " xpos="96 " ypos="636" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719404" tid="668" boardid="4147" name="bb30    " xpos="705" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719403" tid="667" boardid="4147" name="bb29    " xpos="684" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719402" tid="666" boardid="4147" name="bb28    " xpos="663" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719401" tid="665" boardid="4147" name="bb27    " xpos="642" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719400" tid="664" boardid="4147" name="bb26    " xpos="621" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719399" tid="663" boardid="4147" name="bb22    " xpos="537" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719398" tid="662" boardid="4147" name="bb21    " xpos="516" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719396" tid="661" boardid="4147" name="bb16    " xpos="411" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719395" tid="660" boardid="4147" name="bb15    " xpos="390" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719394" tid="659" boardid="4147" name="bb10    " xpos="285" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719393" tid="658" boardid="4147" name="bb9     " xpos="264" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719392" tid="657" boardid="4147" name="bb5     " xpos="180" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719391" tid="656" boardid="4147" name="bb4     " xpos="159" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719390" tid="655" boardid="4147" name="bb3     " xpos="138" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719388" tid="654" boardid="4147" name="bb2     " xpos="117" ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719387" tid="653" boardid="4147" name="bb1     " xpos="96 " ypos="615" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719385" tid="652" boardid="4147" name="aa30    " xpos="705" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719384" tid="651" boardid="4147" name="aa29    " xpos="684" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719383" tid="650" boardid="4147" name="aa27    " xpos="642" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719382" tid="649" boardid="4147" name="aa26    " xpos="621" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719381" tid="648" boardid="4147" name="aa24    " xpos="579" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719380" tid="647" boardid="4147" name="aa23    " xpos="558" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719379" tid="646" boardid="4147" name="aa22    " xpos="537" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719377" tid="645" boardid="4147" name="aa21    " xpos="516" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719376" tid="644" boardid="4147" name="aa19    " xpos="474" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719375" tid="643" boardid="4147" name="aa18    " xpos="453" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719374" tid="642" boardid="4147" name="aa17    " xpos="432" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719373" tid="641" boardid="4147" name="aa16    " xpos="411" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719372" tid="640" boardid="4147" name="aa15    " xpos="390" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719371" tid="639" boardid="4147" name="aa14    " xpos="369" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719366" tid="638" boardid="4147" name="aa13    " xpos="348" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719365" tid="637" boardid="4147" name="aa12    " xpos="327" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719364" tid="636" boardid="4147" name="aa10    " xpos="285" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719363" tid="635" boardid="4147" name="aa9     " xpos="264" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719362" tid="634" boardid="4147" name="aa8     " xpos="243" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719361" tid="633" boardid="4147" name="aa7     " xpos="222" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719360" tid="632" boardid="4147" name="aa5     " xpos="180" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719358" tid="631" boardid="4147" name="aa4     " xpos="159" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719357" tid="630" boardid="4147" name="aa2     " xpos="117" ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719355" tid="629" boardid="4147" name="aa1     " xpos="96 " ypos="594" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719354" tid="628" boardid="4147" name="z30     " xpos="705" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719353" tid="627" boardid="4147" name="z29     " xpos="684" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719352" tid="626" boardid="4147" name="z27     " xpos="642" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719351" tid="625" boardid="4147" name="z26     " xpos="621" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719350" tid="624" boardid="4147" name="z25     " xpos="600" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719349" tid="623" boardid="4147" name="z24     " xpos="579" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719344" tid="622" boardid="4147" name="z23     " xpos="558" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719343" tid="621" boardid="4147" name="z22     " xpos="537" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719342" tid="620" boardid="4147" name="z21     " xpos="516" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719341" tid="619" boardid="4147" name="z19     " xpos="474" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719340" tid="618" boardid="4147" name="z18     " xpos="453" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719339" tid="617" boardid="4147" name="z17     " xpos="432" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719338" tid="616" boardid="4147" name="z16     " xpos="411" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719336" tid="615" boardid="4147" name="z15     " xpos="390" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719335" tid="614" boardid="4147" name="z14     " xpos="369" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719332" tid="613" boardid="4147" name="z13     " xpos="348" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719331" tid="612" boardid="4147" name="z12     " xpos="327" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719328" tid="611" boardid="4147" name="z10     " xpos="285" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719327" tid="610" boardid="4147" name="z9      " xpos="264" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719324" tid="609" boardid="4147" name="z8      " xpos="243" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719323" tid="608" boardid="4147" name="z7      " xpos="222" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719320" tid="607" boardid="4147" name="z6      " xpos="201" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719319" tid="606" boardid="4147" name="z5      " xpos="180" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719317" tid="605" boardid="4147" name="z4      " xpos="159" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719316" tid="604" boardid="4147" name="z2      " xpos="117" ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719315" tid="603" boardid="4147" name="z1      " xpos="96 " ypos="573" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719314" tid="602" boardid="4147" name="y30     " xpos="705" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719313" tid="601" boardid="4147" name="y29     " xpos="684" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719312" tid="600" boardid="4147" name="y28     " xpos="663" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719311" tid="599" boardid="4147" name="y27     " xpos="642" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719310" tid="598" boardid="4147" name="y26     " xpos="621" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719309" tid="597" boardid="4147" name="y25     " xpos="600" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719308" tid="596" boardid="4147" name="y24     " xpos="579" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719307" tid="595" boardid="4147" name="y23     " xpos="558" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719306" tid="594" boardid="4147" name="y19     " xpos="474" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719305" tid="593" boardid="4147" name="y18     " xpos="453" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719304" tid="592" boardid="4147" name="y17     " xpos="432" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719303" tid="591" boardid="4147" name="y16     " xpos="411" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719302" tid="590" boardid="4147" name="y15     " xpos="390" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719301" tid="589" boardid="4147" name="y14     " xpos="369" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719300" tid="588" boardid="4147" name="y13     " xpos="348" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719299" tid="587" boardid="4147" name="y12     " xpos="327" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719298" tid="586" boardid="4147" name="y8      " xpos="243" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719297" tid="585" boardid="4147" name="y7      " xpos="222" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719296" tid="584" boardid="4147" name="y6      " xpos="201" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719295" tid="583" boardid="4147" name="y5      " xpos="180" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719294" tid="582" boardid="4147" name="y4      " xpos="159" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719293" tid="581" boardid="4147" name="y3      " xpos="138" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719292" tid="580" boardid="4147" name="y2      " xpos="117" ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719291" tid="579" boardid="4147" name="y1      " xpos="96 " ypos="552" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719290" tid="578" boardid="4147" name="x30     " xpos="705" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719289" tid="577" boardid="4147" name="x29     " xpos="684" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719288" tid="576" boardid="4147" name="x28     " xpos="663" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719287" tid="575" boardid="4147" name="x27     " xpos="642" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719286" tid="574" boardid="4147" name="x26     " xpos="621" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719285" tid="573" boardid="4147" name="x24     " xpos="579" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719284" tid="572" boardid="4147" name="x23     " xpos="558" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719283" tid="571" boardid="4147" name="x22     " xpos="537" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719282" tid="570" boardid="4147" name="x21     " xpos="516" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719281" tid="569" boardid="4147" name="x20     " xpos="495" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719280" tid="568" boardid="4147" name="x19     " xpos="474" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719279" tid="567" boardid="4147" name="x18     " xpos="453" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719278" tid="566" boardid="4147" name="x16     " xpos="411" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719277" tid="565" boardid="4147" name="x15     " xpos="390" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719276" tid="564" boardid="4147" name="x13     " xpos="348" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719275" tid="563" boardid="4147" name="x12     " xpos="327" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719274" tid="562" boardid="4147" name="x11     " xpos="306" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719273" tid="561" boardid="4147" name="x10     " xpos="285" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719272" tid="560" boardid="4147" name="x9      " xpos="264" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719271" tid="559" boardid="4147" name="x8      " xpos="243" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719270" tid="558" boardid="4147" name="x7      " xpos="222" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719269" tid="557" boardid="4147" name="x5      " xpos="180" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719268" tid="556" boardid="4147" name="x4      " xpos="159" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719267" tid="555" boardid="4147" name="x3      " xpos="138" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719266" tid="554" boardid="4147" name="x2      " xpos="117" ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719265" tid="553" boardid="4147" name="x1      " xpos="96 " ypos="531" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719264" tid="552" boardid="4147" name="w30     " xpos="705" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719263" tid="551" boardid="4147" name="w29     " xpos="684" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719262" tid="550" boardid="4147" name="w24     " xpos="579" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719261" tid="549" boardid="4147" name="w23     " xpos="558" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719260" tid="548" boardid="4147" name="w22     " xpos="537" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719259" tid="547" boardid="4147" name="w21     " xpos="516" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719258" tid="546" boardid="4147" name="w20     " xpos="495" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719257" tid="545" boardid="4147" name="w19     " xpos="474" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719256" tid="544" boardid="4147" name="w18     " xpos="453" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719255" tid="543" boardid="4147" name="w16     " xpos="411" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719254" tid="542" boardid="4147" name="w15     " xpos="390" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719253" tid="541" boardid="4147" name="w13     " xpos="348" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719252" tid="540" boardid="4147" name="w12     " xpos="327" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719251" tid="539" boardid="4147" name="w11     " xpos="306" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719246" tid="538" boardid="4147" name="w10     " xpos="285" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719245" tid="537" boardid="4147" name="w9      " xpos="264" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719240" tid="536" boardid="4147" name="w8      " xpos="243" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719239" tid="535" boardid="4147" name="w7      " xpos="222" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719236" tid="534" boardid="4147" name="w2      " xpos="117" ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719235" tid="533" boardid="4147" name="w1      " xpos="96 " ypos="510" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719230" tid="532" boardid="4147" name="v30     " xpos="705" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719229" tid="531" boardid="4147" name="v29     " xpos="684" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719224" tid="530" boardid="4147" name="v28     " xpos="663" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719223" tid="529" boardid="4147" name="v27     " xpos="642" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719222" tid="528" boardid="4147" name="v26     " xpos="621" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719221" tid="527" boardid="4147" name="v24     " xpos="579" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719219" tid="526" boardid="4147" name="v23     " xpos="558" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719218" tid="525" boardid="4147" name="v20     " xpos="495" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719216" tid="524" boardid="4147" name="v19     " xpos="474" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719215" tid="523" boardid="4147" name="v16     " xpos="411" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719213" tid="522" boardid="4147" name="v15     " xpos="390" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719212" tid="521" boardid="4147" name="v12     " xpos="327" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719211" tid="520" boardid="4147" name="v11     " xpos="306" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719210" tid="519" boardid="4147" name="v8      " xpos="243" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719209" tid="518" boardid="4147" name="v7      " xpos="222" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719208" tid="517" boardid="4147" name="v5      " xpos="180" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719207" tid="516" boardid="4147" name="v4      " xpos="159" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719206" tid="515" boardid="4147" name="v3      " xpos="138" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719205" tid="514" boardid="4147" name="v2      " xpos="117" ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719204" tid="513" boardid="4147" name="v1      " xpos="96 " ypos="489" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719203" tid="512" boardid="4147" name="u30     " xpos="705" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719202" tid="511" boardid="4147" name="u29     " xpos="684" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719200" tid="510" boardid="4147" name="u28     " xpos="663" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719199" tid="509" boardid="4147" name="u27     " xpos="642" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719197" tid="508" boardid="4147" name="u26     " xpos="621" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719196" tid="507" boardid="4147" name="u25     " xpos="600" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719194" tid="506" boardid="4147" name="u24     " xpos="579" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719193" tid="505" boardid="4147" name="u23     " xpos="558" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719192" tid="504" boardid="4147" name="u22     " xpos="537" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719191" tid="503" boardid="4147" name="u21     " xpos="516" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719189" tid="502" boardid="4147" name="u20     " xpos="495" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719188" tid="501" boardid="4147" name="u19     " xpos="474" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719186" tid="500" boardid="4147" name="u18     " xpos="453" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719185" tid="499" boardid="4147" name="u17     " xpos="432" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719183" tid="498" boardid="4147" name="u16     " xpos="411" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719182" tid="497" boardid="4147" name="u15     " xpos="390" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719181" tid="496" boardid="4147" name="u14     " xpos="369" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719180" tid="495" boardid="4147" name="u13     " xpos="348" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719179" tid="494" boardid="4147" name="u12     " xpos="327" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719178" tid="493" boardid="4147" name="u11     " xpos="306" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719177" tid="492" boardid="4147" name="u10     " xpos="285" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719176" tid="491" boardid="4147" name="u9      " xpos="264" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719175" tid="490" boardid="4147" name="u8      " xpos="243" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719174" tid="489" boardid="4147" name="u7      " xpos="222" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719173" tid="488" boardid="4147" name="u6      " xpos="201" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719172" tid="487" boardid="4147" name="u5      " xpos="180" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719170" tid="486" boardid="4147" name="u4      " xpos="159" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719169" tid="485" boardid="4147" name="u3      " xpos="138" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719167" tid="484" boardid="4147" name="u2      " xpos="117" ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719166" tid="483" boardid="4147" name="u1      " xpos="96 " ypos="468" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719164" tid="482" boardid="4147" name="t30     " xpos="705" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719163" tid="481" boardid="4147" name="t29     " xpos="684" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719162" tid="480" boardid="4147" name="t28     " xpos="663" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719161" tid="479" boardid="4147" name="t27     " xpos="642" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719160" tid="478" boardid="4147" name="t26     " xpos="621" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719159" tid="477" boardid="4147" name="t25     " xpos="600" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719158" tid="476" boardid="4147" name="t24     " xpos="579" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719157" tid="475" boardid="4147" name="t23     " xpos="558" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719156" tid="474" boardid="4147" name="t22     " xpos="537" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719155" tid="473" boardid="4147" name="t21     " xpos="516" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719154" tid="472" boardid="4147" name="t20     " xpos="495" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719153" tid="471" boardid="4147" name="t19     " xpos="474" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719152" tid="470" boardid="4147" name="t18     " xpos="453" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719150" tid="469" boardid="4147" name="t17     " xpos="432" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719149" tid="468" boardid="4147" name="t16     " xpos="411" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719148" tid="467" boardid="4147" name="t15     " xpos="390" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719147" tid="466" boardid="4147" name="t14     " xpos="369" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719146" tid="465" boardid="4147" name="t13     " xpos="348" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719145" tid="464" boardid="4147" name="t12     " xpos="327" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719143" tid="463" boardid="4147" name="t11     " xpos="306" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719142" tid="462" boardid="4147" name="t10     " xpos="285" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719141" tid="461" boardid="4147" name="t9      " xpos="264" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719140" tid="460" boardid="4147" name="t8      " xpos="243" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719139" tid="459" boardid="4147" name="t7      " xpos="222" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719138" tid="458" boardid="4147" name="t6      " xpos="201" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719137" tid="457" boardid="4147" name="t5      " xpos="180" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719136" tid="456" boardid="4147" name="t4      " xpos="159" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719135" tid="455" boardid="4147" name="t3      " xpos="138" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719134" tid="454" boardid="4147" name="t2      " xpos="117" ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719133" tid="453" boardid="4147" name="t1      " xpos="96 " ypos="447" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719132" tid="452" boardid="4147" name="s30     " xpos="705" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719131" tid="451" boardid="4147" name="s29     " xpos="684" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719130" tid="450" boardid="4147" name="s24     " xpos="579" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719129" tid="449" boardid="4147" name="s23     " xpos="558" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719128" tid="448" boardid="4147" name="s18     " xpos="453" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719127" tid="447" boardid="4147" name="s17     " xpos="432" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719126" tid="446" boardid="4147" name="s14     " xpos="369" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719125" tid="445" boardid="4147" name="s13     " xpos="348" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719124" tid="444" boardid="4147" name="s8      " xpos="243" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719123" tid="443" boardid="4147" name="s7      " xpos="222" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719122" tid="442" boardid="4147" name="s2      " xpos="117" ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719120" tid="441" boardid="4147" name="s1      " xpos="96 " ypos="426" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719119" tid="440" boardid="4147" name="r30     " xpos="705" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719118" tid="439" boardid="4147" name="r29     " xpos="684" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719117" tid="438" boardid="4147" name="r27     " xpos="642" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719116" tid="437" boardid="4147" name="r26     " xpos="621" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719115" tid="436" boardid="4147" name="r24     " xpos="579" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719113" tid="435" boardid="4147" name="r23     " xpos="558" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719112" tid="434" boardid="4147" name="r21     " xpos="516" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719111" tid="433" boardid="4147" name="r20     " xpos="495" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719110" tid="432" boardid="4147" name="r19     " xpos="474" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719109" tid="431" boardid="4147" name="r18     " xpos="453" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719108" tid="430" boardid="4147" name="r17     " xpos="432" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719107" tid="429" boardid="4147" name="r16     " xpos="411" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719106" tid="428" boardid="4147" name="r15     " xpos="390" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719105" tid="427" boardid="4147" name="r14     " xpos="369" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719104" tid="426" boardid="4147" name="r13     " xpos="348" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719103" tid="425" boardid="4147" name="r12     " xpos="327" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719102" tid="424" boardid="4147" name="r11     " xpos="306" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719101" tid="423" boardid="4147" name="r10     " xpos="285" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719099" tid="422" boardid="4147" name="r8      " xpos="243" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719098" tid="421" boardid="4147" name="r7      " xpos="222" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719096" tid="420" boardid="4147" name="r5      " xpos="180" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719095" tid="419" boardid="4147" name="r4      " xpos="159" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719093" tid="418" boardid="4147" name="r2      " xpos="117" ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719092" tid="417" boardid="4147" name="r1      " xpos="96 " ypos="405" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719091" tid="416" boardid="4147" name="q30     " xpos="705" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719090" tid="415" boardid="4147" name="q29     " xpos="684" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719089" tid="414" boardid="4147" name="q27     " xpos="642" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719088" tid="413" boardid="4147" name="q26     " xpos="621" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719087" tid="412" boardid="4147" name="q24     " xpos="579" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719086" tid="411" boardid="4147" name="q23     " xpos="558" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719085" tid="410" boardid="4147" name="q21     " xpos="516" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719084" tid="409" boardid="4147" name="q20     " xpos="495" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719083" tid="408" boardid="4147" name="q19     " xpos="474" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719082" tid="407" boardid="4147" name="q18     " xpos="453" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719080" tid="406" boardid="4147" name="q17     " xpos="432" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719079" tid="405" boardid="4147" name="q16     " xpos="411" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719077" tid="404" boardid="4147" name="q15     " xpos="390" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719076" tid="403" boardid="4147" name="q14     " xpos="369" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719074" tid="402" boardid="4147" name="q13     " xpos="348" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719073" tid="401" boardid="4147" name="q12     " xpos="327" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719072" tid="400" boardid="4147" name="q11     " xpos="306" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719071" tid="399" boardid="4147" name="q10     " xpos="285" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719069" tid="398" boardid="4147" name="q8      " xpos="243" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719068" tid="397" boardid="4147" name="q7      " xpos="222" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719066" tid="396" boardid="4147" name="q5      " xpos="180" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719065" tid="395" boardid="4147" name="q4      " xpos="159" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719063" tid="394" boardid="4147" name="q2      " xpos="117" ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719062" tid="393" boardid="4147" name="q1      " xpos="96 " ypos="384" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719061" tid="392" boardid="4147" name="p30     " xpos="705" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719060" tid="391" boardid="4147" name="p29     " xpos="684" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719059" tid="390" boardid="4147" name="p28     " xpos="663" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719058" tid="389" boardid="4147" name="p27     " xpos="642" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719057" tid="388" boardid="4147" name="p26     " xpos="621" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719056" tid="387" boardid="4147" name="p25     " xpos="600" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719055" tid="386" boardid="4147" name="p24     " xpos="579" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719054" tid="385" boardid="4147" name="p23     " xpos="558" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719053" tid="384" boardid="4147" name="p22     " xpos="537" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719052" tid="383" boardid="4147" name="p21     " xpos="516" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719050" tid="382" boardid="4147" name="p20     " xpos="495" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719049" tid="381" boardid="4147" name="p18     " xpos="453" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719047" tid="380" boardid="4147" name="p17     " xpos="432" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719046" tid="379" boardid="4147" name="p16     " xpos="411" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719044" tid="378" boardid="4147" name="p15     " xpos="390" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719043" tid="377" boardid="4147" name="p14     " xpos="369" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719042" tid="376" boardid="4147" name="p13     " xpos="348" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719041" tid="375" boardid="4147" name="p11     " xpos="306" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719036" tid="374" boardid="4147" name="p10     " xpos="285" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719035" tid="373" boardid="4147" name="p9      " xpos="264" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719030" tid="372" boardid="4147" name="p8      " xpos="243" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719029" tid="371" boardid="4147" name="p7      " xpos="222" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719026" tid="370" boardid="4147" name="p6      " xpos="201" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719025" tid="369" boardid="4147" name="p5      " xpos="180" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719020" tid="368" boardid="4147" name="p4      " xpos="159" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719019" tid="367" boardid="4147" name="p3      " xpos="138" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719014" tid="366" boardid="4147" name="p2      " xpos="117" ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719013" tid="365" boardid="4147" name="p1      " xpos="96 " ypos="363" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719012" tid="364" boardid="4147" name="o30     " xpos="705" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719011" tid="363" boardid="4147" name="o29     " xpos="684" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719010" tid="362" boardid="4147" name="o28     " xpos="663" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719009" tid="361" boardid="4147" name="o27     " xpos="642" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719008" tid="360" boardid="4147" name="o26     " xpos="621" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719007" tid="359" boardid="4147" name="o25     " xpos="600" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719006" tid="358" boardid="4147" name="o24     " xpos="579" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719005" tid="357" boardid="4147" name="o23     " xpos="558" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719004" tid="356" boardid="4147" name="o22     " xpos="537" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719003" tid="355" boardid="4147" name="o21     " xpos="516" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719002" tid="354" boardid="4147" name="o20     " xpos="495" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719001" tid="353" boardid="4147" name="o18     " xpos="453" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1719000" tid="352" boardid="4147" name="o17     " xpos="432" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718999" tid="351" boardid="4147" name="o16     " xpos="411" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718998" tid="350" boardid="4147" name="o15     " xpos="390" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718997" tid="349" boardid="4147" name="o14     " xpos="369" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718996" tid="348" boardid="4147" name="o13     " xpos="348" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718995" tid="347" boardid="4147" name="o11     " xpos="306" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718994" tid="346" boardid="4147" name="o10     " xpos="285" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718993" tid="345" boardid="4147" name="o9      " xpos="264" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718992" tid="344" boardid="4147" name="o8      " xpos="243" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718991" tid="343" boardid="4147" name="o7      " xpos="222" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718990" tid="342" boardid="4147" name="o6      " xpos="201" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718989" tid="341" boardid="4147" name="o5      " xpos="180" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718988" tid="340" boardid="4147" name="o4      " xpos="159" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718987" tid="339" boardid="4147" name="o3      " xpos="138" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718986" tid="338" boardid="4147" name="o2      " xpos="117" ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718985" tid="337" boardid="4147" name="o1      " xpos="96 " ypos="342" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718984" tid="336" boardid="4147" name="n30     " xpos="705" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718983" tid="335" boardid="4147" name="n29     " xpos="684" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718982" tid="334" boardid="4147" name="n27     " xpos="642" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718981" tid="333" boardid="4147" name="n26     " xpos="621" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718980" tid="332" boardid="4147" name="n24     " xpos="579" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718979" tid="331" boardid="4147" name="n23     " xpos="558" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718978" tid="330" boardid="4147" name="n21     " xpos="516" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718977" tid="329" boardid="4147" name="n20     " xpos="495" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718976" tid="328" boardid="4147" name="n19     " xpos="474" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718975" tid="327" boardid="4147" name="n18     " xpos="453" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718974" tid="326" boardid="4147" name="n17     " xpos="432" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718973" tid="325" boardid="4147" name="n16     " xpos="411" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718972" tid="324" boardid="4147" name="n15     " xpos="390" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718971" tid="323" boardid="4147" name="n14     " xpos="369" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718970" tid="322" boardid="4147" name="n13     " xpos="348" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718969" tid="321" boardid="4147" name="n12     " xpos="327" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718968" tid="320" boardid="4147" name="n11     " xpos="306" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718967" tid="319" boardid="4147" name="n10     " xpos="285" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718966" tid="318" boardid="4147" name="n8      " xpos="243" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718965" tid="317" boardid="4147" name="n7      " xpos="222" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718964" tid="316" boardid="4147" name="n5      " xpos="180" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718963" tid="315" boardid="4147" name="n4      " xpos="159" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718962" tid="314" boardid="4147" name="n2      " xpos="117" ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718961" tid="313" boardid="4147" name="n1      " xpos="96 " ypos="321" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718960" tid="312" boardid="4147" name="m30     " xpos="705" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718959" tid="311" boardid="4147" name="m29     " xpos="684" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718958" tid="310" boardid="4147" name="m27     " xpos="642" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718957" tid="309" boardid="4147" name="m26     " xpos="621" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718956" tid="308" boardid="4147" name="m24     " xpos="579" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718955" tid="307" boardid="4147" name="m23     " xpos="558" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718954" tid="306" boardid="4147" name="m21     " xpos="516" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718953" tid="305" boardid="4147" name="m20     " xpos="495" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718952" tid="304" boardid="4147" name="m19     " xpos="474" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718951" tid="303" boardid="4147" name="m18     " xpos="453" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718950" tid="302" boardid="4147" name="m17     " xpos="432" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718949" tid="301" boardid="4147" name="m16     " xpos="411" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718948" tid="300" boardid="4147" name="m15     " xpos="390" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718946" tid="299" boardid="4147" name="m14     " xpos="369" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718945" tid="298" boardid="4147" name="m13     " xpos="348" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718942" tid="297" boardid="4147" name="m12     " xpos="327" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718941" tid="296" boardid="4147" name="m11     " xpos="306" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718938" tid="295" boardid="4147" name="m10     " xpos="285" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718937" tid="294" boardid="4147" name="m8      " xpos="243" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718934" tid="293" boardid="4147" name="m7      " xpos="222" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718933" tid="292" boardid="4147" name="m5      " xpos="180" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718930" tid="291" boardid="4147" name="m4      " xpos="159" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718929" tid="290" boardid="4147" name="m2      " xpos="117" ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718927" tid="289" boardid="4147" name="m1      " xpos="96 " ypos="300" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718926" tid="288" boardid="4147" name="l30     " xpos="705" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718925" tid="287" boardid="4147" name="l29     " xpos="684" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718924" tid="286" boardid="4147" name="l24     " xpos="579" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718923" tid="285" boardid="4147" name="l23     " xpos="558" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718922" tid="284" boardid="4147" name="l18     " xpos="453" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718921" tid="283" boardid="4147" name="l17     " xpos="432" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718916" tid="282" boardid="4147" name="l14     " xpos="369" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718915" tid="281" boardid="4147" name="l13     " xpos="348" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718914" tid="280" boardid="4147" name="l8      " xpos="243" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718913" tid="279" boardid="4147" name="l7      " xpos="222" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718912" tid="278" boardid="4147" name="l2      " xpos="117" ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718911" tid="277" boardid="4147" name="l1      " xpos="96 " ypos="279" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718910" tid="276" boardid="4147" name="k30     " xpos="705" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718908" tid="275" boardid="4147" name="k29     " xpos="684" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718907" tid="274" boardid="4147" name="k28     " xpos="663" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718905" tid="273" boardid="4147" name="k27     " xpos="642" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718904" tid="272" boardid="4147" name="k26     " xpos="621" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718903" tid="271" boardid="4147" name="k25     " xpos="600" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718902" tid="270" boardid="4147" name="k24     " xpos="579" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718901" tid="269" boardid="4147" name="k23     " xpos="558" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718900" tid="268" boardid="4147" name="k22     " xpos="537" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718899" tid="267" boardid="4147" name="k21     " xpos="516" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718894" tid="266" boardid="4147" name="k20     " xpos="495" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718893" tid="265" boardid="4147" name="k19     " xpos="474" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718892" tid="264" boardid="4147" name="k18     " xpos="453" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718891" tid="263" boardid="4147" name="k17     " xpos="432" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718890" tid="262" boardid="4147" name="k16     " xpos="411" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718889" tid="261" boardid="4147" name="k15     " xpos="390" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718888" tid="260" boardid="4147" name="k14     " xpos="369" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718886" tid="259" boardid="4147" name="k13     " xpos="348" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718885" tid="258" boardid="4147" name="k12     " xpos="327" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718884" tid="257" boardid="4147" name="k11     " xpos="306" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718883" tid="256" boardid="4147" name="k10     " xpos="285" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718882" tid="255" boardid="4147" name="k9      " xpos="264" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718881" tid="254" boardid="4147" name="k8      " xpos="243" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718880" tid="253" boardid="4147" name="k7      " xpos="222" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718878" tid="252" boardid="4147" name="k6      " xpos="201" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718877" tid="251" boardid="4147" name="k5      " xpos="180" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718875" tid="250" boardid="4147" name="k4      " xpos="159" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718874" tid="249" boardid="4147" name="k3      " xpos="138" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718873" tid="248" boardid="4147" name="k2      " xpos="117" ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718872" tid="247" boardid="4147" name="k1      " xpos="96 " ypos="258" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718871" tid="246" boardid="4147" name="j30     " xpos="705" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718870" tid="245" boardid="4147" name="j29     " xpos="684" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718869" tid="244" boardid="4147" name="j28     " xpos="663" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718867" tid="243" boardid="4147" name="j27     " xpos="642" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718866" tid="242" boardid="4147" name="j26     " xpos="621" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718865" tid="241" boardid="4147" name="j25     " xpos="600" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718864" tid="240" boardid="4147" name="j24     " xpos="579" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718863" tid="239" boardid="4147" name="j23     " xpos="558" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718862" tid="238" boardid="4147" name="j22     " xpos="537" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718861" tid="237" boardid="4147" name="j21     " xpos="516" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718860" tid="236" boardid="4147" name="j20     " xpos="495" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718859" tid="235" boardid="4147" name="j19     " xpos="474" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718858" tid="234" boardid="4147" name="j18     " xpos="453" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718857" tid="233" boardid="4147" name="j17     " xpos="432" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718856" tid="232" boardid="4147" name="j16     " xpos="411" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718855" tid="231" boardid="4147" name="j15     " xpos="390" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718851" tid="230" boardid="4147" name="j14     " xpos="369" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718850" tid="229" boardid="4147" name="j13     " xpos="348" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718849" tid="228" boardid="4147" name="j12     " xpos="327" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718848" tid="227" boardid="4147" name="j11     " xpos="306" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718847" tid="226" boardid="4147" name="j10     " xpos="285" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718846" tid="225" boardid="4147" name="j9      " xpos="264" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718845" tid="224" boardid="4147" name="j8      " xpos="243" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718844" tid="223" boardid="4147" name="j7      " xpos="222" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718840" tid="222" boardid="4147" name="j6      " xpos="201" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718839" tid="221" boardid="4147" name="j5      " xpos="180" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718838" tid="220" boardid="4147" name="j4      " xpos="159" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718837" tid="219" boardid="4147" name="j3      " xpos="138" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718836" tid="218" boardid="4147" name="j2      " xpos="117" ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718835" tid="217" boardid="4147" name="j1      " xpos="96 " ypos="237" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718834" tid="216" boardid="4147" name="i30     " xpos="705" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718833" tid="215" boardid="4147" name="i29     " xpos="684" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718832" tid="214" boardid="4147" name="i28     " xpos="663" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718831" tid="213" boardid="4147" name="i27     " xpos="642" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718830" tid="212" boardid="4147" name="i26     " xpos="621" ypos="216" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1718829" tid="211" boardid="4147" name="i24     " xpos="579" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718828" tid="210" boardid="4147" name="i23     " xpos="558" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718827" tid="209" boardid="4147" name="i20     " xpos="495" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718826" tid="208" boardid="4147" name="i19     " xpos="474" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718825" tid="207" boardid="4147" name="i16     " xpos="411" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718824" tid="206" boardid="4147" name="i15     " xpos="390" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718823" tid="205" boardid="4147" name="i12     " xpos="327" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718821" tid="204" boardid="4147" name="i11     " xpos="306" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718820" tid="203" boardid="4147" name="i8      " xpos="243" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718819" tid="202" boardid="4147" name="i7      " xpos="222" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718818" tid="201" boardid="4147" name="i5      " xpos="180" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718817" tid="200" boardid="4147" name="i4      " xpos="159" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718816" tid="199" boardid="4147" name="i3      " xpos="138" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718815" tid="198" boardid="4147" name="i2      " xpos="117" ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718814" tid="197" boardid="4147" name="i1      " xpos="96 " ypos="216" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718812" tid="196" boardid="4147" name="h30     " xpos="705" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718811" tid="195" boardid="4147" name="h29     " xpos="684" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718810" tid="194" boardid="4147" name="h24     " xpos="579" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718809" tid="193" boardid="4147" name="h23     " xpos="558" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718808" tid="192" boardid="4147" name="h22     " xpos="537" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718807" tid="191" boardid="4147" name="h21     " xpos="516" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718806" tid="190" boardid="4147" name="h20     " xpos="495" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718805" tid="189" boardid="4147" name="h19     " xpos="474" ypos="195" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1718804" tid="188" boardid="4147" name="h18     " xpos="453" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718803" tid="187" boardid="4147" name="h16     " xpos="411" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718802" tid="186" boardid="4147" name="h15     " xpos="390" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718801" tid="185" boardid="4147" name="h13     " xpos="348" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718800" tid="184" boardid="4147" name="h12     " xpos="327" ypos="195" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1718799" tid="183" boardid="4147" name="h11     " xpos="306" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718798" tid="182" boardid="4147" name="h10     " xpos="285" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718796" tid="181" boardid="4147" name="h9      " xpos="264" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718795" tid="180" boardid="4147" name="h8      " xpos="243" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718794" tid="179" boardid="4147" name="h7      " xpos="222" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718793" tid="178" boardid="4147" name="h2      " xpos="117" ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718791" tid="177" boardid="4147" name="h1      " xpos="96 " ypos="195" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718790" tid="176" boardid="4147" name="g30     " xpos="705" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718789" tid="175" boardid="4147" name="g29     " xpos="684" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718788" tid="174" boardid="4147" name="g28     " xpos="663" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718787" tid="173" boardid="4147" name="g27     " xpos="642" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718786" tid="172" boardid="4147" name="g26     " xpos="621" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718785" tid="171" boardid="4147" name="g24     " xpos="579" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718784" tid="170" boardid="4147" name="g23     " xpos="558" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718782" tid="169" boardid="4147" name="g22     " xpos="537" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718781" tid="168" boardid="4147" name="g21     " xpos="516" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718780" tid="167" boardid="4147" name="g20     " xpos="495" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718779" tid="166" boardid="4147" name="g19     " xpos="474" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718777" tid="165" boardid="4147" name="g18     " xpos="453" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718776" tid="164" boardid="4147" name="g16     " xpos="411" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718775" tid="163" boardid="4147" name="g15     " xpos="390" ypos="174" max_units="2" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1718774" tid="162" boardid="4147" name="g13     " xpos="348" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718773" tid="161" boardid="4147" name="g12     " xpos="327" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718772" tid="160" boardid="4147" name="g11     " xpos="306" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718771" tid="159" boardid="4147" name="g10     " xpos="285" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718770" tid="158" boardid="4147" name="g9      " xpos="264" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718769" tid="157" boardid="4147" name="g8      " xpos="243" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718768" tid="156" boardid="4147" name="g7      " xpos="222" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718764" tid="155" boardid="4147" name="g5      " xpos="180" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718763" tid="154" boardid="4147" name="g4      " xpos="159" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718758" tid="153" boardid="4147" name="g3      " xpos="138" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718757" tid="152" boardid="4147" name="g2      " xpos="117" ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718752" tid="151" boardid="4147" name="g1      " xpos="96 " ypos="174" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718751" tid="150" boardid="4147" name="f30     " xpos="705" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718747" tid="149" boardid="4147" name="f29     " xpos="684" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718746" tid="148" boardid="4147" name="f28     " xpos="663" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718745" tid="147" boardid="4147" name="f27     " xpos="642" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718744" tid="146" boardid="4147" name="f26     " xpos="621" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718743" tid="145" boardid="4147" name="f25     " xpos="600" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718742" tid="144" boardid="4147" name="f24     " xpos="579" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718741" tid="143" boardid="4147" name="f23     " xpos="558" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718740" tid="142" boardid="4147" name="f19     " xpos="474" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718739" tid="141" boardid="4147" name="f18     " xpos="453" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718738" tid="140" boardid="4147" name="f17     " xpos="432" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718737" tid="139" boardid="4147" name="f16     " xpos="411" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718736" tid="138" boardid="4147" name="f15     " xpos="390" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718735" tid="137" boardid="4147" name="f14     " xpos="369" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718734" tid="136" boardid="4147" name="f13     " xpos="348" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718733" tid="135" boardid="4147" name="f12     " xpos="327" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718732" tid="134" boardid="4147" name="f8      " xpos="243" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718731" tid="133" boardid="4147" name="f7      " xpos="222" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718730" tid="132" boardid="4147" name="f6      " xpos="201" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718729" tid="131" boardid="4147" name="f5      " xpos="180" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718728" tid="130" boardid="4147" name="f4      " xpos="159" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718727" tid="129" boardid="4147" name="f3      " xpos="138" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718726" tid="128" boardid="4147" name="f2      " xpos="117" ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718725" tid="127" boardid="4147" name="f1      " xpos="96 " ypos="153" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718724" tid="126" boardid="4147" name="e30     " xpos="705" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718723" tid="125" boardid="4147" name="e29     " xpos="684" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718722" tid="124" boardid="4147" name="e27     " xpos="642" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718721" tid="123" boardid="4147" name="e26     " xpos="621" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718720" tid="122" boardid="4147" name="e25     " xpos="600" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718719" tid="121" boardid="4147" name="e24     " xpos="579" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718718" tid="120" boardid="4147" name="e23     " xpos="558" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718717" tid="119" boardid="4147" name="e22     " xpos="537" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718716" tid="118" boardid="4147" name="e21     " xpos="516" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718715" tid="117" boardid="4147" name="e19     " xpos="474" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718714" tid="116" boardid="4147" name="e18     " xpos="453" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718713" tid="115" boardid="4147" name="e17     " xpos="432" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718712" tid="114" boardid="4147" name="e16     " xpos="411" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718711" tid="113" boardid="4147" name="e15     " xpos="390" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718710" tid="112" boardid="4147" name="e14     " xpos="369" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718709" tid="111" boardid="4147" name="e13     " xpos="348" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718708" tid="110" boardid="4147" name="e12     " xpos="327" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718707" tid="109" boardid="4147" name="e10     " xpos="285" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718706" tid="108" boardid="4147" name="e9      " xpos="264" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718705" tid="107" boardid="4147" name="e8      " xpos="243" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718704" tid="106" boardid="4147" name="e7      " xpos="222" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718703" tid="105" boardid="4147" name="e6      " xpos="201" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718702" tid="104" boardid="4147" name="e5      " xpos="180" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718701" tid="103" boardid="4147" name="e4      " xpos="159" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718700" tid="102" boardid="4147" name="e2      " xpos="117" ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718699" tid="101" boardid="4147" name="e1      " xpos="96 " ypos="132" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718698" tid="100" boardid="4147" name="d30     " xpos="705" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718697" tid="99 " boardid="4147" name="d29     " xpos="684" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718696" tid="98 " boardid="4147" name="d27     " xpos="642" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718695" tid="97 " boardid="4147" name="d26     " xpos="621" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718694" tid="96 " boardid="4147" name="d24     " xpos="579" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718693" tid="95 " boardid="4147" name="d23     " xpos="558" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718692" tid="94 " boardid="4147" name="d22     " xpos="537" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718691" tid="93 " boardid="4147" name="d21     " xpos="516" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718690" tid="92 " boardid="4147" name="d19     " xpos="474" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718689" tid="91 " boardid="4147" name="d18     " xpos="453" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718688" tid="90 " boardid="4147" name="d17     " xpos="432" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718687" tid="89 " boardid="4147" name="d16     " xpos="411" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718686" tid="88 " boardid="4147" name="d15     " xpos="390" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718685" tid="87 " boardid="4147" name="d14     " xpos="369" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718684" tid="86 " boardid="4147" name="d13     " xpos="348" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="85 " boardid="4147" name="d12     " xpos="327" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="84 " boardid="4147" name="d10     " xpos="285" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="83 " boardid="4147" name="d9      " xpos="264" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="82 " boardid="4147" name="d8      " xpos="243" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="81 " boardid="4147" name="d7      " xpos="222" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="80 " boardid="4147" name="d5      " xpos="180" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="79 " boardid="4147" name="d4      " xpos="159" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="78 " boardid="4147" name="d2      " xpos="117" ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="77 " boardid="4147" name="d1      " xpos="96 " ypos="111" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="76 " boardid="4147" name="c30     " xpos="705" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="75 " boardid="4147" name="c29     " xpos="684" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="74 " boardid="4147" name="c28     " xpos="663" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="73 " boardid="4147" name="c27     " xpos="642" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="72 " boardid="4147" name="c26     " xpos="621" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="71 " boardid="4147" name="c22     " xpos="537" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="70 " boardid="4147" name="c21     " xpos="516" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="69 " boardid="4147" name="c16     " xpos="411" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="68 " boardid="4147" name="c15     " xpos="390" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="67 " boardid="4147" name="c10     " xpos="285" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="66 " boardid="4147" name="c9      " xpos="264" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="65 " boardid="4147" name="c5      " xpos="180" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="64 " boardid="4147" name="c4      " xpos="159" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="63 " boardid="4147" name="c3      " xpos="138" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="62 " boardid="4147" name="c2      " xpos="117" ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="61 " boardid="4147" name="c1      " xpos="96 " ypos="90 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="60 " boardid="4147" name="b30     " xpos="705" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="59 " boardid="4147" name="b29     " xpos="684" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="58 " boardid="4147" name="b28     " xpos="663" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="57 " boardid="4147" name="b27     " xpos="642" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="56 " boardid="4147" name="b26     " xpos="621" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="55 " boardid="4147" name="b25     " xpos="600" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="54 " boardid="4147" name="b24     " xpos="579" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="53 " boardid="4147" name="b23     " xpos="558" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="52 " boardid="4147" name="b22     " xpos="537" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="51 " boardid="4147" name="b21     " xpos="516" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="50 " boardid="4147" name="b20     " xpos="495" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="49 " boardid="4147" name="b19     " xpos="474" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="48 " boardid="4147" name="b18     " xpos="453" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="47 " boardid="4147" name="b17     " xpos="432" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="46 " boardid="4147" name="b16     " xpos="411" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="45 " boardid="4147" name="b15     " xpos="390" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="44 " boardid="4147" name="b14     " xpos="369" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="43 " boardid="4147" name="b13     " xpos="348" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="42 " boardid="4147" name="b12     " xpos="327" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="41 " boardid="4147" name="b11     " xpos="306" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="40 " boardid="4147" name="b10     " xpos="285" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="39 " boardid="4147" name="b9      " xpos="264" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="38 " boardid="4147" name="b8      " xpos="243" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="37 " boardid="4147" name="b7      " xpos="222" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="36 " boardid="4147" name="b6      " xpos="201" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="35 " boardid="4147" name="b5      " xpos="180" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="34 " boardid="4147" name="b4      " xpos="159" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="33 " boardid="4147" name="b3      " xpos="138" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="32 " boardid="4147" name="b2      " xpos="117" ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="31 " boardid="4147" name="b1      " xpos="96 " ypos="69 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="30 " boardid="4147" name="a30     " xpos="705" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="29 " boardid="4147" name="a29     " xpos="684" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="28 " boardid="4147" name="a28     " xpos="663" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="27 " boardid="4147" name="a27     " xpos="642" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="26 " boardid="4147" name="a26     " xpos="621" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="25 " boardid="4147" name="a25     " xpos="600" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="24 " boardid="4147" name="a24     " xpos="579" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="23 " boardid="4147" name="a23     " xpos="558" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="22 " boardid="4147" name="a22     " xpos="537" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="21 " boardid="4147" name="a21     " xpos="516" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="20 " boardid="4147" name="a20     " xpos="495" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="19 " boardid="4147" name="a19     " xpos="474" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="18 " boardid="4147" name="a18     " xpos="453" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="17 " boardid="4147" name="a17     " xpos="432" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="16 " boardid="4147" name="a16     " xpos="411" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="15 " boardid="4147" name="a15     " xpos="390" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="14 " boardid="4147" name="a14     " xpos="369" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="13 " boardid="4147" name="a13     " xpos="348" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="12 " boardid="4147" name="a12     " xpos="327" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="11 " boardid="4147" name="a11     " xpos="306" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="10 " boardid="4147" name="a10     " xpos="285" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="9  " boardid="4147" name="a9      " xpos="264" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="8  " boardid="4147" name="a8      " xpos="243" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="7  " boardid="4147" name="a7      " xpos="222" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="6  " boardid="4147" name="a6      " xpos="201" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="5  " boardid="4147" name="a5      " xpos="180" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="4  " boardid="4147" name="a4      " xpos="159" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="3  " boardid="4147" name="a3      " xpos="138" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="2  " boardid="4147" name="a2      " xpos="117" ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="1  " boardid="4147" name="a1      " xpos="96 " ypos="48 " max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1718683" tid="" boardid="4147" name="a1  " xpos=" 96" ypos=" 48" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+</territories>
+<continents></continents>
+<borders>
+<border borderid="15662555" boardid="4147" fromid="4" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+</borders>
+<cards>
+<card cardid="11848" boardid="4147" cardtype="A" cardname="Troops" cardext="png" />
+<card cardid="11849" boardid="4147" cardtype="B" cardname="Tanks" cardext="png" />
+<card cardid="11850" boardid="4147" cardtype="C" cardname="Planes" cardext="png" />
+<card cardid="11851" boardid="4147" cardtype="W" cardname="0" cardext="png" />
+</cards>
+<rules boardid="4147" card_switch="On" card_escalation="c1" card_capture="On" card_non_empty="On" card_max_accrual="5" card_start="1" card_increment="2" card_reset="0" card_rampup_value="0" card_rampup_amount="0" card_acount="18" card_bcount="18" card_ccount="18" card_wcount="2" teamplay_enabled="Yes" team_vision="On" team_unit_placement="Off" team_unit_transfer="Off" team_card_transfer="Off" attacker_dice_sides="6" defender_dice_sides="6" attack_chance="60" defend_chance="75" resolution_type="0" return_to_placement="Off" return_to_attack="Off" num_attacks="Unlimited" num_fortifies="1" fortify_type="bordered" multiple_attack="On" bonus_multiplier="1" bonus_per_x_territories="3" min_bonus_units="3" elimination_bonus="0" reserves_capture="On" reinforce_allow="Unlimited" turn_order="seat" max_reserve_units="0" max_territory_units="Unlimited" initial_setup="Random" capital_cities="Off" capital_capture="On" capital_assimilation="0" capital_destroy_unallocated="On" initial_units_type="Territory" initial_units_count="3" decrement_initial="5" decrement_floor="20" initial_territory_selection="Automatic" initial_unit_placement="Automatic" neutral_count="Low" abandon_territories="Off" abandon_revert="Immediately" fog="None" fog_override="Yes" game_history="Show" lock_seat_colors="Off" lock_seat_order="Off" lock_starting_bonus="Color" allow_seat_selection="None" predefined_teams="Off" reinforce_attack="Off" unit_pumping="On" fatigue_amount="0" fatigue_turns="1" order_overloading="Off" order_limit="Unlimited" team_factory_production="Off" factory_auto_assign="0" /><colors><color color_name="Red" color_code="16711680" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="1" /><color color_name="Green" color_code="32768" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="2" /><color color_name="Blue" color_code="4474111" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="3" /><color color_name="Black" color_code="0" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="4" /><color color_name="Orange" color_code="16753920" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="5" /><color color_name="Purple" color_code="8388736" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="6" /><color color_name="Grey" color_code="6710886" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="7" /><color color_name="Cyan" color_code="65535" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="8" /><color color_name="Lime" color_code="65280" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="9" /><color color_name="Pink" color_code="16761035" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="10" /><color color_name="Yellow" color_code="16776960" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="11" /><color color_name="Navy" color_code="1118592" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="12" /><color color_name="Brown" color_code="10824234" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="Default" seat="13" /><color color_name="Violet" color_code="15631086" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="14" /><color color_name="Khaki" color_code="39321" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="15" /><color color_name="SkyBlue" color_code="8900346" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="16" /></colors></WarGearXML>

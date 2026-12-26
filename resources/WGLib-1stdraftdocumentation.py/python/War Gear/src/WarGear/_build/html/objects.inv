@@ -1,0 +1,22 @@
+# Sphinx inventory version 1
+# Project: WarGear
+# Version: 0.1
+WGLib mod index.html
+WGLib.WGMap.loadMapFromFile method index.html
+WGLib.WGMap.createBoard method index.html
+WGLib.WGMap.printDOM method index.html
+WGLib.SquareGridWGMap class index.html
+WGLib.WGMap.getNeighbors method index.html
+WGLib.WGMap.deleteTerritory method index.html
+WGLib.testKnightTour function index.html
+WGLib.SquareGridWGMap.createBlockContinents method index.html
+WGLib.SquareGridWGMap.addSquareBorders method index.html
+WGLib.WGMap.addContinentFromElements method index.html
+WGLib.WGMap.saveMapToFile method index.html
+WGLib.WGMap.getTerritoryElement method index.html
+WGLib.WGMap.getNeighborsFromID method index.html
+WGLib.WGMap.addContinent method index.html
+WGLib.SquareGridWGMap.createTerritories method index.html
+WGLib.WGMap.addBorder method index.html
+WGLib.testHordify function index.html
+WGLib.WGMap class index.html

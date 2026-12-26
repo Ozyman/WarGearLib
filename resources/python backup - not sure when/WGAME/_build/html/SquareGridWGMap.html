@@ -1,0 +1,167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    
+    <title>Documentation for SquareGridWGMap &mdash; WGLib v0.1 documentation</title>
+    <link rel="stylesheet" href="_static/default.css" type="text/css" />
+    <link rel="stylesheet" href="_static/pygments.css" type="text/css" />
+    <script type="text/javascript">
+      var DOCUMENTATION_OPTIONS = {
+        URL_ROOT:    '#',
+        VERSION:     '0.1',
+        COLLAPSE_MODINDEX: false,
+        FILE_SUFFIX: '.html',
+        HAS_SOURCE:  true
+      };
+    </script>
+    <script type="text/javascript" src="_static/jquery.js"></script>
+    <script type="text/javascript" src="_static/doctools.js"></script>
+    <link rel="top" title="WGLib v0.1 documentation" href="index.html" />
+    <link rel="next" title="Documentation for MazeWGMap" href="MazeWGMap.html" />
+    <link rel="prev" title="Documentation for WGMap" href="WGMap.html" /> 
+  </head>
+  <body>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             accesskey="M">modules</a> |</li>
+        <li class="right" >
+          <a href="MazeWGMap.html" title="Documentation for MazeWGMap"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="WGMap.html" title="Documentation for WGMap"
+             accesskey="P">previous</a> |</li>
+        <li><a href="index.html">WGLib v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body">
+            
+  <div class="section" id="module-WGLib">
+<h1>Documentation for SquareGridWGMap<a class="headerlink" href="#module-WGLib" title="Permalink to this headline">¶</a></h1>
+<dl class="class">
+<dt id="WGLib.SquareGridWGMap">
+<em class="property">class </em><tt class="descclassname">WGLib.</tt><tt class="descname">SquareGridWGMap</tt><a class="headerlink" href="#WGLib.SquareGridWGMap" title="Permalink to this definition">¶</a></dt>
+<dd><p>Extends :class:WGMap class for maps on a rectangular grid</p>
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.addBorderToCoordinate">
+<tt class="descname">addBorderToCoordinate</tt><big>(</big><em>fromID</em>, <em>toRow</em>, <em>toCol</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.addBorderToCoordinate" title="Permalink to this definition">¶</a></dt>
+<dd>Add a border between fromID and the continent at toRow,toCol</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.addSquareBorders">
+<tt class="descname">addSquareBorders</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.addSquareBorders" title="Permalink to this definition">¶</a></dt>
+<dd><p>Adds borders for a grid created by createTerritories.  All arguments are ints. (incomplete)</p>
+<div class="admonition warning">
+<p class="first admonition-title">Warning</p>
+<p class="last">This function does not work yet.</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.connectSeperateGroups">
+<tt class="descname">connectSeperateGroups</tt><big>(</big><em>territoryID=None</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.connectSeperateGroups" title="Permalink to this definition">¶</a></dt>
+<dd>Find territory groups that are not connected, and join them up.
+Assumes territories adjacent on the map can share a border.</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.createBlockContinents">
+<tt class="descname">createBlockContinents</tt><big>(</big><em>bonus</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.createBlockContinents" title="Permalink to this definition">¶</a></dt>
+<dd><p>Creates continents of every 2x2 block.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>self.rows,self.cols (int): The number of rows/columns of territories.</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.createTerritories">
+<tt class="descname">createTerritories</tt><big>(</big><em>xOrigin=10</em>, <em>yOrigin=10</em>, <em>xOffset=20</em>, <em>yOffset=20</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.createTerritories" title="Permalink to this definition">¶</a></dt>
+<dd><dl class="docutils">
+<dt>Args:</dt>
+<dd>rows,cols (int): The number of rows/columns of territories. 
+xOrigin,yOrigin (int): The position of the upper left grid box.  
+xOffset,yOffset (int): The width of the grid boxes.</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.getTerritoryName">
+<tt class="descname">getTerritoryName</tt><big>(</big><em>row</em>, <em>col</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.getTerritoryName" title="Permalink to this definition">¶</a></dt>
+<dd>Calculate the territory name from arguments</dd></dl>
+
+</dd></dl>
+
+</div>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar">
+        <div class="sphinxsidebarwrapper">
+            <h4>Previous topic</h4>
+            <p class="topless"><a href="WGMap.html"
+                                  title="previous chapter">Documentation for WGMap</a></p>
+            <h4>Next topic</h4>
+            <p class="topless"><a href="MazeWGMap.html"
+                                  title="next chapter">Documentation for MazeWGMap</a></p>
+	    <!--
+            <h3>This Page</h3>
+            <ul class="this-page-menu">
+              <li><a href="_sources/SquareGridWGMap.txt"
+                     rel="nofollow">Show Source</a></li>
+            </ul>
+	    -->
+          <div id="searchbox" style="display: none">
+            <h3>Quick search</h3>
+              <form class="search" action="search.html" method="get">
+                <input type="text" name="q" size="18" />
+                <input type="submit" value="Go" />
+                <input type="hidden" name="check_keywords" value="yes" />
+                <input type="hidden" name="area" value="default" />
+              </form>
+              <p class="searchtip" style="font-size: 90%">
+              Enter search terms or a module, class or function name.
+              </p>
+          </div>
+          <script type="text/javascript">$('#searchbox').show(0);</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             >modules</a> |</li>
+        <li class="right" >
+          <a href="MazeWGMap.html" title="Documentation for MazeWGMap"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="WGMap.html" title="Documentation for WGMap"
+             >previous</a> |</li>
+        <li><a href="index.html">WGLib v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>
+    <div class="footer">
+      &copy; Copyright 2010, Ozyman.
+      Created using <a href="http://sphinx.pocoo.org/">Sphinx</a> 0.6.4.
+    </div>
+  </body>
+</html>

@@ -1,5 +1,6 @@
 # from xml.dom.minidom import parse, Document, parseString
 from xml.dom.minidom import parse, parseString
+# import xml.etree.ElementTree as ET --- is this better than minidom?  TODO: research
 # import random
 import re
 from math import floor, fabs
@@ -17,6 +18,7 @@ import networkx as nx
 # import noise
 import csv
 import pickle
+
 
 # from . import KnightWGMap
 # import KnightWGMap
@@ -1018,6 +1020,31 @@ class WGMap(object):
         tid = int(territoryElement.getAttribute("tid"))
         return self.getBorderElementsByTerritoryID(tid)
 
+    # a function to yield all border elements for iteration over
+    def getAllBorderElements(self):
+        '''
+        Generator that yields all border elements in the map.
+        '''
+        for border in self.DOM.getElementsByTagName("border"):
+            yield border
+
+    # a function to yield all continent elements for iteration over
+    def getAllContinentElements(self):
+        '''
+        Generator that yields all continent elements in the map.
+        '''
+        for continent in self.DOM.getElementsByTagName("continent"):
+            yield continent
+
+
+    # a function to yield all territory elements for iteration over
+    def getAllTerritoryElements(self):
+        '''
+        Generator that yields all territory elements in the map.
+        '''
+        for territory in self.DOM.getElementsByTagName("territory"):
+            yield territory
+
     def getTerritoryElement(self, identifier):
         '''
         Get the territory Element based upon a name or territory ID.
@@ -1154,30 +1181,37 @@ class WGMap(object):
             border_types_allowed = ["Default", "Attack Only"]
         neighbors = set()
         tid = str(territoryID)
-        # print("borderTypesAllowed",borderTypesAllowed
+        #print("borderTypesAllowed",borderTypesAllowed
+
         for border in self.DOM.getElementsByTagName("border"):
-            print("toid:",border.getAttribute("toid"),"fromid:",border.getAttribute("fromid"), "type",border.getAttribute("type"))
-            if tid == border.getAttribute("fromid"):
-                print( "looking for t:",border.getAttribute("toid"))
+            print(f"getNeighborsFromID -- target: {tid} toid: {border.getAttribute("toid")} fromid: {border.getAttribute("fromid")} type: {border.getAttribute("type")}")
+            print(f"tid: {repr(tid)} type: {type(tid)}")
+            print(f"from id: {repr(border.getAttribute('fromid'))} type: {type(border.getAttribute('fromid'))}")
+            if str(tid).strip() == str(border.getAttribute("fromid")).strip():
+                #print( "looking for t:",border.getAttribute("toid"))
                 neighbor = self.getTerritoryElement(border.getAttribute("toid"))
-                print("comparing:",neighborRegex,neighbor.getAttribute("name"),re.search(neighborRegex,neighbor.getAttribute("name")))
+                #print("comparing:",neighborRegex,neighbor.getAttribute("name"),re.search(neighborRegex,neighbor.getAttribute("name")))
                 if ((direction == "either" or direction == "from") and None != re.search(neighborRegex,
                                                                                          neighbor.getAttribute("name"))
                         and border.getAttribute("type") in border_types_allowed):
                     neighbors.add(neighbor)
                     print("adding",neighbor.getAttribute("name"))
+                else:
+                    print(f"not adding {neighbor.getAttribute("name")} due to regex {neighborRegex} or border type: {border.getAttribute("type")} vs. allowed {border_types_allowed}")
 
-            if tid == border.getAttribute("toid"):
-                print("looking for f:",border.getAttribute("fromid"))
+            if str(tid).strip() == str(border.getAttribute("toid")).strip():
+                #print("looking for f:",border.getAttribute("fromid"))
                 neighbor = self.getTerritoryElement(border.getAttribute("fromid"))
-                print("comparing:",neighborRegex,neighbor.getAttribute("name"),re.search(neighborRegex,neighbor.getAttribute("name")))
+                #print("comparing:",neighborRegex,neighbor.getAttribute("name"),re.search(neighborRegex,neighbor.getAttribute("name")))
                 if ((direction == "either" or direction == "to") and None != re.search(neighborRegex,
                                                                                        neighbor.getAttribute("name"))
                         and border.getAttribute("type") in border_types_allowed):
                     neighbors.add(neighbor)
                     print("adding",neighbor.getAttribute("name"))
-        print("found neighbors:",neighbors)
-        .0
+                else:
+                    print(f"not adding {neighbor.getAttribute("name")} due to regex {neighborRegex} or border type: {border.getAttribute("type")} vs. allowed {border_types_allowed}")
+        #print("found neighbors:",neighbors)
+
         return neighbors
 
         # todo: cache this?
@@ -1644,6 +1678,36 @@ class WGMap(object):
         else:
             bordersElements[0].appendChild(newBorderElement)
 
+
+    # add an already constructed territory element
+    def addTerritoryFromElement(self, territoryElement):
+        '''
+
+        :param territoryElement:
+        :return:
+        '''
+
+        # print("adding territory",name,xpos,ypos
+        # get max tid (or 0) & start at one greater
+        maxTID = 0
+        for territory in self.DOM.getElementsByTagName("territory"):
+            if (maxTID < 1 + int(territory.getAttribute("tid"))):
+                maxTID = 1 + int(territory.getAttribute("tid"))
+
+        territoryElement.setAttribute("tid", str(maxTID))
+
+        territoriesElements = self.DOM.getElementsByTagName("territories")
+        if (territoriesElements == None or territoriesElements.length == 0):
+            territoriesElement = self.DOM.createElement("territories")
+            wge = self.DOM.getElementsByTagName("WarGearXML")[0]
+            wge.appendChild(territoriesElement)
+            territoriesElement.appendChild(territoryElement)
+        else:
+            territoriesElements[0].appendChild(territoryElement)
+
+        return maxTID
+
+
     def addTerritory(self, name, xpos, ypos, maxUnits="0", **kwargs):
         '''
     Adds a territory.  Arguments correspond to attributes of the new territory element.
@@ -1659,32 +1723,23 @@ class WGMap(object):
 
         # print("adding territory",name,xpos,ypos
         # get max tid (or 0) & start at one greater
-        maxTID = 0
-        for territory in self.DOM.getElementsByTagName("territory"):
-            if (maxTID < 1 + int(territory.getAttribute("tid"))):
-                maxTID = 1 + int(territory.getAttribute("tid"))
 
         newTerritoryElement = self.DOM.createElement("territory")
         newTerritoryElement.setAttribute("name", str(name))
         newTerritoryElement.setAttribute("xpos", str(int(xpos)))
         newTerritoryElement.setAttribute("ypos", str(int(ypos)))
         newTerritoryElement.setAttribute("max_units", str(int(maxUnits)))
-        newTerritoryElement.setAttribute("tid", str(maxTID))
 
         for key, value in kwargs.items():
             newTerritoryElement.setAttribute(key, value)
 
-        territoriesElements = self.DOM.getElementsByTagName("territories")
-        if (territoriesElements == None or territoriesElements.length == 0):
-            territoriesElement = self.DOM.createElement("territories")
-            wge = self.DOM.getElementsByTagName("WarGearXML")[0]
-            wge.appendChild(territoriesElement)
-            territoriesElement.appendChild(newTerritoryElement)
+        newID = self.addTerritoryFromElement(newTerritoryElement)
 
-        else:
-            territoriesElements[0].appendChild(newTerritoryElement)
+        if self.debug:
+            print(f"addTerritory -- {newTerritoryElement.toxml()}")
 
-        return maxTID
+
+        return newID
 
     def addContinentFromElements(self, continentName, territoryElementList, bonus=1):
         '''
@@ -1700,6 +1755,7 @@ class WGMap(object):
             territoryIDList.append(tid)
         territoryIDsString = ",".join(territoryIDList)
         self.addContinent(continentName, territoryIDsString, bonus)
+
 
     def addContinent(self, continentName, memberIDs, bonus=1, factory=-1, factoryType="Standard"):
         '''
@@ -1742,7 +1798,7 @@ class WGMap(object):
         newContinentElement.setAttribute("factory_type", str(factoryType))
 
         continentsElements = self.DOM.getElementsByTagName("continents")
-        #    print("adding continent",str(newContinentElement)
+        #print("adding continent",str(newContinentElement))
         if (continentsElements == None or len(continentsElements) == 0):
             continentsElement = self.DOM.createElement("continents")
             continentsElement.appendChild(newContinentElement)
@@ -2784,10 +2840,10 @@ def addHandDHordes():
 
     # wgmap.hordify(1,"","Ocean.*","Ocean")
     wgmap.deleteAllContinents(False)
-    wgmap.hordify(1, "", "\(1\)", "\(1\)")
-    wgmap.hordify(1, "", "\(2\)", "\(2\)")
-    wgmap.hordify(1, "", "\(3\)", "\(3\)")
-    wgmap.hordify(1, "", "\(4\)", "\(4\)")
+    wgmap.hordify(1, "", r"\(1\)", r"\(1\)")
+    wgmap.hordify(1, "", r"\(2\)", r"\(2\)")
+    wgmap.hordify(1, "", r"\(3\)", r"\(3\)")
+    wgmap.hordify(1, "", r"\(4\)", r"\(4\)")
     wgmap.save_map_to_file('//DISKSTATION/data/wargear development/test/hillsanddales/out.xml', False)
 
 
@@ -3464,10 +3520,10 @@ def twoSetsInSixCards():
 def setupJanuary6():
     wgmap = WGMap()
     wgmap.load_map_from_file('//DISKSTATION/data/wargear development/January 6, 2021/January 6, 2021(6).xml')
-    wgmap.hordify(1, "", "\[O\]", "\[O\]")
-    wgmap.hordify(2, "", "\[I\]", "\[I\]")
-    wgmap.addViewBordersToNeighbors(3,"\[I\]","\[I\]")
-    wgmap.addViewBordersToNeighbors(3,"\[O\]","\[O\]")
+    wgmap.hordify(1, "", r"\[O\]", r"\[O\]")
+    wgmap.hordify(2, "", r"\[I\]", r"\[I\]")
+    wgmap.addViewBordersToNeighbors(3,r"\[I\]",r"\[I\]")
+    wgmap.addViewBordersToNeighbors(3,r"\[O\]",r"\[O\]")
     wgmap.save_map_to_file(
         '//DISKSTATION/data/wargear development/January 6, 2021/January6.xml', True)
 

@@ -1,0 +1,10 @@
+.. WGMap documentation master file, created by
+   hand
+ 
+Documentation for WGMap
+===================================
+.. automodule:: WGLib
+
+.. autoclass:: WGMap
+   :members:
+

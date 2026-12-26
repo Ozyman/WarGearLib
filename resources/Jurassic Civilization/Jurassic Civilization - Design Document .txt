@@ -1,0 +1,47 @@
+Return to attack
+Abandon on - territories do not retain ownership
+
+
+New Shallow Sea Territories - Starts with 5 neutrals - each territory is +1 units/turn
+New Deep Sea Territories - Starts with 7 neutrals - each territory is +1 Industry points & +1 science points for hordes
+
+
+Add Wonders of the World
+- 8 wonders - 4 on each side of the board - bronze, silver, gold, platinum\
+- Each has a ??? symbol that can be attacked from:
+	- capitals with units @ -1
+	- industry @ +0
+	- possibly a specific tech?  - how would I identify this on the board? - same symbol as the tech.
+
+
+- Bronze - Great Library - Counts as a laboratory  (Alexander's Library)
+- Bronze - +1 units hordes factory on land territories.
+- Silver - 
+- Silver -
+- Gold - 
+- Gold - 
+- Platinum - Apollo Program - win game in 3 turns.
+- 
+
+Add Industry Points (shield icon)
+- Territories with shield give you industry points each turn.
+
+Add Culture Points (smiley icon)
+- Every territory gives you 1 culture point each turn + 1 culture point for hordes bonus. 
+- Each Science tech gives you culture points each turn.  +1 per level
+- Each 
+
+Change of techs - 
+Artillery - capital + 2 away.
+Rockets - capital + 5 away.
+ICBM - entire world
+NICBM - entire world + 2 attack
+
+
+
+Steps
+1 - Outline world map - 
+2 - Create territories & Continents on world map.
+3 - Create borders, cards, etc. for simple version
+
+3 - Decide on capital locations

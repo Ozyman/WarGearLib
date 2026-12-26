@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<map>
+  <territory id="2805000" tid="0" boardid="9892" name="Noricum" xpos="781" ypos="535" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled"/>
+  <territory id="2805001" tid="1" boardid="9892" name="Cappadocia" xpos="340" ypos="185" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled"/>
+  <territory id="2805002" tid="2" boardid="9892" name="Bithynia" xpos="245" ypos="181" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled"/>
+  <territory id="2805003" tid="3" boardid="9892" name="Sicilia" xpos="526" ypos="639" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled"/>
+  <territory id="2805004" tid="4" boardid="9892" name="Pontus" xpos="1104" ypos="785" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled"/>
+  <territory id="2805005" tid="5" boardid="9892" name="Judaea" xpos="903" ypos="807" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled"/>
+</map>

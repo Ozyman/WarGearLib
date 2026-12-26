@@ -1,0 +1,211 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    
+    <title>Welcome to WarGear’s documentation! &mdash; WarGear v0.1 documentation</title>
+    <link rel="stylesheet" href="_static/default.css" type="text/css" />
+    <link rel="stylesheet" href="_static/pygments.css" type="text/css" />
+    <script type="text/javascript">
+      var DOCUMENTATION_OPTIONS = {
+        URL_ROOT:    '#',
+        VERSION:     '0.1',
+        COLLAPSE_MODINDEX: false,
+        FILE_SUFFIX: '.html',
+        HAS_SOURCE:  true
+      };
+    </script>
+    <script type="text/javascript" src="_static/jquery.js"></script>
+    <script type="text/javascript" src="_static/doctools.js"></script>
+    <link rel="top" title="WarGear v0.1 documentation" href="#" /> 
+  </head>
+  <body>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             accesskey="M">modules</a> |</li>
+        <li><a href="#">WarGear v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body">
+            
+  <div class="section" id="module-WGLib">
+<h1>Welcome to WarGear&#8217;s documentation!<a class="headerlink" href="#module-WGLib" title="Permalink to this headline">¶</a></h1>
+<p>Contents:</p>
+<ul class="simple">
+</ul>
+<dl class="class">
+<dt id="WGLib.SquareGridWGMap">
+<em class="property">class </em><tt class="descclassname">WGLib.</tt><tt class="descname">SquareGridWGMap</tt><a class="headerlink" href="#WGLib.SquareGridWGMap" title="Permalink to this definition">¶</a></dt>
+<dd><p>Extends WGMap for maps on a rectangular grid</p>
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.addSquareBorders">
+<tt class="descname">addSquareBorders</tt><big>(</big><em>numRows</em>, <em>numCols</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.addSquareBorders" title="Permalink to this definition">¶</a></dt>
+<dd>Adds borders for a grid created by createTerritories.  All arguments are ints. (incomplete)</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.createBlockContinents">
+<tt class="descname">createBlockContinents</tt><big>(</big><em>rows</em>, <em>cols</em>, <em>bonus</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.createBlockContinents" title="Permalink to this definition">¶</a></dt>
+<dd>creates continents of every 2x2 block</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.SquareGridWGMap.createTerritories">
+<tt class="descname">createTerritories</tt><big>(</big><em>numRows</em>, <em>numCols</em>, <em>xOrigin=10</em>, <em>yOrigin=10</em>, <em>xOffset=20</em>, <em>yOffset=20</em><big>)</big><a class="headerlink" href="#WGLib.SquareGridWGMap.createTerritories" title="Permalink to this definition">¶</a></dt>
+<dd>xOrigin,yOrigin is the position of the upper left grid box.  offsets are width of the grid boxes (all ints)</dd></dl>
+
+</dd></dl>
+
+<dl class="class">
+<dt id="WGLib.WGMap">
+<em class="property">class </em><tt class="descclassname">WGLib.</tt><tt class="descname">WGMap</tt><a class="headerlink" href="#WGLib.WGMap" title="Permalink to this definition">¶</a></dt>
+<dd><p>load, save, store and access a WarGear map</p>
+<dl class="method">
+<dt id="WGLib.WGMap.addBorder">
+<tt class="descname">addBorder</tt><big>(</big><em>fromid</em>, <em>toid</em>, <em>direction='Two-way'</em>, <em>type='Default'</em>, <em>ftattackmod='0'</em>, <em>ftdefendmod='0'</em>, <em>tfattackmod='0'</em>, <em>tfdefendmod='0'</em>, <em>ftattackmin='0'</em>, <em>ftdefendmin='0'</em>, <em>tfattackmin='0'</em>, <em>tfdefendmin='0'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addBorder" title="Permalink to this definition">¶</a></dt>
+<dd>a &#8220;borders&#8221; element is created if it does not already exist</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.addContinent">
+<tt class="descname">addContinent</tt><big>(</big><em>continentName</em>, <em>memberIDsString</em>, <em>bonus=1</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addContinent" title="Permalink to this definition">¶</a></dt>
+<dd>a &#8220;continents&#8221; element is created if it does not already exist</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.addContinentFromElements">
+<tt class="descname">addContinentFromElements</tt><big>(</big><em>continentName</em>, <em>territoryElementList</em>, <em>bonus=1</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addContinentFromElements" title="Permalink to this definition">¶</a></dt>
+<dd>territoryElementList is the list of members</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.createBoard">
+<tt class="descname">createBoard</tt><big>(</big><em>boardName</em>, <em>versionMaj='1'</em>, <em>versionMin='0'</em>, <em>minPlayers='2'</em>, <em>maxPlayers='16'</em>, <em>availablePlayers='2</em>, <em>3</em>, <em>4</em>, <em>5</em>, <em>7</em>, <em>8</em>, <em>9</em>, <em>10</em>, <em>12</em>, <em>13</em>, <em>14</em>, <em>15</em>, <em>16'</em>, <em>gameplayType='Turn Based'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.createBoard" title="Permalink to this definition">¶</a></dt>
+<dd>all arguments are strings</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.deleteTerritory">
+<tt class="descname">deleteTerritory</tt><big>(</big><em>territory</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.deleteTerritory" title="Permalink to this definition">¶</a></dt>
+<dd>territory can be a Name or ID</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getNeighbors">
+<tt class="descname">getNeighbors</tt><big>(</big><em>territoryElement</em>, <em>direction='either'</em>, <em>neighborRegex='.*'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getNeighbors" title="Permalink to this definition">¶</a></dt>
+<dd>direction is &#8220;to&#8221;, &#8220;from&#8221;, or &#8220;either&#8221;</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getNeighborsFromID">
+<tt class="descname">getNeighborsFromID</tt><big>(</big><em>territoryID</em>, <em>direction='either'</em>, <em>neighborRegex='.*'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getNeighborsFromID" title="Permalink to this definition">¶</a></dt>
+<dd>direction is &#8220;to&#8221;, &#8220;from&#8221;, or &#8220;either&#8221;</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getTerritoryElement">
+<tt class="descname">getTerritoryElement</tt><big>(</big><em>identifier</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getTerritoryElement" title="Permalink to this definition">¶</a></dt>
+<dd>identifier can be a Name or ID</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.loadMapFromFile">
+<tt class="descname">loadMapFromFile</tt><big>(</big><em>filePath</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.loadMapFromFile" title="Permalink to this definition">¶</a></dt>
+<dd>Fills in the WGMap state from a file</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.printDOM">
+<tt class="descname">printDOM</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.printDOM" title="Permalink to this definition">¶</a></dt>
+<dd>Prints the state of the DOM to stdout</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.saveMapToFile">
+<tt class="descname">saveMapToFile</tt><big>(</big><em>filePath</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.saveMapToFile" title="Permalink to this definition">¶</a></dt>
+<dd><p>Save the XML to the provided file at filePath</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>filePath (str):</dd>
+</dl>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">saveMapToFile</span><span class="p">(</span><span class="o">//</span><span class="n">SERVER</span><span class="o">/</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="nb">map</span><span class="o">/</span><span class="n">MapName</span><span class="o">.</span><span class="n">xml</span><span class="p">)</span>    
+</pre></div>
+</div>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="function">
+<dt id="WGLib.testHordify">
+<tt class="descclassname">WGLib.</tt><tt class="descname">testHordify</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.testHordify" title="Permalink to this definition">¶</a></dt>
+<dd>Testing - Hordify</dd></dl>
+
+<dl class="function">
+<dt id="WGLib.testKnightTour">
+<tt class="descclassname">WGLib.</tt><tt class="descname">testKnightTour</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.testKnightTour" title="Permalink to this definition">¶</a></dt>
+<dd>Testing - Knight Tour</dd></dl>
+
+</div>
+<div class="section" id="indices-and-tables">
+<h1>Indices and tables<a class="headerlink" href="#indices-and-tables" title="Permalink to this headline">¶</a></h1>
+<ul class="simple">
+<li><a class="reference external" href="genindex.html"><em>Index</em></a></li>
+<li><a class="reference external" href="modindex.html"><em>Module Index</em></a></li>
+<li><a class="reference external" href="search.html"><em>Search Page</em></a></li>
+</ul>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar">
+        <div class="sphinxsidebarwrapper">
+            <h3><a href="#">Table Of Contents</a></h3>
+            <ul>
+<li><a class="reference external" href="#">Welcome to WarGear&#8217;s documentation!</a><ul>
+</ul>
+</li>
+<li><a class="reference external" href="#indices-and-tables">Indices and tables</a></li>
+</ul>
+
+            <h3>This Page</h3>
+            <ul class="this-page-menu">
+              <li><a href="_sources/index.txt"
+                     rel="nofollow">Show Source</a></li>
+            </ul>
+          <div id="searchbox" style="display: none">
+            <h3>Quick search</h3>
+              <form class="search" action="search.html" method="get">
+                <input type="text" name="q" size="18" />
+                <input type="submit" value="Go" />
+                <input type="hidden" name="check_keywords" value="yes" />
+                <input type="hidden" name="area" value="default" />
+              </form>
+              <p class="searchtip" style="font-size: 90%">
+              Enter search terms or a module, class or function name.
+              </p>
+          </div>
+          <script type="text/javascript">$('#searchbox').show(0);</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             >modules</a> |</li>
+        <li><a href="#">WarGear v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>
+    <div class="footer">
+      &copy; Copyright 2010, Ozyman.
+      Created using <a href="http://sphinx.pocoo.org/">Sphinx</a> 0.6.4.
+    </div>
+  </body>
+</html>

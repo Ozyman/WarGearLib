@@ -1,0 +1,175 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    
+    <title>Documentation for WGLib &mdash; WGLib v0.1 documentation</title>
+    <link rel="stylesheet" href="_static/default.css" type="text/css" />
+    <link rel="stylesheet" href="_static/pygments.css" type="text/css" />
+    <script type="text/javascript">
+      var DOCUMENTATION_OPTIONS = {
+        URL_ROOT:    '#',
+        VERSION:     '0.1',
+        COLLAPSE_MODINDEX: false,
+        FILE_SUFFIX: '.html',
+        HAS_SOURCE:  true
+      };
+    </script>
+    <script type="text/javascript" src="_static/jquery.js"></script>
+    <script type="text/javascript" src="_static/doctools.js"></script>
+    <link rel="top" title="WGLib v0.1 documentation" href="#" />
+    <link rel="next" title="Documentation for WGMap" href="WGMap.html" /> 
+  </head>
+  <body>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             accesskey="M">modules</a> |</li>
+        <li class="right" >
+          <a href="WGMap.html" title="Documentation for WGMap"
+             accesskey="N">next</a> |</li>
+        <li><a href="#">WGLib v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body">
+            
+  <div class="section" id="documentation-for-wglib">
+<h1>Documentation for WGLib<a class="headerlink" href="#documentation-for-wglib" title="Permalink to this headline">¶</a></h1>
+<p>WGLib is a python module that can be used to create, load, manipulate, and save WarGear maps.  An overview of the classes in WGLib is given first, and then links to more detailed documentation.</p>
+<div class="section" id="wgmap">
+<h2>WGMap<a class="headerlink" href="#wgmap" title="Permalink to this headline">¶</a></h2>
+<p>The primary class in this module is the WGMap.  WGMap provides basic capabilities to  all WarGear maps.  WGMap has many methods:</p>
+<ul class="simple">
+<li>Add borders, continents, and territories</li>
+<li>Calculate board statistics like total continent, total territory &amp; overall bonuses</li>
+<li>Verify that all territories on the board are reachable</li>
+<li>Check if two territories share a border</li>
+<li>Find the # of borders that territories have</li>
+<li>Find the neigboring territories of a target territory</li>
+<li>Hordify a map (very flexible)</li>
+<li>Load a map from an exported XML file</li>
+<li>Save a map to an XML file for import</li>
+<li>Calculate &amp; print lots of statistics about a map</li>
+<li>Find all &#8216;sole continent territories&#8217; and set them to neutral</li>
+<li>Set rules like the # of allowed attacks or # of allowed fortifies</li>
+</ul>
+<p>Along with lots of helper functions to make accessing and manipulating the XML easier</p>
+</div>
+<div class="section" id="squaregridwgmap">
+<h2>SquareGridWGMap<a class="headerlink" href="#squaregridwgmap" title="Permalink to this headline">¶</a></h2>
+<p>SquareGridWGMap extends WGMap for dealing with maps on a square grid.
+An sample of what this class can do:</p>
+<ul class="simple">
+<li>Add all the territories for a row x column map</li>
+<li>Extension of WGMap methods accessed by row and column</li>
+<li>Identify groups of territories that are not connected and find a place to add a border to connect them</li>
+</ul>
+</div>
+<div class="section" id="mazewgmap-knightwgmap">
+<h2>MazeWGMap &amp; KnightWGMap<a class="headerlink" href="#mazewgmap-knightwgmap" title="Permalink to this headline">¶</a></h2>
+<p>These class are extensions of the SquareGridWGMap that are used to create
+specific boards.  They are not documented as well because I assume they will
+not be as useful to other map makers, as their methods are fairly specialized. They may provide useful examples of how to accomplish more advanced manipulations of WarGear maps.  They also both implement a createPNG() method which can be examined to see how PNGs for a map can be created.</p>
+</div>
+<div class="section" id="module-WGLib">
+<h2>Detailed Documentation<a class="headerlink" href="#module-WGLib" title="Permalink to this headline">¶</a></h2>
+<p>Most methods are documented here, but the documentation is incomplete.  If
+you want to see every method that is available, please see the <a class="reference external" href="http://prestopnik.com/wargear/python/src/">WGLib.py source</a>.</p>
+<ul>
+<li class="toctree-l1"><a class="reference external" href="WGMap.html">Documentation for WGMap</a><ul class="simple">
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference external" href="SquareGridWGMap.html">Documentation for SquareGridWGMap</a></li>
+<li class="toctree-l1"><a class="reference external" href="MazeWGMap.html">Documentation for MazeWGMap</a></li>
+<li class="toctree-l1"><a class="reference external" href="KnightWGMap.html">Documentation for KnightWGMap</a></li>
+</ul>
+</div>
+</div>
+<div class="section" id="indices-and-tables">
+<h1>Indices and tables<a class="headerlink" href="#indices-and-tables" title="Permalink to this headline">¶</a></h1>
+<ul class="simple">
+<li><a class="reference external" href="genindex.html"><em>Index</em></a></li>
+<li><a class="reference external" href="modindex.html"><em>Module Index</em></a></li>
+<li><a class="reference external" href="search.html"><em>Search Page</em></a></li>
+</ul>
+</div>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar">
+        <div class="sphinxsidebarwrapper">
+            <h3><a href="#">Table Of Contents</a></h3>
+            <ul>
+<li><a class="reference external" href="#">Documentation for WGLib</a><ul>
+<li><a class="reference external" href="#wgmap">WGMap</a></li>
+<li><a class="reference external" href="#squaregridwgmap">SquareGridWGMap</a></li>
+<li><a class="reference external" href="#mazewgmap-knightwgmap">MazeWGMap &amp; KnightWGMap</a></li>
+<li><a class="reference external" href="#module-WGLib">Detailed Documentation</a><ul>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference external" href="#indices-and-tables">Indices and tables</a></li>
+</ul>
+
+            <h4>Next topic</h4>
+            <p class="topless"><a href="WGMap.html"
+                                  title="next chapter">Documentation for WGMap</a></p>
+	    <!--
+            <h3>This Page</h3>
+            <ul class="this-page-menu">
+              <li><a href="_sources/index.txt"
+                     rel="nofollow">Show Source</a></li>
+            </ul>
+	    -->
+          <div id="searchbox" style="display: none">
+            <h3>Quick search</h3>
+              <form class="search" action="search.html" method="get">
+                <input type="text" name="q" size="18" />
+                <input type="submit" value="Go" />
+                <input type="hidden" name="check_keywords" value="yes" />
+                <input type="hidden" name="area" value="default" />
+              </form>
+              <p class="searchtip" style="font-size: 90%">
+              Enter search terms or a module, class or function name.
+              </p>
+          </div>
+          <script type="text/javascript">$('#searchbox').show(0);</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             >modules</a> |</li>
+        <li class="right" >
+          <a href="WGMap.html" title="Documentation for WGMap"
+             >next</a> |</li>
+        <li><a href="#">WGLib v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>
+    <div class="footer">
+      &copy; Copyright 2010, Ozyman.
+      Created using <a href="http://sphinx.pocoo.org/">Sphinx</a> 0.6.4.
+    </div>
+  </body>
+</html>

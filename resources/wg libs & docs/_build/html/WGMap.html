@@ -1,0 +1,500 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    
+    <title>Documentation for WGMap &mdash; WGLib v0.1 documentation</title>
+    <link rel="stylesheet" href="_static/default.css" type="text/css" />
+    <link rel="stylesheet" href="_static/pygments.css" type="text/css" />
+    <script type="text/javascript">
+      var DOCUMENTATION_OPTIONS = {
+        URL_ROOT:    '#',
+        VERSION:     '0.1',
+        COLLAPSE_MODINDEX: false,
+        FILE_SUFFIX: '.html',
+        HAS_SOURCE:  true
+      };
+    </script>
+    <script type="text/javascript" src="_static/jquery.js"></script>
+    <script type="text/javascript" src="_static/doctools.js"></script>
+    <link rel="top" title="WGLib v0.1 documentation" href="index.html" />
+    <link rel="next" title="Documentation for SquareGridWGMap" href="SquareGridWGMap.html" />
+    <link rel="prev" title="Documentation for WGLib" href="index.html" /> 
+  </head>
+  <body>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             accesskey="M">modules</a> |</li>
+        <li class="right" >
+          <a href="SquareGridWGMap.html" title="Documentation for SquareGridWGMap"
+             accesskey="N">next</a> |</li>
+        <li class="right" >
+          <a href="index.html" title="Documentation for WGLib"
+             accesskey="P">previous</a> |</li>
+        <li><a href="index.html">WGLib v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body">
+            
+  <div class="section" id="module-WGLib">
+<h1>Documentation for WGMap<a class="headerlink" href="#module-WGLib" title="Permalink to this headline">¶</a></h1>
+<ul class="simple">
+</ul>
+<dl class="class">
+<dt id="WGLib.WGMap">
+<em class="property">class </em><tt class="descclassname">WGLib.</tt><tt class="descname">WGMap</tt><a class="headerlink" href="#WGLib.WGMap" title="Permalink to this definition">¶</a></dt>
+<dd><p>load, save, store and access a WarGear map
+The map state is represented internally by an XML DOM.</p>
+<dl class="method">
+<dt id="WGLib.WGMap.addBorder">
+<tt class="descname">addBorder</tt><big>(</big><em>fromIdentifier</em>, <em>toIdentifier</em>, <em>direction='Two-way'</em>, <em>type='Default'</em>, <em>ftattackmod='0'</em>, <em>ftdefendmod='0'</em>, <em>tfattackmod='0'</em>, <em>tfdefendmod='0'</em>, <em>ftattackmin='0'</em>, <em>ftdefendmin='0'</em>, <em>tfattackmin='0'</em>, <em>tfdefendmin='0'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addBorder" title="Permalink to this definition">¶</a></dt>
+<dd><p>Adds borders based upon names or territory IDs.
+Arguments correspond to attributes of the new border element.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>from/to Identifiers: can be a Name or territory ID, but both must be the same</dd>
+</dl>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p class="last">a &#8220;borders&#8221; element is created if it does not already exist</p>
+</div>
+<div class="admonition warning">
+<p class="first admonition-title">Warning</p>
+<p class="last">If your territory names are integers, they will get treated as tid attributes, so don&#8217;t do this!!</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.addBorders">
+<tt class="descname">addBorders</tt><big>(</big><em>fromRegex</em>, <em>toRegex</em>, <em>direction='Two-way'</em>, <em>type='Default'</em>, <em>ftattackmod='0'</em>, <em>ftdefendmod='0'</em>, <em>tfattackmod='0'</em>, <em>tfdefendmod='0'</em>, <em>ftattackmin='0'</em>, <em>ftdefendmin='0'</em>, <em>tfattackmin='0'</em>, <em>tfdefendmin='0'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addBorders" title="Permalink to this definition">¶</a></dt>
+<dd>Adds borders between every country that matches the fromRegex to every country that matches the toRegex.</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.addContinent">
+<tt class="descname">addContinent</tt><big>(</big><em>continentName</em>, <em>memberIDsString</em>, <em>bonus=1</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addContinent" title="Permalink to this definition">¶</a></dt>
+<dd><p>Adds a continent.  Arguments correspond to attributes of the new continent element.</p>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p class="last">a &#8220;continents&#8221; element is created if it does not already exist</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.addContinentFromElements">
+<tt class="descname">addContinentFromElements</tt><big>(</big><em>continentName</em>, <em>territoryElementList</em>, <em>bonus=1</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addContinentFromElements" title="Permalink to this definition">¶</a></dt>
+<dd><p>Adds a continent.  Arguments correspond to attributes of the new continent element.</p>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p class="last">a &#8220;continents&#8221; element is created if it does not already exist</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.addTerritory">
+<tt class="descname">addTerritory</tt><big>(</big><em>name</em>, <em>xpos</em>, <em>ypos</em>, <em>maxUnits=''</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.addTerritory" title="Permalink to this definition">¶</a></dt>
+<dd><p>Adds a territory.  Arguments correspond to attributes of the new territory element.</p>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p class="last">a &#8220;territories&#8221; element is created if it does not already exist</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.calculateTotalBoardBonus">
+<tt class="descname">calculateTotalBoardBonus</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.calculateTotalBoardBonus" title="Permalink to this definition">¶</a></dt>
+<dd>calculateTotalBoardBonus</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.calculateTotalContinentBonus">
+<tt class="descname">calculateTotalContinentBonus</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.calculateTotalContinentBonus" title="Permalink to this definition">¶</a></dt>
+<dd>calculateTotalContinentBonus</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.calculateTotalTerritoryBonus">
+<tt class="descname">calculateTotalTerritoryBonus</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.calculateTotalTerritoryBonus" title="Permalink to this definition">¶</a></dt>
+<dd>calculateTotalTerritoryBonus</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.checkOneTerritoryCanReachAll">
+<tt class="descname">checkOneTerritoryCanReachAll</tt><big>(</big><em>territoryID=None</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.checkOneTerritoryCanReachAll" title="Permalink to this definition">¶</a></dt>
+<dd><p>Test if the specified territory can reach all other territories.</p>
+<p>Args:
+territoryID (int): The territory ID for testing.  
+If no territory ID is given, the first territory in the DOM is used.</p>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.countContinentsWithBonus">
+<tt class="descname">countContinentsWithBonus</tt><big>(</big><em>numBonus</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.countContinentsWithBonus" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.countTerritoriesWithBorders">
+<tt class="descname">countTerritoriesWithBorders</tt><big>(</big><em>numBorders</em>, <em>direction='Two-way'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.countTerritoriesWithBorders" title="Permalink to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.createBoard">
+<tt class="descname">createBoard</tt><big>(</big><em>boardName</em>, <em>versionMaj='1'</em>, <em>versionMin='0'</em>, <em>minPlayers='2'</em>, <em>maxPlayers='16'</em>, <em>availablePlayers='2</em>, <em>3</em>, <em>4</em>, <em>5</em>, <em>7</em>, <em>8</em>, <em>9</em>, <em>10</em>, <em>12</em>, <em>13</em>, <em>14</em>, <em>15</em>, <em>16'</em>, <em>gameplayType='Turn Based'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.createBoard" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add a &lt;board&gt; element to the DOM.</p>
+<p>note: all arguments are strings
+note: some problems?  Better to create a new board on wargear.net, export the XML, and use
+loadMapFromFile()</p>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.deleteEmptyContinents">
+<tt class="descname">deleteEmptyContinents</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.deleteEmptyContinents" title="Permalink to this definition">¶</a></dt>
+<dd>Find all continents with no members</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.deleteTerritory">
+<tt class="descname">deleteTerritory</tt><big>(</big><em>identifier</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.deleteTerritory" title="Permalink to this definition">¶</a></dt>
+<dd><p>Delete a territory.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>identifier can be a Name or ID</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.doTheyBorder">
+<tt class="descname">doTheyBorder</tt><big>(</big><em>ID1</em>, <em>ID2</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.doTheyBorder" title="Permalink to this definition">¶</a></dt>
+<dd>Return true if the territories identified by ID1 &amp; ID2 share a border.  False otherwise</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getBorderCount">
+<tt class="descname">getBorderCount</tt><big>(</big><em>territoryID</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getBorderCount" title="Permalink to this definition">¶</a></dt>
+<dd>returns the # of borders that a territory identified by territoryID has</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getBorderCounts">
+<tt class="descname">getBorderCounts</tt><big>(</big><em>direction='Two-way'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getBorderCounts" title="Permalink to this definition">¶</a></dt>
+<dd><dl class="docutils">
+<dt>Returns: </dt>
+<dd>dictionary w/ key=territoryName &amp; value=count of their borders</dd>
+<dt>Args:</dt>
+<dd><dl class="first last docutils">
+<dt>direction (int): A string describing the type of neighbor to find.  Valid values:</dt>
+<dd>&#8220;to&#8221;
+&#8220;from&#8221;
+&#8220;either&#8221;</dd>
+</dl>
+</dd>
+</dl>
+<div class="admonition warning">
+<p class="first admonition-title">Warning</p>
+<p class="last">direction is currently ignored</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getContinentFromMembers">
+<tt class="descname">getContinentFromMembers</tt><big>(</big><em>neighborElementList</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getContinentFromMembers" title="Permalink to this definition">¶</a></dt>
+<dd><dl class="docutils">
+<dt>Args:</dt>
+<dd>neigbhorElementList (list): A list of neighbor elements to compare against.</dd>
+<dt>Returns:</dt>
+<dd>The first continentElement that has the same neighbors as the neighborElementList (or None)</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getContinentsWithTerritory">
+<tt class="descname">getContinentsWithTerritory</tt><big>(</big><em>territoryID</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getContinentsWithTerritory" title="Permalink to this definition">¶</a></dt>
+<dd><dl class="docutils">
+<dt>Args:</dt>
+<dd>territoryID (int): A territory ID to look for.</dd>
+<dt>Returns:</dt>
+<dd>A set of all continentElements that have territoryID as a member.</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getLargestBonusContinent">
+<tt class="descname">getLargestBonusContinent</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.getLargestBonusContinent" title="Permalink to this definition">¶</a></dt>
+<dd><dl class="docutils">
+<dt>Returns: </dt>
+<dd>continentName with the largest bonus &amp; that bonus</dd>
+</dl>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p class="last">In the case of a tie, one of the winners will be returned arbitrarily</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getMinContinentSize">
+<tt class="descname">getMinContinentSize</tt><big>(</big><em>territoryName</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getMinContinentSize" title="Permalink to this definition">¶</a></dt>
+<dd><p>Find the smallest continent that territoryName is a member of.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>territoryName (str): The territory name to look for.</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getMostBorderedTerritory">
+<tt class="descname">getMostBorderedTerritory</tt><big>(</big><em>direction='Two-way'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getMostBorderedTerritory" title="Permalink to this definition">¶</a></dt>
+<dd><dl class="docutils">
+<dt>Returns: </dt>
+<dd>territoryName with the most borders &amp; number of borders</dd>
+<dt>Args:</dt>
+<dd><dl class="first last docutils">
+<dt>direction (int): A string describing the type of neighbor to find.  Valid values::</dt>
+<dd>&#8220;to&#8221;
+&#8220;from&#8221;
+&#8220;either&#8221;</dd>
+</dl>
+</dd>
+</dl>
+<div class="admonition note">
+<p class="first admonition-title">Note</p>
+<p class="last">In the case of a tie, one of the winners will be returned arbitrarily</p>
+</div>
+<div class="admonition warning">
+<p class="first admonition-title">Warning</p>
+<p class="last">direction is currently ignored</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getNeighborIDsFromID">
+<tt class="descname">getNeighborIDsFromID</tt><big>(</big><em>territoryID</em>, <em>direction='either'</em>, <em>neighborRegex='.*'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getNeighborIDsFromID" title="Permalink to this definition">¶</a></dt>
+<dd><p>Given territoryID return all IDs of all other territories that share a border with it.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>territoryID (int): The ID for which neighbors are found.
+direction (int): A string describing the type of neighbor to find.  Valid values:
+* to
+* from
+* either
+neighborRegex (str): Only include neighbors in the returned set if their name matches this regex.</dd>
+</dl>
+<div class="admonition warning">
+<p class="first admonition-title">Warning</p>
+<p class="last">direction is not working(?)</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getNeighbors">
+<tt class="descname">getNeighbors</tt><big>(</big><em>territoryElement</em>, <em>direction='either'</em>, <em>neighborRegex='.*'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getNeighbors" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a list of the IDs of the neighbors of a territory that match the neigborRegex.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>territoryElement (DOMElement): The territory to find neighbors for.
+direction (string): valid values: &#8220;to&#8221;, &#8220;from&#8221;, or &#8220;either&#8221;
+neigborRegex (str): neigbors that do not match this are not added to the list.</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getNeighborsFromID">
+<tt class="descname">getNeighborsFromID</tt><big>(</big><em>territoryID</em>, <em>direction='either'</em>, <em>neighborRegex='.*'</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getNeighborsFromID" title="Permalink to this definition">¶</a></dt>
+<dd><p>Given territoryID return all IDs of all other territories that share a border with it.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>territoryID (int): The ID for which neighbors are found.
+direction (int): A string describing the type of neighbor to find.  Valid values:
+* to
+* from
+* either
+neighborRegex (str): Only include neighbors in the returned set if their name matches this regex.</dd>
+</dl>
+<div class="admonition warning">
+<p class="first admonition-title">Warning</p>
+<p class="last">direction is currently ignored</p>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getTerritoryBorders">
+<tt class="descname">getTerritoryBorders</tt><big>(</big><em>territoryElement</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getTerritoryBorders" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get a collection of borders for this territory.
+Args:</p>
+<blockquote>
+Identifier: can be a Name or territory ID</blockquote>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getTerritoryElement">
+<tt class="descname">getTerritoryElement</tt><big>(</big><em>identifier</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getTerritoryElement" title="Permalink to this definition">¶</a></dt>
+<dd><p>Get the territory Element based upon a name or territory ID.
+Args:</p>
+<blockquote>
+Identifier: can be a Name or territory ID</blockquote>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getTerritoryIDFromName">
+<tt class="descname">getTerritoryIDFromName</tt><big>(</big><em>territoryName</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getTerritoryIDFromName" title="Permalink to this definition">¶</a></dt>
+<dd><p>Given a territory name find the ID for that territory (or None if not found)
+Args:</p>
+<blockquote>
+territoryName (str): The name to look for.</blockquote>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.getTerritoryNameFromID">
+<tt class="descname">getTerritoryNameFromID</tt><big>(</big><em>territoryID</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.getTerritoryNameFromID" title="Permalink to this definition">¶</a></dt>
+<dd><p>Given a territory ID find the name for that territory (or None if not found)</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>territoryName (str): The name to look for.</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.hordify">
+<tt class="descname">hordify</tt><big>(</big><em>bonus='1'</em>, <em>continentNameSuffix=''</em>, <em>baseRegex='.*'</em>, <em>neighborRegex='.*'</em>, <em>verificationMode=False</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.hordify" title="Permalink to this definition">¶</a></dt>
+<dd><p>Add continents in a &#8220;hordes&#8221; style.  For all territories that match baseRegex, a continent is created
+whose members are the original territory and all of the neighbors who match neighborRegex.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>bonus (int): The number of units a player will get for controlling this continent
+continentNameSuffix (str): This is added to the base territory name to get the continent name
+baseRegex (str): Only territorires that match this regex will have continents added.
+neighborRegex (str): Only neighbors that match this regex will be members of the new continents.
+verificationMode (bool): Verifies continent was added succesfully (for testing).</dd>
+</dl>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.loadMapFromFile">
+<tt class="descname">loadMapFromFile</tt><big>(</big><em>filePath</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.loadMapFromFile" title="Permalink to this definition">¶</a></dt>
+<dd><p>Loads the state of a map from an XML document.</p>
+<p>Args:
+filePath (str):</p>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.printBorderDistributionTable">
+<tt class="descname">printBorderDistributionTable</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.printBorderDistributionTable" title="Permalink to this definition">¶</a></dt>
+<dd>Prints a table to show how many territories there are with N borders.</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.printContinentBonusDistributionTable">
+<tt class="descname">printContinentBonusDistributionTable</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.printContinentBonusDistributionTable" title="Permalink to this definition">¶</a></dt>
+<dd>Prints a table to show how many continents there are with a bonus of N.</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.printDOM">
+<tt class="descname">printDOM</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.printDOM" title="Permalink to this definition">¶</a></dt>
+<dd>Print the DOM to stdout in XML format.</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.printStatistics">
+<tt class="descname">printStatistics</tt><big>(</big><big>)</big><a class="headerlink" href="#WGLib.WGMap.printStatistics" title="Permalink to this definition">¶</a></dt>
+<dd>Print some statistics about a map.</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.saveMapToFile">
+<tt class="descname">saveMapToFile</tt><big>(</big><em>filePath</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.saveMapToFile" title="Permalink to this definition">¶</a></dt>
+<dd><p>Save the XML.</p>
+<dl class="docutils">
+<dt>Args:</dt>
+<dd>filePath (str):</dd>
+</dl>
+<div class="highlight-python"><div class="highlight"><pre><span class="gp">&gt;&gt;&gt; </span><span class="n">saveMapToFile</span><span class="p">(</span><span class="o">//</span><span class="n">SERVER</span><span class="o">/</span><span class="n">path</span><span class="o">/</span><span class="n">to</span><span class="o">/</span><span class="nb">map</span><span class="o">/</span><span class="n">MapName</span><span class="o">.</span><span class="n">xml</span><span class="p">)</span>    
+</pre></div>
+</div>
+</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.setAllSoleContinentTerritoriesToNeutral">
+<tt class="descname">setAllSoleContinentTerritoriesToNeutral</tt><big>(</big><em>neutralBase=3</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.setAllSoleContinentTerritoriesToNeutral" title="Permalink to this definition">¶</a></dt>
+<dd>Find all continents that only have one member, and set that member to neutral
+Unit count is equal to the total continent bonus + neutralBase</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.setBoardName">
+<tt class="descname">setBoardName</tt><big>(</big><em>boardName</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.setBoardName" title="Permalink to this definition">¶</a></dt>
+<dd>Sets the &#8220;boardname&#8221; attribute of the &#8220;board&#8221; element.</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.setNumAttacks">
+<tt class="descname">setNumAttacks</tt><big>(</big><em>numAttacks</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.setNumAttacks" title="Permalink to this definition">¶</a></dt>
+<dd>Sets the &#8216;num_attacks&#8217; attribute of the &#8216;rules&#8217; element.  numAttacks should be a number or &#8216;Unlimited&#8217;</dd></dl>
+
+<dl class="method">
+<dt id="WGLib.WGMap.setNumFortifies">
+<tt class="descname">setNumFortifies</tt><big>(</big><em>numFortifies</em><big>)</big><a class="headerlink" href="#WGLib.WGMap.setNumFortifies" title="Permalink to this definition">¶</a></dt>
+<dd>Sets the &#8216;num_fortifies&#8217; attribute of the &#8216;rules&#8217; element.  numFortifies should be a number or &#8216;Unlimited&#8217;</dd></dl>
+
+</dd></dl>
+
+</div>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar">
+        <div class="sphinxsidebarwrapper">
+            <h4>Previous topic</h4>
+            <p class="topless"><a href="index.html"
+                                  title="previous chapter">Documentation for WGLib</a></p>
+            <h4>Next topic</h4>
+            <p class="topless"><a href="SquareGridWGMap.html"
+                                  title="next chapter">Documentation for SquareGridWGMap</a></p>
+	    <!--
+            <h3>This Page</h3>
+            <ul class="this-page-menu">
+              <li><a href="_sources/WGMap.txt"
+                     rel="nofollow">Show Source</a></li>
+            </ul>
+	    -->
+          <div id="searchbox" style="display: none">
+            <h3>Quick search</h3>
+              <form class="search" action="search.html" method="get">
+                <input type="text" name="q" size="18" />
+                <input type="submit" value="Go" />
+                <input type="hidden" name="check_keywords" value="yes" />
+                <input type="hidden" name="area" value="default" />
+              </form>
+              <p class="searchtip" style="font-size: 90%">
+              Enter search terms or a module, class or function name.
+              </p>
+          </div>
+          <script type="text/javascript">$('#searchbox').show(0);</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="modindex.html" title="Global Module Index"
+             >modules</a> |</li>
+        <li class="right" >
+          <a href="SquareGridWGMap.html" title="Documentation for SquareGridWGMap"
+             >next</a> |</li>
+        <li class="right" >
+          <a href="index.html" title="Documentation for WGLib"
+             >previous</a> |</li>
+        <li><a href="index.html">WGLib v0.1 documentation</a> &raquo;</li> 
+      </ul>
+    </div>
+    <div class="footer">
+      &copy; Copyright 2010, Ozyman.
+      Created using <a href="http://sphinx.pocoo.org/">Sphinx</a> 0.6.4.
+    </div>
+  </body>
+</html>

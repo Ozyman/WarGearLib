@@ -41,7 +41,7 @@ class TechWGMap(WGMap):
     self.AsiaTerritories = set(self.getContinentMembersFromName("Asia").split(','))
     self.EuropeTerritories = set(self.getContinentMembersFromName("Europe").split(','))
     self.AfricaTerritories = set(self.getContinentMembersFromName("Africa").split(','))
-    
+    r
     self.WorldTerritories = set()
     self.WorldTerritories |= self.NATerritories | self.AsiaTerritories | self.EuropeTerritories | self.AfricaTerritories
     self.WorldTerritories |= set(self.getContinentMembersFromName("Oceania").split(','))

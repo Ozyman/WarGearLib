@@ -1,0 +1,411 @@
+<?xml version='1.0' encoding='utf-8'?><WarGearXML><board boardid="4754" boardname="Darkness Falls" version_major="0" version_minor="1" min_players="0" max_players="0" available_players="2,3,4,5,6" designer="1dc6e8fa338d786615fb5a51a34e2539" description="PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+RGFya25lc3M6RmFsbHM8L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD48VEVYVEZPUk1BVCBMRUFESU5HPSIyIj48UCBBTElHTj0iTEVGVCI+PEZPTlQgRkFDRT0iVmVyZGFuYSIgU0laRT0iMTAiIENPTE9SPSIjMDAwMDAwIiBMRVRURVJTUEFDSU5HPSIwIiBLRVJOSU5HPSIwIj5ieTpjcmFtY2hha2xlPC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+PC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+TGVhcm4geW91ciB0aW1lem9uZXMgcmVsYXRpdmUgdG8gbm9vbiBHTVQuPC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+PC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+QSBoZWF2eSBmb2cgb2YgZGFya25lc3MgaGFzIG92ZXJ0YWtlbiB0aGUgZWFydGguIE9ubHkgMyBob3VycyBvZiBsaWdodCBwaWVyY2VzIGFuIGFsbW9zdCBwZXJtYW5lbnRseSBuaWdodCBza3ksIHJldmVhbGluZyB0byBlYWNoIHBsYXllciBhIHNsaXZlciBvZiB3aGF0IGlzIGhhcHBlbmluZyBhcm91bmQgdGhlIG1hcCBhcyB0aGUgd29ybGQgdHVybnMuPC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+PC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+R2F0aGVyIGJvbnVzZXMgZm9yIGNvbGxlY3RpbmcgYWxsIHRoZSB0ZXJyaXRvcmllcyBpbiBlYWNoIHRpbWUtem9uZS4gTm90ZSB0aGF0IG5vdCBhbGwgc3VjaCB0ZXJyaXRvcmllcyBhcmUgY29udGlndW91cy4gWW91IG1heSBoYXZlIHRvIGdvIHdlbGwgb3V0IG9mIHlvdXIgd2F5IGdlb2dyYXBoaWNhbGx5IHRvIGNvbXBsZXRlIGEgdGltZSB6b25lLiBJZiB5b3UgYWxzbyBjb25xdWVyIHRoZSB0aW1lem9uZXMgYW4gaG91ciBhaGVhZCBvZiBhbmQgYmVoaW5kLCB0aGVuIHRoZSBib251cyBmb3IgdGhlIGNlbnRlciBob3VyIGlzIGRvdWJsZWQuIEJvbnVzZXMgbW91bnQgdmVyeSByYXBpZGx5LCBzbyBjb25zb2xpZGF0aW9uIGlzIGFuIGltcG9ydGFudCBzdHJhdGVneS48L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD48VEVYVEZPUk1BVCBMRUFESU5HPSIyIj48UCBBTElHTj0iTEVGVCI+PEZPTlQgRkFDRT0iVmVyZGFuYSIgU0laRT0iMTAiIENPTE9SPSIjMDAwMDAwIiBMRVRURVJTUEFDSU5HPSIwIiBLRVJOSU5HPSIwIj48L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD48VEVYVEZPUk1BVCBMRUFESU5HPSIyIj48UCBBTElHTj0iTEVGVCI+PEZPTlQgRkFDRT0iVmVyZGFuYSIgU0laRT0iMTAiIENPTE9SPSIjMDAwMDAwIiBMRVRURVJTUEFDSU5HPSIwIiBLRVJOSU5HPSIwIj5Tb21lIGlzbGFuZCBjaGFpbnMgYXJlIGRpc3BsYXllZCBncmFwaGljYWxseSBhcyBtYW55IHNlcGFyYXRlIGlzbGFuZHMsIGJ1dCBjb3VudCBhcyBhIHNpbmdsZSB0ZXJyaXRvcnkuIE1vc3Qgbm90YWJseSwgSmFwYW4gYW5kIG90aGVyIHNvdXRoIHBhY2lmaWMgaXNsYW5kcywgdGhlIGNhcnJpYmVhbiwgbm9ydGggb2YgQ2FuYWRhLCBhbmQgdGhlIEJyaXRpc2ggaXNsZXMuIFN1Y2ggaXNsYW5kcyBjaGFpbnMgYXJlIGRpc3Rpbmd1aXNoZWQgYnkgdGhlIGxhY2sgb2YgZGFyayBvY2VhbiBib3JkZXIgYmV0d2VlbiB0aGUgaW50ZXJuYWwgaXNsYW5kcy4gVGhleSBjYW4gYWxzbyBiZSBkaXN0aW5ndWlzaGVkIGJ5IHRoZSBmYWN0IHRoYXQgdGhlcmUgaXMgb25seSBvbmUgJnF1b3Q7YXJteSZxdW90OyBudW1iZXIgYW1vbmdzdCB0aGUgZ3JvdXAuIDwvRk9OVD48L1A+PC9URVhURk9STUFUPjxURVhURk9STUFUIExFQURJTkc9IjIiPjxQIEFMSUdOPSJMRUZUIj48Rk9OVCBGQUNFPSJWZXJkYW5hIiBTSVpFPSIxMCIgQ09MT1I9IiMwMDAwMDAiIExFVFRFUlNQQUNJTkc9IjAiIEtFUk5JTkc9IjAiPjwvRk9OVD48L1A+PC9URVhURk9STUFUPjxURVhURk9STUFUIExFQURJTkc9IjIiPjxQIEFMSUdOPSJMRUZUIj48Rk9OVCBGQUNFPSJWZXJkYW5hIiBTSVpFPSIxMCIgQ09MT1I9IiMwMDAwMDAiIExFVFRFUlNQQUNJTkc9IjAiIEtFUk5JTkc9IjAiPk92ZXItd2F0ZXIgYm9yZGVycyBhcmUgaW5kaWNhdGVkIGJ5IGRpZ2l0YWwgYmx1ZSBsaW5lcyBjb25uZWN0aW5nIHRoZSB0ZXJyaXRvcmllcywgb3IsIGluIHRoZSBjYXNlIG9mIHZlcnkgbmVhciBvdmVyLXdhdGVyIGJvcmRlcnMsIHNvbWUgZGlnaXRhbCBibHVlIGxpbmluZyBhbG9uZyB0aGUgY29hc3QuPC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+PC9GT05UPjwvUD48L1RFWFRGT1JNQVQ+PFRFWFRGT1JNQVQgTEVBRElORz0iMiI+PFAgQUxJR049IkxFRlQiPjxGT05UIEZBQ0U9IlZlcmRhbmEiIFNJWkU9IjEwIiBDT0xPUj0iIzAwMDAwMCIgTEVUVEVSU1BBQ0lORz0iMCIgS0VSTklORz0iMCI+QUJBTkRPTiBJUyBPTiE8L0ZPTlQ+PC9QPjwvVEVYVEZPUk1BVD4=" blocked_colors="0" price="0" boardstatus="Dev" rating_average="0" rating_bayesian="0" num_ratings="0" favorites="0" hides="0" image_extension="png" image_version="12" card_version="0" board_version="39" fill_extension="png" fog_extension="png" neutral_extension="0" fill_mode="Fill Mode" layers="Dual Layer" fog_image="Custom" gameplay_type="Turn Based" createstamp="1363632661" submitstamp="0" betastamp="0" livestamp="0" updatestamp="0" gamecount="0" panel_x="0" panel_y="0" panel_width="0" panel_height="0" promoter="0" player_border="Off" player_bgtransparency="Transparent" player_bgcolor="0" flags="0" last_host="0" imageversion="0" cardversion="0" attack_border_display="Arrows" fortify_border_display="Arrows" scenario_name="0" scenario_boardid="0" scenario_flags="0" restricted="0" board_width="1280" board_height="720" tags="0" difficulty="0" neutral_color="13421772" panel_enable="1" /><territories><territory id="1789164" tid="37" boardid="4754" name="Chile" xpos="381" ypos="563" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789162" tid="35" boardid="4754" name="Venezuana" xpos="409" ypos="373" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789163" tid="36" boardid="4754" name="Brazivia" xpos="419" ypos="434" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789161" tid="34" boardid="4754" name="Colomberu" xpos="374" ypos="402" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789160" tid="33" boardid="4754" name="Baja" xpos="258" ypos="304" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789159" tid="32" boardid="4754" name="Central America" xpos="288" ypos="332" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789158" tid="31" boardid="4754" name="Banks Islands" xpos="252" ypos="115" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789157" tid="30" boardid="4754" name="Baffin" xpos="389" ypos="128" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789156" tid="29" boardid="4754" name="Queen Elizabeth Islands" xpos="318" ypos="55" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789155" tid="28" boardid="4754" name="Ellesmere Islands" xpos="373" ypos="49" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789154" tid="27" boardid="4754" name="Central US" xpos="309" ypos="266" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789151" tid="24" boardid="4754" name="Eastern US" xpos="361" ypos="267" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789152" tid="25" boardid="4754" name="Pacific US" xpos="214" ypos="254" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789153" tid="26" boardid="4754" name="Western US" xpos="262" ypos="258" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789150" tid="23" boardid="4754" name="Newfoundland" xpos="435" ypos="209" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789149" tid="22" boardid="4754" name="Ontario" xpos="293" ypos="201" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789148" tid="21" boardid="4754" name="Quebec" xpos="381" ypos="212" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789147" tid="20" boardid="4754" name="Alberta" xpos="237" ypos="162" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789146" tid="19" boardid="4754" name="British Columbia" xpos="190" ypos="179" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789145" tid="18" boardid="4754" name="Korea" xpos="1094" ypos="267" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789144" tid="17" boardid="4754" name="Japan" xpos="1141" ypos="276" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789143" tid="16" boardid="4754" name="China" xpos="1022" ypos="280" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789142" tid="15" boardid="4754" name="Mongolia" xpos="1002" ypos="234" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789141" tid="14" boardid="4754" name="Russia" xpos="791" ypos="181" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789140" tid="13" boardid="4754" name="Finland" xpos="739" ypos="153" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789139" tid="12" boardid="4754" name="Scandinavia" xpos="690" ypos="161" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789138" tid="11" boardid="4754" name="Greece" xpos="758" ypos="266" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789137" tid="10" boardid="4754" name="Egypt" xpos="727" ypos="311" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789136" tid="9" boardid="4754" name="West Africa" xpos="612" ypos="347" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789130" tid="3" boardid="4754" name="Iceland" xpos="581" ypos="153" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789131" tid="4" boardid="4754" name="Britainia" xpos="619" ypos="199" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789132" tid="5" boardid="4754" name="Iberia" xpos="651" ypos="234" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789133" tid="6" boardid="4754" name="Germania" xpos="676" ypos="212" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789134" tid="7" boardid="4754" name="Romania" xpos="702" ypos="236" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789135" tid="8" boardid="4754" name="Portugal" xpos="611" ypos="263" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789129" tid="2" boardid="4754" name="Alaska" xpos="98" ypos="148" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789127" tid="0" boardid="4754" name="Greenland" xpos="496" ypos="89" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789128" tid="1" boardid="4754" name="Kamchatka" xpos="1192" ypos="141" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789173" tid="46" boardid="4754" name="Sudopia" xpos="758" ypos="359" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789172" tid="45" boardid="4754" name="Somalya" xpos="767" ypos="408" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789171" tid="44" boardid="4754" name="Congo" xpos="736" ypos="426" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789170" tid="43" boardid="4754" name="Namibia" xpos="701" ypos="455" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789169" tid="42" boardid="4754" name="Madagascar" xpos="806" ypos="463" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789168" tid="41" boardid="4754" name="South Africa" xpos="738" ypos="482" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789167" tid="40" boardid="4754" name="Carribea" xpos="374" ypos="337" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789166" tid="39" boardid="4754" name="Braziguay" xpos="482" ypos="439" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789165" tid="38" boardid="4754" name="Argentina" xpos="417" ypos="514" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789174" tid="47" boardid="4754" name="Algeria" xpos="653" ypos="306" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789175" tid="48" boardid="4754" name="Nigeria" xpos="688" ypos="346" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789176" tid="49" boardid="4754" name="Gaboon" xpos="695" ypos="401" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789177" tid="50" boardid="4754" name="Arabia" xpos="801" ypos="318" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789178" tid="51" boardid="4754" name="Oman" xpos="847" ypos="326" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789179" tid="52" boardid="4754" name="Iran" xpos="838" ypos="290" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789180" tid="53" boardid="4754" name="Manystans" xpos="836" ypos="243" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789181" tid="54" boardid="4754" name="Otherstans" xpos="884" ypos="290" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789182" tid="55" boardid="4754" name="India" xpos="921" ypos="321" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789183" tid="56" boardid="4754" name="Banglapal" xpos="966" ypos="318" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789184" tid="57" boardid="4754" name="Indochina" xpos="1004" ypos="345" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789185" tid="58" boardid="4754" name="Philippines" xpos="1073" ypos="381" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789186" tid="59" boardid="4754" name="Krasnoyarks" xpos="977" ypos="140" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789187" tid="60" boardid="4754" name="North Urals" xpos="888" ypos="158" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789188" tid="61" boardid="4754" name="Khabarovsk" xpos="1126" ypos="185" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789189" tid="62" boardid="4754" name="Yakutia" xpos="1075" ypos="147" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789190" tid="63" boardid="4754" name="Chukotka" xpos="1126" ypos="124" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789191" tid="64" boardid="4754" name="Irkutsk" xpos="1023" ypos="195" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789192" tid="65" boardid="4754" name="South Urals" xpos="891" ypos="230" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789193" tid="66" boardid="4754" name="Tomsk" xpos="923" ypos="195" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789194" tid="67" boardid="4754" name="Tasmania" xpos="1170" ypos="552" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789195" tid="68" boardid="4754" name="Western Australia" xpos="1074" ypos="487" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789196" tid="69" boardid="4754" name="Central Australia" xpos="1116" ypos="479" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789197" tid="70" boardid="4754" name="Eastern Australia" xpos="1161" ypos="494" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789198" tid="71" boardid="4754" name="Papau New Guinea" xpos="1156" ypos="415" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789199" tid="72" boardid="4754" name="Indonesia" xpos="1134" ypos="412" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789200" tid="73" boardid="4754" name="New Zealand" xpos="1230" ypos="557" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="1789201" tid="74" boardid="4754" name="00" xpos="13" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="6" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789202" tid="75" boardid="4754" name="01" xpos="53" ypos="775" max_units="1" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789203" tid="76" boardid="4754" name="02" xpos="108" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="1" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789204" tid="77" boardid="4754" name="03" xpos="160" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="1" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789205" tid="78" boardid="4754" name="04" xpos="213" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="1" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789206" tid="79" boardid="4754" name="05" xpos="268" ypos="775" max_units="1" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789207" tid="80" boardid="4754" name="06" xpos="321" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="2" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789208" tid="81" boardid="4754" name="07" xpos="375" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="2" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789209" tid="82" boardid="4754" name="08" xpos="428" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="2" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789210" tid="83" boardid="4754" name="09" xpos="484" ypos="775" max_units="1" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789211" tid="84" boardid="4754" name="10" xpos="534" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="3" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789212" tid="85" boardid="4754" name="11" xpos="591" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="3" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789213" tid="86" boardid="4754" name="12" xpos="641" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="3" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789214" tid="87" boardid="4754" name="13" xpos="696" ypos="775" max_units="1" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789215" tid="88" boardid="4754" name="14" xpos="753" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="4" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789216" tid="89" boardid="4754" name="15" xpos="804" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="4" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789217" tid="90" boardid="4754" name="16" xpos="859" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="4" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789218" tid="91" boardid="4754" name="17" xpos="915" ypos="775" max_units="1" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789219" tid="92" boardid="4754" name="18" xpos="970" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="5" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789220" tid="93" boardid="4754" name="19" xpos="1023" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="5" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789221" tid="94" boardid="4754" name="20" xpos="1076" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="5" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789222" tid="95" boardid="4754" name="21" xpos="1133" ypos="775" max_units="1" scenario_type="Neutral" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789223" tid="96" boardid="4754" name="22" xpos="1186" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="6" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789224" tid="97" boardid="4754" name="23" xpos="1237" ypos="775" max_units="1" scenario_type="Allocated" scenario_seat="6" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789225" tid="98" boardid="4754" name="Thule" xpos="404" ypos="78" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789226" tid="99" boardid="4754" name="Daneborg" xpos="573" ypos="75" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789227" tid="100" boardid="4754" name="Scoresbysund" xpos="552" ypos="106" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789228" tid="101" boardid="4754" name="Balkans" xpos="740" ypos="210" max_units="1" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789667" tid="102" boardid="4754" name="Kill Factory 1" xpos="53" ypos="10" max_units="0" scenario_type="Capital City" scenario_seat="1" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789668" tid="103" boardid="4754" name="Kill Factory 2" xpos="102" ypos="10" max_units="0" scenario_type="Capital City" scenario_seat="2" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789669" tid="104" boardid="4754" name="Kill Factory 3" xpos="157" ypos="11" max_units="0" scenario_type="Capital City" scenario_seat="3" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789670" tid="105" boardid="4754" name="Kill Factory 4" xpos="211" ypos="12" max_units="0" scenario_type="Capital City" scenario_seat="4" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789671" tid="106" boardid="4754" name="Kill Factory 5" xpos="264" ypos="11" max_units="0" scenario_type="Capital City" scenario_seat="5" scenario_units="0" unit_placement="Disabled" />
+<territory id="1789672" tid="107" boardid="4754" name="Kill Factory 6" xpos="318" ypos="12" max_units="0" scenario_type="Capital City" scenario_seat="6" scenario_units="0" unit_placement="Disabled" />
+</territories><continents><continent continentid="7068122" boardid="4754" name="Kill Factory 6" bonus="-1" members="107" factory="107" factory_type="Standard" />
+<continent continentid="7068120" boardid="4754" name="Kill Factory 4" bonus="-1" members="105" factory="105" factory_type="Standard" />
+<continent continentid="7068121" boardid="4754" name="Kill Factory 5" bonus="-1" members="106" factory="106" factory_type="Standard" />
+<continent continentid="7068118" boardid="4754" name="Kill Factory 2" bonus="-1" members="103" factory="103" factory_type="Standard" />
+<continent continentid="7068119" boardid="4754" name="Kill Factory 3" bonus="-1" members="104" factory="104" factory_type="Standard" />
+<continent continentid="7068117" boardid="4754" name="Kill Factory 1" bonus="-1" members="102" factory="102" factory_type="Standard" />
+<continent continentid="7068116" boardid="4754" name="F23" bonus="0" members="97" factory="74" factory_type="AutoCapture" />
+<continent continentid="7068115" boardid="4754" name="F22" bonus="0" members="96" factory="97" factory_type="AutoCapture" />
+<continent continentid="7068112" boardid="4754" name="F19" bonus="0" members="93" factory="94" factory_type="AutoCapture" />
+<continent continentid="7068113" boardid="4754" name="F20" bonus="0" members="94" factory="95" factory_type="AutoCapture" />
+<continent continentid="7068114" boardid="4754" name="F21" bonus="0" members="95" factory="96" factory_type="AutoCapture" />
+<continent continentid="7068111" boardid="4754" name="F18" bonus="0" members="92" factory="93" factory_type="AutoCapture" />
+<continent continentid="7068110" boardid="4754" name="F17" bonus="0" members="91" factory="92" factory_type="AutoCapture" />
+<continent continentid="7068107" boardid="4754" name="F14" bonus="0" members="88" factory="89" factory_type="AutoCapture" />
+<continent continentid="7068108" boardid="4754" name="F15" bonus="0" members="89" factory="90" factory_type="AutoCapture" />
+<continent continentid="7068109" boardid="4754" name="F16" bonus="0" members="90" factory="91" factory_type="AutoCapture" />
+<continent continentid="7068106" boardid="4754" name="F13" bonus="0" members="87" factory="88" factory_type="AutoCapture" />
+<continent continentid="7068105" boardid="4754" name="F12" bonus="0" members="86" factory="87" factory_type="AutoCapture" />
+<continent continentid="7068104" boardid="4754" name="F11" bonus="0" members="85" factory="86" factory_type="AutoCapture" />
+<continent continentid="7068103" boardid="4754" name="F10" bonus="0" members="84" factory="85" factory_type="AutoCapture" />
+<continent continentid="7068102" boardid="4754" name="F09" bonus="0" members="83" factory="84" factory_type="AutoCapture" />
+<continent continentid="7068101" boardid="4754" name="F08" bonus="0" members="82" factory="83" factory_type="AutoCapture" />
+<continent continentid="7068100" boardid="4754" name="F07" bonus="0" members="81" factory="82" factory_type="AutoCapture" />
+<continent continentid="7068099" boardid="4754" name="F06" bonus="0" members="80" factory="81" factory_type="AutoCapture" />
+<continent continentid="7068098" boardid="4754" name="F05" bonus="0" members="79" factory="80" factory_type="AutoCapture" />
+<continent continentid="7068097" boardid="4754" name="F04" bonus="0" members="78" factory="79" factory_type="AutoCapture" />
+<continent continentid="7068096" boardid="4754" name="F03" bonus="0" members="77" factory="78" factory_type="AutoCapture" />
+<continent continentid="7068094" boardid="4754" name="F01" bonus="0" members="75" factory="76" factory_type="AutoCapture" />
+<continent continentid="7068095" boardid="4754" name="F02" bonus="0" members="76" factory="77" factory_type="AutoCapture" />
+<continent continentid="7068093" boardid="4754" name="F00" bonus="0" members="74" factory="75" factory_type="AutoCapture" />
+<continent continentid="7068092" boardid="4754" name="230001" bonus="1" members="63,61,1,73" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068091" boardid="4754" name="23" bonus="1" members="63,61" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068090" boardid="4754" name="222300" bonus="1" members="62,71,70,67,63,61,1,73" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068089" boardid="4754" name="22" bonus="2" members="62,71,70,67" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068088" boardid="4754" name="212223" bonus="2" members="64,18,17,72,69,67,70,71,62,63,61" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068087" boardid="4754" name="21" bonus="5" members="64,18,17,72,69" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068086" boardid="4754" name="202122" bonus="5" members="59,15,16,58,68,69,72,17,18,64,62,71,70,67" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068085" boardid="4754" name="20" bonus="5" members="59,15,16,58,68" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068084" boardid="4754" name="192021" bonus="5" members="66,57,59,15,16,58,68,69,72,17,18,64" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068083" boardid="4754" name="19" bonus="3" members="66,57" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068082" boardid="4754" name="181920" bonus="3" members="60,65,55,56,66,57,59,15,16,58,68" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068081" boardid="4754" name="18" bonus="4" members="60,65,55,56" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068080" boardid="4754" name="171819" bonus="4" members="54,53,60,65,55,56,66,57" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068079" boardid="4754" name="17" bonus="2" members="53,54" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068078" boardid="4754" name="161718" bonus="2" members="51,52,14,53,54,56,55,65,60" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068077" boardid="4754" name="16" bonus="2" members="14,52,51" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068076" boardid="4754" name="151617" bonus="2" members="42,45,46,50,51,52,14,53,54" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068075" boardid="4754" name="15" bonus="3" members="50,46,45,42" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068074" boardid="4754" name="141516" bonus="3" members="13,101,11,10,44,41,42,45,46,50,51,52,14" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068073" boardid="4754" name="14" bonus="6" members="13,101,11,10,44,41" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068071" boardid="4754" name="13" bonus="6" members="12,6,5,7,47,48,49,43" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068072" boardid="4754" name="131415" bonus="6" members="12,6,7,5,47,48,49,43,13,101,11,10,44,41,50,46,45,42" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068070" boardid="4754" name="121314" bonus="6" members="3,4,8,9,12,6,5,7,47,48,49,43,13,101,11,10,44,41" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068068" boardid="4754" name="111213" bonus="4" members="99,100,3,4,8,9,12,6,7,5,47,48,49,43" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068069" boardid="4754" name="12" bonus="4" members="3,4,8,9" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068067" boardid="4754" name="11" bonus="2" members="99,100" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068065" boardid="4754" name="09" bonus="3" members="0,39,38" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068066" boardid="4754" name="101112" bonus="2" members="100,99,3,4,8,9" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068059" boardid="4754" name="06" bonus="2" members="29,22,27,32" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068060" boardid="4754" name="060708" bonus="4" members="29,22,27,32,28,30,21,24,40,34,98,23,35,36,37" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068061" boardid="4754" name="07" bonus="4" members="28,30,21,24,40,34" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068062" boardid="4754" name="070809" bonus="5" members="28,30,21,24,40,34,98,23,35,36,37,0,39,38" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068064" boardid="4754" name="080910" bonus="3" members="98,23,35,36,37,0,39,38" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068063" boardid="4754" name="08" bonus="5" members="98,23,35,36" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068057" boardid="4754" name="05" bonus="2" members="31,20,26,33" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068058" boardid="4754" name="050607" bonus="2" members="31,20,26,33,29,22,27,32,28,30,21,24,40,34" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068056" boardid="4754" name="040506" bonus="2" members="19,25,31,20,26,33,29,22,27,32" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068055" boardid="4754" name="04" bonus="1" members="19,25" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068054" boardid="4754" name="030405" bonus="1" members="2,19,25,31,20,26,33" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068053" boardid="4754" name="03" bonus="0" members="2" factory="-1" factory_type="AutoCapture" />
+<continent continentid="7068052" boardid="4754" name="00" bonus="1" members="1,73" factory="-1" factory_type="AutoCapture" />
+</continents><borders><border borderid="17927786" boardid="4754" fromid="54" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927785" boardid="4754" fromid="55" toid="54" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927784" boardid="4754" fromid="31" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927783" boardid="4754" fromid="32" toid="34" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927782" boardid="4754" fromid="74" toid="73" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927781" boardid="4754" fromid="74" toid="1" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927780" boardid="4754" fromid="97" toid="61" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927779" boardid="4754" fromid="97" toid="63" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927778" boardid="4754" fromid="96" toid="67" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927777" boardid="4754" fromid="96" toid="70" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927776" boardid="4754" fromid="96" toid="71" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927775" boardid="4754" fromid="96" toid="62" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927774" boardid="4754" fromid="95" toid="17" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927773" boardid="4754" fromid="95" toid="69" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927772" boardid="4754" fromid="95" toid="72" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927771" boardid="4754" fromid="95" toid="64" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927770" boardid="4754" fromid="93" toid="57" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927769" boardid="4754" fromid="94" toid="68" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927768" boardid="4754" fromid="94" toid="58" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927767" boardid="4754" fromid="94" toid="16" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927766" boardid="4754" fromid="94" toid="15" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927765" boardid="4754" fromid="94" toid="59" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927764" boardid="4754" fromid="93" toid="66" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927763" boardid="4754" fromid="92" toid="56" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927762" boardid="4754" fromid="92" toid="55" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927761" boardid="4754" fromid="92" toid="65" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927760" boardid="4754" fromid="92" toid="60" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927759" boardid="4754" fromid="91" toid="54" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927758" boardid="4754" fromid="91" toid="53" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927757" boardid="4754" fromid="90" toid="51" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927756" boardid="4754" fromid="90" toid="52" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927755" boardid="4754" fromid="90" toid="14" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927754" boardid="4754" fromid="89" toid="42" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927753" boardid="4754" fromid="89" toid="45" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927752" boardid="4754" fromid="89" toid="46" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927751" boardid="4754" fromid="89" toid="50" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927750" boardid="4754" fromid="88" toid="41" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927749" boardid="4754" fromid="88" toid="44" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927748" boardid="4754" fromid="88" toid="10" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927747" boardid="4754" fromid="88" toid="11" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927746" boardid="4754" fromid="88" toid="101" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927745" boardid="4754" fromid="88" toid="13" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927744" boardid="4754" fromid="87" toid="43" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927743" boardid="4754" fromid="87" toid="49" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927742" boardid="4754" fromid="87" toid="48" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927741" boardid="4754" fromid="87" toid="47" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927740" boardid="4754" fromid="87" toid="5" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927739" boardid="4754" fromid="87" toid="7" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927738" boardid="4754" fromid="87" toid="6" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927737" boardid="4754" fromid="87" toid="12" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927736" boardid="4754" fromid="86" toid="9" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927735" boardid="4754" fromid="86" toid="8" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927734" boardid="4754" fromid="86" toid="4" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927733" boardid="4754" fromid="86" toid="3" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927732" boardid="4754" fromid="85" toid="100" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927731" boardid="4754" fromid="85" toid="99" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927730" boardid="4754" fromid="83" toid="38" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927729" boardid="4754" fromid="83" toid="39" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927728" boardid="4754" fromid="83" toid="0" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927727" boardid="4754" fromid="82" toid="37" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927726" boardid="4754" fromid="82" toid="36" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927725" boardid="4754" fromid="82" toid="35" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927724" boardid="4754" fromid="82" toid="23" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927723" boardid="4754" fromid="82" toid="98" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927722" boardid="4754" fromid="81" toid="34" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927721" boardid="4754" fromid="81" toid="40" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927720" boardid="4754" fromid="81" toid="24" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927719" boardid="4754" fromid="81" toid="21" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927718" boardid="4754" fromid="81" toid="30" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927717" boardid="4754" fromid="81" toid="28" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927716" boardid="4754" fromid="80" toid="32" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927715" boardid="4754" fromid="80" toid="27" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927714" boardid="4754" fromid="80" toid="22" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927713" boardid="4754" fromid="80" toid="29" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927712" boardid="4754" fromid="79" toid="33" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927711" boardid="4754" fromid="79" toid="26" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927710" boardid="4754" fromid="79" toid="20" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927709" boardid="4754" fromid="79" toid="31" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927708" boardid="4754" fromid="78" toid="25" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927707" boardid="4754" fromid="78" toid="19" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927706" boardid="4754" fromid="77" toid="2" direction="One-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927705" boardid="4754" fromid="67" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927704" boardid="4754" fromid="67" toid="73" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927703" boardid="4754" fromid="67" toid="70" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927702" boardid="4754" fromid="2" toid="19" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927701" boardid="4754" fromid="20" toid="19" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927700" boardid="4754" fromid="20" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927699" boardid="4754" fromid="20" toid="26" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927698" boardid="4754" fromid="20" toid="22" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927697" boardid="4754" fromid="20" toid="31" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927696" boardid="4754" fromid="20" toid="29" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927695" boardid="4754" fromid="29" toid="22" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927694" boardid="4754" fromid="29" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927693" boardid="4754" fromid="29" toid="28" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927692" boardid="4754" fromid="98" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927691" boardid="4754" fromid="98" toid="28" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927690" boardid="4754" fromid="98" toid="0" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927689" boardid="4754" fromid="28" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927688" boardid="4754" fromid="28" toid="22" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927687" boardid="4754" fromid="22" toid="26" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927686" boardid="4754" fromid="22" toid="27" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927685" boardid="4754" fromid="22" toid="21" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927684" boardid="4754" fromid="21" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927683" boardid="4754" fromid="21" toid="23" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927682" boardid="4754" fromid="21" toid="24" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927681" boardid="4754" fromid="21" toid="27" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927680" boardid="4754" fromid="26" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927679" boardid="4754" fromid="26" toid="33" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927678" boardid="4754" fromid="26" toid="27" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927677" boardid="4754" fromid="19" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927676" boardid="4754" fromid="33" toid="25" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927675" boardid="4754" fromid="33" toid="27" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927674" boardid="4754" fromid="33" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927673" boardid="4754" fromid="27" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927672" boardid="4754" fromid="27" toid="24" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927671" boardid="4754" fromid="24" toid="40" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927670" boardid="4754" fromid="40" toid="32" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927669" boardid="4754" fromid="40" toid="34" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927668" boardid="4754" fromid="40" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927667" boardid="4754" fromid="35" toid="34" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927666" boardid="4754" fromid="35" toid="36" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927665" boardid="4754" fromid="34" toid="36" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927664" boardid="4754" fromid="34" toid="37" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927663" boardid="4754" fromid="36" toid="37" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927662" boardid="4754" fromid="36" toid="38" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927661" boardid="4754" fromid="36" toid="39" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927660" boardid="4754" fromid="38" toid="37" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927659" boardid="4754" fromid="38" toid="39" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927658" boardid="4754" fromid="39" toid="35" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927657" boardid="4754" fromid="39" toid="9" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927656" boardid="4754" fromid="0" toid="30" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927655" boardid="4754" fromid="0" toid="99" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927654" boardid="4754" fromid="0" toid="100" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927653" boardid="4754" fromid="100" toid="3" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927652" boardid="4754" fromid="3" toid="0" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927651" boardid="4754" fromid="3" toid="4" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927650" boardid="4754" fromid="5" toid="4" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927649" boardid="4754" fromid="5" toid="8" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927648" boardid="4754" fromid="5" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927647" boardid="4754" fromid="5" toid="6" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927646" boardid="4754" fromid="5" toid="7" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927645" boardid="4754" fromid="9" toid="8" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927644" boardid="4754" fromid="9" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927643" boardid="4754" fromid="9" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927642" boardid="4754" fromid="9" toid="48" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927641" boardid="4754" fromid="48" toid="47" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927640" boardid="4754" fromid="48" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927639" boardid="4754" fromid="48" toid="49" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927638" boardid="4754" fromid="48" toid="46" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927637" boardid="4754" fromid="48" toid="44" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927636" boardid="4754" fromid="43" toid="49" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927635" boardid="4754" fromid="43" toid="44" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927634" boardid="4754" fromid="43" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927633" boardid="4754" fromid="44" toid="49" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927632" boardid="4754" fromid="44" toid="45" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927631" boardid="4754" fromid="44" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927630" boardid="4754" fromid="44" toid="46" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927629" boardid="4754" fromid="42" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927628" boardid="4754" fromid="42" toid="45" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927627" boardid="4754" fromid="45" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927626" boardid="4754" fromid="45" toid="46" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927625" boardid="4754" fromid="45" toid="50" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927624" boardid="4754" fromid="50" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927623" boardid="4754" fromid="50" toid="46" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927622" boardid="4754" fromid="46" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927621" boardid="4754" fromid="11" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927620" boardid="4754" fromid="11" toid="50" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927619" boardid="4754" fromid="47" toid="10" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927618" boardid="4754" fromid="7" toid="6" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927617" boardid="4754" fromid="7" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927616" boardid="4754" fromid="7" toid="101" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927615" boardid="4754" fromid="101" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927614" boardid="4754" fromid="101" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927613" boardid="4754" fromid="13" toid="12" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927612" boardid="4754" fromid="13" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927611" boardid="4754" fromid="12" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927610" boardid="4754" fromid="12" toid="6" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927609" boardid="4754" fromid="50" toid="52" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927608" boardid="4754" fromid="50" toid="51" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927607" boardid="4754" fromid="52" toid="51" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927606" boardid="4754" fromid="52" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927605" boardid="4754" fromid="52" toid="53" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927604" boardid="4754" fromid="52" toid="54" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927603" boardid="4754" fromid="52" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927602" boardid="4754" fromid="53" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927601" boardid="4754" fromid="53" toid="60" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927600" boardid="4754" fromid="53" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927599" boardid="4754" fromid="53" toid="54" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927598" boardid="4754" fromid="60" toid="14" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927597" boardid="4754" fromid="60" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927596" boardid="4754" fromid="60" toid="66" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927595" boardid="4754" fromid="60" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927594" boardid="4754" fromid="14" toid="11" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927593" boardid="4754" fromid="66" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927592" boardid="4754" fromid="66" toid="15" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927591" boardid="4754" fromid="66" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927590" boardid="4754" fromid="66" toid="16" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927589" boardid="4754" fromid="64" toid="15" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927588" boardid="4754" fromid="64" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927587" boardid="4754" fromid="64" toid="62" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927586" boardid="4754" fromid="62" toid="59" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927585" boardid="4754" fromid="62" toid="63" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927584" boardid="4754" fromid="62" toid="61" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927583" boardid="4754" fromid="62" toid="16" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927582" boardid="4754" fromid="62" toid="15" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927581" boardid="4754" fromid="61" toid="1" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927580" boardid="4754" fromid="61" toid="17" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927579" boardid="4754" fromid="61" toid="16" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927578" boardid="4754" fromid="16" toid="65" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927577" boardid="4754" fromid="16" toid="54" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927576" boardid="4754" fromid="16" toid="55" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927575" boardid="4754" fromid="16" toid="56" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927574" boardid="4754" fromid="16" toid="57" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927573" boardid="4754" fromid="16" toid="58" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927572" boardid="4754" fromid="16" toid="18" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927571" boardid="4754" fromid="18" toid="17" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927570" boardid="4754" fromid="1" toid="63" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927569" boardid="4754" fromid="1" toid="2" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927568" boardid="4754" fromid="57" toid="56" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927567" boardid="4754" fromid="57" toid="58" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927566" boardid="4754" fromid="58" toid="72" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927565" boardid="4754" fromid="57" toid="68" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927564" boardid="4754" fromid="69" toid="68" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927563" boardid="4754" fromid="69" toid="72" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927562" boardid="4754" fromid="69" toid="70" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927561" boardid="4754" fromid="71" toid="70" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927560" boardid="4754" fromid="71" toid="72" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="17927559" boardid="4754" fromid="37" toid="41" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+</borders><cards><card cardid="13812" boardid="4754" cardtype="C" cardname="Planes" cardext="0" />
+<card cardid="13811" boardid="4754" cardtype="B" cardname="Tanks" cardext="0" />
+<card cardid="13810" boardid="4754" cardtype="A" cardname="Troops" cardext="0" />
+</cards><rules boardid="4754" card_switch="On" card_escalation="c1" card_capture="On" card_non_empty="On" card_max_accrual="5" card_start="1" card_increment="2" card_reset="0" card_rampup_value="0" card_rampup_amount="0" card_acount="18" card_bcount="18" card_ccount="18" card_wcount="2" teamplay_enabled="Yes" team_vision="Off" team_unit_placement="Off" team_unit_transfer="Off" team_card_transfer="Off" attacker_dice_sides="6" defender_dice_sides="6" attack_chance="60" defend_chance="75" resolution_type="0" return_to_placement="Off" return_to_attack="Off" num_attacks="Unlimited" num_fortifies="2" fortify_type="bordered" multiple_attack="On" bonus_multiplier="1" bonus_per_x_territories="Disabled" min_bonus_units="3" elimination_bonus="0" reserves_capture="On" reinforce_allow="Unlimited" turn_order="seat" max_reserve_units="0" max_territory_units="Unlimited" initial_setup="Scenario based" capital_cities="On" capital_capture="Off" capital_assimilation="0" capital_destroy_unallocated="On" initial_units_type="Territory" initial_units_count="3" decrement_initial="5" decrement_floor="20" initial_territory_selection="Automatic" initial_unit_placement="Automatic" neutral_count="None" abandon_territories="On" abandon_revert="Immediately" fog="Medium" fog_override="No" game_history="Hide" lock_seat_colors="Off" lock_seat_order="Off" lock_starting_bonus="Seat" allow_seat_selection="None" predefined_teams="Off" reinforce_attack="Off" unit_pumping="On" fatigue_amount="0" fatigue_turns="1" order_overloading="Off" order_limit="Unlimited" team_factory_production="Off" factory_auto_assign="0" /><colors><color color_name="Lime" color_code="10798080" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="1" /><color color_name="Emerald" color_code="35328" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="2" /><color color_name="Blue" color_code="3381708" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="3" /><color color_name="Indigo" color_code="7757962" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="4" /><color color_name="Pink" color_code="13408716" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="5" /><color color_name="Red" color_code="13382451" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="6" /><color color_name="Orange" color_code="13395507" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="7" /><color color_name="Yellow" color_code="15515904" text_code="0" team_name="0" starting_cards="0" starting_bonus="Default" seat="8" /></colors></WarGearXML>
