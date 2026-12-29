@@ -99,3 +99,11 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+
+# =========================
+# Large source art (see #14)
+# =========================
+# Layered Photoshop files stay out of git; only XML and exported images are tracked.
+*.[pP][sS][dD]
+# Misnamed PSD (missing the dot before the extension)
+resources/Invention/TechnologyV2.0psd
