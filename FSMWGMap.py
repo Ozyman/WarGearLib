@@ -9,7 +9,6 @@ import re
 from PIL import Image
 from math import floor, ceil, sqrt, sin, cos, fabs
 import string
-import ImageFont, ImageDraw
 
 from General import WGMap
       

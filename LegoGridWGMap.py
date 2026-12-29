@@ -6,10 +6,9 @@ Created on Jan 21, 2014
 
 import random
 import re
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
 from math import floor, ceil, sqrt, sin, cos, fabs
 import string
-import ImageFont, ImageDraw
 
 from .General import WGMap
 
