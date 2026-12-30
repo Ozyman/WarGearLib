@@ -1,6 +1,6 @@
 """SquareGridWGMap: grid naming, wrapping and territory creation."""
 
-from conftest import territory_names
+from conftest import continents, territory_names
 
 
 def test_create_territories(grid):
@@ -31,3 +31,19 @@ def test_no_wrapping(grid):
 def test_in_borders(grid):
     assert grid.inBorders((0, 0)) and grid.inBorders((2, 2))
     assert not grid.inBorders((3, 0)) and not grid.inBorders((0, -1))
+
+
+# --- Name lookups (#31: int() accepts underscores, so "1_1" is not ID 11) ---------
+
+def test_lookup_by_grid_name(grid):
+    assert grid.getTerritoryElement("1_1").getAttribute("name") == "1_1"
+
+
+def test_delete_territory_by_grid_name(grid):
+    assert grid.deleteTerritory("1_1") is True
+    assert "1_1" not in territory_names(grid)
+
+
+def test_block_continents_from_grid_names(grid):
+    grid.createBlockContinents(2)
+    assert len(continents(grid)) == 4  # one per 2x2 block in a 3x3 grid
