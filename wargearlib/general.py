@@ -1454,11 +1454,13 @@ class WGMap(object):
 
     # not sure how card escalation works, so this doesn't set it.
     # make sure you already have it correct in your original xml
-    def setCardBonuses(self, card_start=4, card_increment=2, card_reset=0):
+    # card_reset=None leaves the board's existing card_reset unchanged.
+    def setCardBonuses(self, card_start=4, card_increment=2, card_reset=None):
         rules = self.DOM.getElementsByTagName("rules")
         rules[0].setAttribute("card_start", str(int(card_start)))
         rules[0].setAttribute("card_increment", str(int(card_increment)))
-        rules[0].setAttribute("card-reset", str(int(card_reset)))
+        if card_reset is not None:
+            rules[0].setAttribute("card_reset", str(int(card_reset)))
 
     def setSeatBonuses(self, bonuses):
         '''
