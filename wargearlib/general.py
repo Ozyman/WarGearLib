@@ -55,6 +55,19 @@ def num(s):
         return float(s)
 
 
+# "A name or an ID" lookups cannot test IDs with int(): since Python 3.6 it
+# accepts underscores as digit separators (PEP 515), so grid territory names
+# such as "1_0" would be read as IDs.  Only plain integers and strings of
+# ASCII digits count as IDs; everything else is a territory name.
+_TERRITORY_ID_RE = re.compile(r"^[0-9]+$")
+
+
+def _isTerritoryID(identifier):
+    if isinstance(identifier, int):
+        return True
+    return isinstance(identifier, str) and _TERRITORY_ID_RE.match(identifier) is not None
+
+
 class WGMap(object):
     """
     load, save, store and access a WarGear map
@@ -1054,19 +1067,13 @@ class WGMap(object):
         # print("getTerritoryElement called with identity: ",identifier
         # import pdb;
         # pdb.set_trace;
-        try:
-            ID = int(identifier)
+        if _isTerritoryID(identifier):
             # got a territory ID
             # print("getting territory element by ID",identifier
-            return self.__getTerritoryElementByID(ID)
+            return self.__getTerritoryElementByID(int(identifier))
 
-        except:
-            # print("caught error:", exc_info()[0]
-            # traceback.print_exc()
-            #
-            # must be a name
-            # print("getting territory element by name",identifier
-            return self.__getTerritoryElementByName(identifier)
+        # print("getting territory element by name",identifier
+        return self.__getTerritoryElementByName(identifier)
 
     def __getTerritoryElementByName(self, name):
         # print("looking for",name
@@ -1589,7 +1596,7 @@ class WGMap(object):
     '''
         # print("add border called with identity: ",fromIdentifier,toIdentifier
 
-        try:
+        if _isTerritoryID(fromIdentifier) and _isTerritoryID(toIdentifier):
             fromID = int(fromIdentifier)
             toID = int(toIdentifier)
             # got a territory ID
@@ -1600,17 +1607,13 @@ class WGMap(object):
                                         ftdefendmin, tfattackmin,
                                         tfdefendmin)
 
-        except:
-            # print("caught error:", exc_info()[0]
-            # traceback.print_exc()
-
-            # must be a name
-            print("adding borders by name", fromIdentifier, toIdentifier)
-            return self.__addBorderByName(fromIdentifier, toIdentifier, direction, borderType, ftattackmod,
-                                          ftdefendmod, tfattackmod,
-                                          tfdefendmod, ftattackmin,
-                                          ftdefendmin, tfattackmin,
-                                          tfdefendmin)
+        # must be a name
+        print("adding borders by name", fromIdentifier, toIdentifier)
+        return self.__addBorderByName(fromIdentifier, toIdentifier, direction, borderType, ftattackmod,
+                                      ftdefendmod, tfattackmod,
+                                      tfdefendmod, ftattackmin,
+                                      ftdefendmin, tfattackmin,
+                                      tfdefendmin)
 
     def __addBorderByName(self, fromName, toName, direction="Two-way",
                           borderType="Default", ftattackmod="0",
@@ -1979,14 +1982,12 @@ class WGMap(object):
           identifier can be a Name or ID
         '''
 
-        try:
-            ID = int(identifier)
+        if _isTerritoryID(identifier):
             # got a identifier ID
-            return self.__deleteTerritoryByID(ID)
+            return self.__deleteTerritoryByID(int(identifier))
 
-        except:
-            # must be a name
-            return self.__deleteTerritoryByName(identifier)
+        # must be a name
+        return self.__deleteTerritoryByName(identifier)
 
     def __deleteTerritoryByName(self, territoryName):
         for territory in self.DOM.getElementsByTagName("territory"):
