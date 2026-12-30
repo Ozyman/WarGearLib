@@ -4,7 +4,7 @@ import inspect
 import re
 
 import wargearlib.general
-from conftest import CENTER, rules
+from conftest import CENTER, ISLAND, rules
 from wargearlib import WGMap
 
 
@@ -46,3 +46,21 @@ def test_seat_balance_labels_each_player(capsys):
     start = max(i for i, line in enumerate(lines) if line.startswith("For 3 players"))
     labels = [int(re.match(r"Player (\d+)", line).group(1)) for line in lines[start:] if line.startswith("Player")]
     assert labels[3:9] == [0, 1, 2, 0, 1, 2]
+
+
+def test_reachability_from_int_and_str_id(board):
+    """#34: checkOneTerritoryCanReachAll crashed on int IDs and split string IDs into characters."""
+    assert board.checkOneTerritoryCanReachAll(ISLAND) is False
+    assert board.checkOneTerritoryCanReachAll(CENTER) is False
+    board.deleteTerritory(ISLAND)
+    assert board.checkOneTerritoryCanReachAll(CENTER) is True
+    assert board.checkOneTerritoryCanReachAll(str(CENTER)) is True
+
+
+def test_connect_two_groups_accepts_int_id(grid):
+    """#34: SquareGridWGMap.connectTwoGroups had the same set(territoryID) bug."""
+    first_id = int(next(grid.getAllTerritoryElements()).getAttribute("tid"))
+    assert grid.checkOneTerritoryCanReachAll(first_id) is False
+    assert grid.connectTwoGroups(first_id) is False
+    grid.connectSeperateGroups(first_id)
+    assert grid.checkOneTerritoryCanReachAll(first_id) is True

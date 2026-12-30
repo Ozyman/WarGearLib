@@ -205,10 +205,10 @@ class WGMap(object):
         if len(self.DOM.getElementsByTagName("territory")) == 1:
             return True
 
-        if territoryID == None:
+        if territoryID is None:
             territoryID = self.DOM.getElementsByTagName("territory")[0].getAttribute("tid")
-        # print("territoryID",territoryID
-        territoriesReached = set(territoryID)
+        territoryID = int(territoryID)
+        territoriesReached = {territoryID}
         # print("territoriesReached",territoriesReached
         territoriesToCheck = set()  # territories that have neighbors we may not have looked at yet
 
@@ -2166,10 +2166,10 @@ class SquareGridWGMap(WGMap):
     Assumes territories adjacent on the map can share a border.
     '''
         # initial setup
-        if territoryID == None:
+        if territoryID is None:
             territoryID = self.DOM.getElementsByTagName("territory")[0].getAttribute("tid")
-        # print("territoryID",territoryID
-        territoriesReached = set(territoryID)
+        territoryID = int(territoryID)
+        territoriesReached = {territoryID}
         # print("territoriesReached",territoriesReached
         territoriesToCheck = set()  # territories that have neighbors we may not have looked at yet
 
