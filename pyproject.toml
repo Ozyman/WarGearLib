@@ -23,6 +23,15 @@ imaging = [
     "scikit-image",
     "matplotlib",
 ]
+# Running the test suite.
+dev = [
+    "pytest",
+]
 
 [tool.setuptools.packages.find]
 include = ["wargearlib*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# A test marked xfail that starts passing fails the run, so fixed bugs get their marker removed.
+xfail_strict = true

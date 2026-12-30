@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<!--
+  Small board for tests, in WarGear's export format.
+
+        North(1) ======= East(2)
+            \\           //
+             \\         //
+              Center(5)          Island(6) . . . North   (View Only)
+             //         \\
+            //           \\
+        West(4) ~~~~~~> South(3)                          (One-way, West to South)
+
+  ===   Two-way Default borders: 1-2, 1-5, 2-5, 3-5, 4-5
+  ~~~>  One-way Default border: 4 to 3
+  . .   Two-way View Only border: 6 and 1 (Island can see North but not attack)
+
+  Continents: Top = {North, East} bonus 2, Bottom = {South, West} bonus 3
+-->
+<WarGearXML>
+<board boardid="9999" boardname="Test Board" version_major="1" version_minor="0" min_players="2" max_players="3" available_players="2,3" />
+<rules boardid="9999" card_switch="On" card_escalation="c2" card_capture="On" card_max_accrual="5" card_start="4" card_increment="2" card_reset="36" num_attacks="Unlimited" num_fortifies="5" fortify_type="connected" bonus_per_x_territories="3" min_bonus_units="3" elimination_bonus="8" fog="Medium" fog_override="Yes" return_to_placement="Off" return_to_attack="Off" />
+<colors>
+<color color_name="Red" color_code="16711680" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="0" seat="1" />
+<color color_name="Green" color_code="32768" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="0" seat="2" />
+<color color_name="Blue" color_code="4474111" text_code="16777215" team_name="0" starting_cards="0" starting_bonus="0" seat="3" />
+</colors>
+<territories>
+<territory id="101" tid="1" boardid="9999" name="North" xpos="100" ypos="20" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="102" tid="2" boardid="9999" name="East" xpos="180" ypos="20" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="103" tid="3" boardid="9999" name="South" xpos="180" ypos="180" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="104" tid="4" boardid="9999" name="West" xpos="20" ypos="180" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="105" tid="5" boardid="9999" name="Center" xpos="100" ypos="100" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+<territory id="106" tid="6" boardid="9999" name="Island" xpos="300" ypos="20" max_units="0" scenario_type="0" scenario_seat="0" scenario_units="0" unit_placement="Enabled" />
+</territories>
+<continents>
+<continent continentid="201" boardid="9999" name="Top" bonus="2" members="1,2" factory="-1" factory_type="0" />
+<continent continentid="202" boardid="9999" name="Bottom" bonus="3" members="3,4" factory="-1" factory_type="0" />
+</continents>
+<borders>
+<border borderid="301" boardid="9999" fromid="1" toid="2" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="302" boardid="9999" fromid="1" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="303" boardid="9999" fromid="2" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="304" boardid="9999" fromid="3" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="305" boardid="9999" fromid="4" toid="5" direction="Two-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="306" boardid="9999" fromid="4" toid="3" direction="One-way" type="Default" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+<border borderid="307" boardid="9999" fromid="6" toid="1" direction="Two-way" type="View Only" ftattackmod="0" ftdefendmod="0" tfattackmod="0" tfdefendmod="0" />
+</borders>
+</WarGearXML>
