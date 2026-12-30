@@ -1446,7 +1446,7 @@ class WGMap(object):
                     attackWith = bonus * aggressionFactor
                     keepUnits = bonus - attackWith
                     unitLoss = attackWith * attackAdvantage / (numSeats - 1)
-                    print("Player {} bonus,attackWith,uLoss = {}, {},{} ".format(bix, bonus, attackWith, unitLoss))
+                    print("Player {} bonus,attackWith,uLoss = {}, {},{} ".format(six, bonus, attackWith, unitLoss))
                     for six2 in range(numSeats):
                         if six != six2:
                             units[six2] -= unitLoss
