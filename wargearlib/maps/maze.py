@@ -11,7 +11,7 @@ from math import floor, ceil, sqrt, sin, cos, fabs
 import string
 # import ImageFont, ImageDraw
 
-from General import SquareGridWGMap
+from wargearlib.general import SquareGridWGMap
 #import General
 
 class MazeWGMap(SquareGridWGMap):

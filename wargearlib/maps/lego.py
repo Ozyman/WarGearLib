@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 from math import floor, ceil, sqrt, sin, cos, fabs
 import string
 
-from .General import WGMap
+from wargearlib.general import WGMap
 
 class LegoGridWGMap(WGMap):
   """
