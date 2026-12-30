@@ -1,5 +1,7 @@
 # WarGearLib
 
+[![Tests](https://github.com/Ozyman/WarGearLib/actions/workflows/tests.yml/badge.svg)](https://github.com/Ozyman/WarGearLib/actions/workflows/tests.yml)
+
 Python tools for creating, loading, editing and saving [WarGear](https://www.wargear.net) boards: the board XML, and the images that go with it.
 
 ## Requirements
@@ -50,5 +52,7 @@ pytest
 ```
 
 The tests use a small sample board, `tests/fixtures/sample_board.xml`. Image-tool tests are skipped when the `imaging` extra isn't installed.
+
+GitHub Actions runs the suite on every pull request and every push to `main` (`.github/workflows/tests.yml`): Python 3.12, 3.13 and 3.14 with the `imaging` extra, and 3.15 without it.
 
 `tests/test_known_bugs.py` describes open bugs as the behavior we want, each marked `xfail` with its issue number. They count as expected failures, so the suite passes. When a fix makes one pass, pytest fails the run with `XPASS(strict)`: delete that test's `@pytest.mark.xfail` line as part of the fix.
