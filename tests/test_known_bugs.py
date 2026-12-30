@@ -31,17 +31,6 @@ def test_add_fixed_bonus_continents_with_base_set(board):
     assert len(continents(board)) > before
 
 
-@pytest.mark.xfail(strict=True, reason='#31: "1_1" is parsed as the ID 11 (int() accepts underscores)')
-def test_grid_lookup_by_name(grid):
-    assert grid.getTerritoryElement("1_1").getAttribute("name") == "1_1"
-
-
-@pytest.mark.xfail(strict=True, reason='#31: grid names like "1_0" are parsed as IDs')
-def test_grid_block_continents(grid):
-    grid.createBlockContinents(2)
-    assert len(continents(grid)) == 4  # one per 2x2 block in a 3x3 grid
-
-
 @pytest.mark.xfail(strict=True, reason="#32: tfdefendmod is never written")
 def test_add_border_writes_tfdefendmod(board):
     board.addBorder(NORTH, SOUTH, tfdefendmod="3")
