@@ -1460,10 +1460,6 @@ class WGMap(object):
         rules[0].setAttribute("card_increment", str(int(card_increment)))
         rules[0].setAttribute("card-reset", str(int(card_reset)))
 
-    def setEliminationBonus(self, elimination_bonus):
-        rules = self.DOM.getElementsByTagName("rules")
-        rules[0].setAttribute("elimination_bonus", str(elimination_bonus))
-
     def setSeatBonuses(self, bonuses):
         '''
     <rules boardid="6320" card_switch="On" card_escalation="c2" card_capture="On" card_non_empty="On"
