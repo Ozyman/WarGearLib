@@ -1184,9 +1184,6 @@ class WGMap(object):
         #print("borderTypesAllowed",borderTypesAllowed
 
         for border in self.DOM.getElementsByTagName("border"):
-            print(f"getNeighborsFromID -- target: {tid} toid: {border.getAttribute("toid")} fromid: {border.getAttribute("fromid")} type: {border.getAttribute("type")}")
-            print(f"tid: {repr(tid)} type: {type(tid)}")
-            print(f"from id: {repr(border.getAttribute('fromid'))} type: {type(border.getAttribute('fromid'))}")
             if str(tid).strip() == str(border.getAttribute("fromid")).strip():
                 #print( "looking for t:",border.getAttribute("toid"))
                 neighbor = self.getTerritoryElement(border.getAttribute("toid"))
@@ -1195,8 +1192,9 @@ class WGMap(object):
                                                                                          neighbor.getAttribute("name"))
                         and border.getAttribute("type") in border_types_allowed):
                     neighbors.add(neighbor)
-                    print("adding",neighbor.getAttribute("name"))
-                else:
+                    if self.debug:
+                        print("adding", neighbor.getAttribute("name"))
+                elif self.debug:
                     print(f"not adding {neighbor.getAttribute("name")} due to regex {neighborRegex} or border type: {border.getAttribute("type")} vs. allowed {border_types_allowed}")
 
             if str(tid).strip() == str(border.getAttribute("toid")).strip():
@@ -1207,8 +1205,9 @@ class WGMap(object):
                                                                                        neighbor.getAttribute("name"))
                         and border.getAttribute("type") in border_types_allowed):
                     neighbors.add(neighbor)
-                    print("adding",neighbor.getAttribute("name"))
-                else:
+                    if self.debug:
+                        print("adding", neighbor.getAttribute("name"))
+                elif self.debug:
                     print(f"not adding {neighbor.getAttribute("name")} due to regex {neighborRegex} or border type: {border.getAttribute("type")} vs. allowed {border_types_allowed}")
         #print("found neighbors:",neighbors)
 
