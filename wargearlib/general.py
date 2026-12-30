@@ -20,8 +20,8 @@ import csv
 import pickle
 
 
-# from . import KnightWGMap
-# import KnightWGMap
+# from wargearlib.maps import knight
+# import wargearlib.maps.knight as knight
 
 # TODO:       SHould wrap all getAttribute("tid" with an int(), so that we are always teating tid as int.
 
@@ -3539,8 +3539,8 @@ if __name__ == '__main__':
     #print('Hello World')
     setupHexField()
     # setupJanuary6()
-    # KnightWGMap.createFunctionCellGame() #.createVerticalStripesKnightsTour() #createRandomKnightTour()
-    # KnightWGMap.createStripesGame() #.createVerticalStripesKnightsTour() #createRandomKnightTour()
+    # knight.createFunctionCellGame() #.createVerticalStripesKnightsTour() #createRandomKnightTour()
+    # knight.createStripesGame() #.createVerticalStripesKnightsTour() #createRandomKnightTour()
     # addQbertViewTerritories()
     # createCellsKnightTour();
     # createVerticalStripesKnightsTour()
@@ -3549,7 +3549,7 @@ if __name__ == '__main__':
     # createFunctionCellGame()
     # testMazeMap()
     # print("tst"
-    # MazeWGMap.createMazeMaps()
+    # maze.createMazeMaps()
     # bonus = [0,16,20,20,20,20,20,20,20,20,20,20,25,25,25,25]
     # bonus = [-1,-1,-1,-1,-1,-1,-1,-1,-1,-1]
 
@@ -3583,8 +3583,8 @@ if __name__ == '__main__':
     # addTechFlaskFortifies()
     # setupTrivialPursuit()
     # setupDiatoms()
-    # KnightWGMap.createStringGame()
-    # KnightWGMap.createRandomKnightTour()
+    # knight.createStringGame()
+    # knight.createRandomKnightTour()
     # createNetworkStatisticsForSeveralMaps()
     # twoSetsInSixCards()
     # testNewWorldConstant()

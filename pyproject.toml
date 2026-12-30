@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wargearlib"
+version = "0.1.0"
+description = "Create, load, edit and save WarGear boards (XML and images)."
+readme = "README.md"
+# General.py uses f-strings with nested quotes (PEP 701), which need 3.12+.
+requires-python = ">=3.12"
+dependencies = [
+    "Pillow",
+    "networkx",
+]
+
+[project.optional-dependencies]
+# Tools in wargearlib.imaging that build board XML from images.
+imaging = [
+    "numpy",
+    "opencv-python",
+    "scipy",
+    "scikit-image",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+include = ["wargearlib*"]

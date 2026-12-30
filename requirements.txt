@@ -1,10 +1,3 @@
-# Core: building and editing boards (General.py and the *WGMap.py modules)
-Pillow
-networkx
-
-# Image processing: WGImageProcessing.py, findNeighbors.py, remove_borders_and_recolor.py
-numpy
-opencv-python
-scipy
-scikit-image
-matplotlib
+# Dependencies are declared in pyproject.toml. This installs the library in
+# editable mode with the optional image-processing tools.
+-e .[imaging]

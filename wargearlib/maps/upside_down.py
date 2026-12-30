@@ -1,6 +1,6 @@
 
 
-from General import WGMap
+from wargearlib.general import WGMap
 
 class TheUpsideDownMap(WGMap):
     """
