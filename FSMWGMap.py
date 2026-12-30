@@ -128,7 +128,7 @@ class FSMWGMap(WGMap):
     if self.getPCDeltaY(PC) == -1:
       return "Up"
 
-    raise LookupError,"getPCDirection failed. for " + str( player ) + "," + str(PC)
+    raise LookupError("getPCDirection failed. for " + str(player) + "," + str(PC))
   
   
   
