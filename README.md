@@ -41,3 +41,14 @@ Board scripts run as modules:
 ```bash
 python -m wargearlib.maps.maze
 ```
+
+## Tests
+
+```bash
+pip install -e ".[dev]"   # add ,imaging to also test the image tools: ".[dev,imaging]"
+pytest
+```
+
+The tests use a small sample board, `tests/fixtures/sample_board.xml`. Image-tool tests are skipped when the `imaging` extra isn't installed.
+
+`tests/test_known_bugs.py` describes open bugs as the behavior we want, each marked `xfail` with its issue number. They count as expected failures, so the suite passes. When a fix makes one pass, pytest fails the run with `XPASS(strict)`: delete that test's `@pytest.mark.xfail` line as part of the fix.
