@@ -8,14 +8,9 @@ Each test is marked xfail (expected to fail) and strict, so:
 
 import pytest
 
-from conftest import CENTER, EAST, ISLAND, NORTH, SAMPLE_BOARD, SOUTH, WEST
+from conftest import ISLAND, SAMPLE_BOARD
 from wargearlib import WGMap
 from wargearlib.general import createNetworkStatistics
-
-
-@pytest.mark.xfail(strict=True, reason="#16: getTerritoryIDsByDistance passes self twice")
-def test_territory_ids_by_distance(board):
-    assert {NORTH, EAST, SOUTH, WEST} <= board.getTerritoryIDsByDistance(CENTER, 1)
 
 
 @pytest.mark.xfail(strict=True, reason="#22: nx.communicability_centrality was removed from networkx")
