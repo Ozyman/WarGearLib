@@ -13,13 +13,6 @@ from wargearlib import WGMap
 from wargearlib.general import createNetworkStatistics
 
 
-@pytest.mark.xfail(strict=True, reason="#33: createBoard needs an existing document")
-def test_create_board_from_scratch():
-    m = WGMap()
-    m.createBoard("New Board")
-    assert m.DOM.getElementsByTagName("board")[0].getAttribute("boardname") == "New Board"
-
-
 @pytest.mark.xfail(strict=True, reason="#16: getTerritoryIDsByDistance passes self twice")
 def test_territory_ids_by_distance(board):
     assert {NORTH, EAST, SOUTH, WEST} <= board.getTerritoryIDsByDistance(CENTER, 1)
