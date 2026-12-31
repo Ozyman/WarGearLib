@@ -216,6 +216,16 @@ def test_reachability(board):
     assert board.checkOneTerritoryCanReachAll() is True
 
 
+
+def test_territories_within_n_borders(board):
+    """Replaces the broken getTerritoryIDsByDistance (#16), so it gets its own test."""
+    assert board.getAllTerritoriesWithinNBorders(CENTER, 0) == {CENTER}
+    assert board.getAllTerritoriesWithinNBorders(CENTER, 1) == {NORTH, EAST, SOUTH, WEST, CENTER}
+    assert board.getAllTerritoriesWithinNBorders(NORTH, 1) == {NORTH, EAST, CENTER}
+    assert board.getAllTerritoriesWithinNBorders(NORTH, 2) == {NORTH, EAST, SOUTH, WEST, CENTER}
+    assert board.getAllTerritoriesWithinNBorders(ISLAND, 3) == {ISLAND}  # its only border is View Only
+    assert not hasattr(board, "getTerritoryIDsByDistance")
+
 def test_bonus_totals(board):
     assert board.calculateTotalContinentBonus() == 5
     assert board.calculateTotalTerritoryBonus() == 2  # 6 territories / bonus_per_x_territories=3

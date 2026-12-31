@@ -938,9 +938,8 @@ class WGMap(object):
 
         return None
 
-    # todo: is this the same as getTerritoryIDsByDistance?
-    # I think this version has been tested but other has not.
-    # return set includes original territoryID
+    # Returns the IDs of every territory within nBorders borders of territoryID, including territoryID itself.
+    # (getTerritoryIDsByDistance was meant to do the same, but never worked, and was removed in #16.)
     def getAllTerritoriesWithinNBorders(self, territoryID, nBorders, direction="either",
                                         borderTypesAllowed=None, targetRegex=".*"):
 
@@ -979,28 +978,6 @@ class WGMap(object):
         # if len(allTerritoriesInReach) > 72:
         #  pdb.set_trace()
         return allTerritoriesInReach
-
-    def getTerritoryIDsByDistance(self, baseID, distance):
-
-        returnSet = set()
-
-        latestNeighbors = set()
-        latestNeighbors.add(baseID)
-        newNeighbors = set()
-
-        d = 0
-        while (d < distance):
-
-            for tid in latestNeighbors:
-                newNeighbors |= self.getNeighborIDsFromID(self, tid)
-
-            returnSet |= latestNeighbors
-            latestNeighbors.clear()
-            latestNeighbors |= newNeighbors
-            newNeighbors.clear()
-            d += 1
-
-        return returnSet
 
     def getBorderElementsByTerritoryID(self, territoryID, direction="either"):
         """
@@ -3208,8 +3185,6 @@ def setupDiatoms():
     wgmap.continentsFromNeighbors(rhombusTerritories, 2, factory="base", neighborDistance=0)
     wgmap.continentsFromNeighbors(hexagonTerritories, 3, factory="base", neighborDistance=0)
 
-    # todo: is this the same as getTerritoryIDsByDistance?
-    # I think this version has been tested but other has not.
     # return set includes original territoryID
     def getATWNB(territoryID, nBorders, direction="either", border_types_allowed=None,
                  targetRegex=".*"):
