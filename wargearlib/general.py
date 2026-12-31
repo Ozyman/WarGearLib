@@ -55,6 +55,22 @@ def num(s):
         return float(s)
 
 
+def territoryIDOrNone(identifier):
+    """
+    Return identifier as a territory ID if it is one, or None if it is a name.
+
+    A str is an ID only if it is all digits 0-9. Don't test a str with int(): since Python 3.6
+    int() also accepts underscores, so the grid name "1_0" would become ID 10 (#31).
+    Anything else (an int, a numpy integer) is an ID if int() accepts it.
+    """
+    if isinstance(identifier, str):
+        return int(identifier) if re.fullmatch(r"[0-9]+", identifier) else None
+    try:
+        return int(identifier)
+    except (TypeError, ValueError):
+        return None
+
+
 class WGMap(object):
     """
     load, save, store and access a WarGear map
@@ -1050,22 +1066,10 @@ class WGMap(object):
         Args:
           Identifier: can be a Name or territory ID
         '''
-        # print("getTerritoryElement called with identity: ",identifier
-        # import pdb;
-        # pdb.set_trace;
-        try:
-            ID = int(identifier)
-            # got a territory ID
-            # print("getting territory element by ID",identifier
+        ID = territoryIDOrNone(identifier)
+        if ID is not None:
             return self.__getTerritoryElementByID(ID)
-
-        except:
-            # print("caught error:", exc_info()[0]
-            # traceback.print_exc()
-            #
-            # must be a name
-            # print("getting territory element by name",identifier
-            return self.__getTerritoryElementByName(identifier)
+        return self.__getTerritoryElementByName(identifier)
 
     def __getTerritoryElementByName(self, name):
         # print("looking for",name
@@ -1586,11 +1590,9 @@ class WGMap(object):
       If your territory names are integers, they will get treated as tid attributes, so don't do this!!
 
     '''
-        # print("add border called with identity: ",fromIdentifier,toIdentifier
-
-        try:
-            fromID = int(fromIdentifier)
-            toID = int(toIdentifier)
+        fromID = territoryIDOrNone(fromIdentifier)
+        toID = territoryIDOrNone(toIdentifier)
+        if fromID is not None and toID is not None:
             # got a territory ID
             print("getting territory element by ID", fromIdentifier, toIdentifier)
             return self.__addBorderByID(fromID, toID, direction, borderType, ftattackmod,
@@ -1599,17 +1601,13 @@ class WGMap(object):
                                         ftdefendmin, tfattackmin,
                                         tfdefendmin)
 
-        except:
-            # print("caught error:", exc_info()[0]
-            # traceback.print_exc()
-
-            # must be a name
-            print("adding borders by name", fromIdentifier, toIdentifier)
-            return self.__addBorderByName(fromIdentifier, toIdentifier, direction, borderType, ftattackmod,
-                                          ftdefendmod, tfattackmod,
-                                          tfdefendmod, ftattackmin,
-                                          ftdefendmin, tfattackmin,
-                                          tfdefendmin)
+        # must be a name
+        print("adding borders by name", fromIdentifier, toIdentifier)
+        return self.__addBorderByName(fromIdentifier, toIdentifier, direction, borderType, ftattackmod,
+                                      ftdefendmod, tfattackmod,
+                                      tfdefendmod, ftattackmin,
+                                      ftdefendmin, tfattackmin,
+                                      tfdefendmin)
 
     def __addBorderByName(self, fromName, toName, direction="Two-way",
                           borderType="Default", ftattackmod="0",
@@ -1978,14 +1976,10 @@ class WGMap(object):
           identifier can be a Name or ID
         '''
 
-        try:
-            ID = int(identifier)
-            # got a identifier ID
+        ID = territoryIDOrNone(identifier)
+        if ID is not None:
             return self.__deleteTerritoryByID(ID)
-
-        except:
-            # must be a name
-            return self.__deleteTerritoryByName(identifier)
+        return self.__deleteTerritoryByName(identifier)
 
     def __deleteTerritoryByName(self, territoryName):
         for territory in self.DOM.getElementsByTagName("territory"):
