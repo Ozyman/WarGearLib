@@ -6,9 +6,9 @@ import re
 import pytest
 
 import wargearlib.general
-from conftest import CENTER, EAST, EMPTY_BOARD_XML, ISLAND, NORTH, SOUTH, WEST, continents, rules
+from conftest import CENTER, EAST, EMPTY_BOARD_XML, ISLAND, NORTH, SAMPLE_BOARD, SOUTH, WEST, continents, rules
 from wargearlib import WGMap
-from wargearlib.general import SquareGridWGMap, territoryIDOrNone
+from wargearlib.general import SquareGridWGMap, createNetworkStatistics, territoryIDOrNone
 
 
 def test_neighbor_lookup_is_quiet_unless_debug(board, capsys):
@@ -182,3 +182,18 @@ def test_create_board_replaces_loaded_board(board):
     board.createBoard("Fresh")
     assert [e.getAttribute("boardname") for e in board.DOM.getElementsByTagName("board")] == ["Fresh"]
     assert list(board.getAllTerritoryElements()) == []
+
+
+def test_network_statistics_run(tmp_path, capsys):
+    """#22: nx.communicability_centrality (renamed subgraph_centrality in networkx 2.0) crashed the whole run."""
+    # Use a connected copy of the sample board: some metrics need a connected graph.
+    m = WGMap()
+    m.load_map_from_file(str(SAMPLE_BOARD))
+    m.deleteTerritory(ISLAND)
+    xml = tmp_path / "connected.xml"
+    m.save_map_to_file(str(xml), print_stats=False)
+    # No board image exists, so each metric is printed instead of drawn.
+    createNetworkStatistics(str(xml), str(tmp_path / "missing.png"))
+    printed = [line.split(":")[0] for line in capsys.readouterr().out.splitlines() if ": " in line]
+    assert "subgraph_centrality" in printed
+    assert len(printed) == 15  # one line per metric
