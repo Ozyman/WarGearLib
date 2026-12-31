@@ -6,9 +6,9 @@ import re
 import pytest
 
 import wargearlib.general
-from conftest import CENTER, EAST, NORTH, SOUTH, continents, rules
+from conftest import CENTER, EAST, EMPTY_BOARD_XML, ISLAND, NORTH, SOUTH, WEST, continents, rules
 from wargearlib import WGMap
-from wargearlib.general import territoryIDOrNone
+from wargearlib.general import SquareGridWGMap, territoryIDOrNone
 
 
 def test_neighbor_lookup_is_quiet_unless_debug(board, capsys):
@@ -103,3 +103,40 @@ def test_grid_add_border_by_name(grid):
     """#31: addBorder("0_0", "2_2") added a border between IDs 0 and 22."""
     grid.addBorder("0_0", "2_2")
     assert grid.doTheyBorder(grid.getTerritoryIDFromName("0_0"), grid.getTerritoryIDFromName("2_2"))
+
+
+@pytest.fixture
+def grid4():
+    """A 4x4 grid with no borders, so some territory IDs have two digits."""
+    g = SquareGridWGMap()
+    g.load_map_from_XML_string(EMPTY_BOARD_XML)
+    g.rows = g.cols = 4
+    g.createTerritories()
+    return g
+
+
+def test_reachability_from_int_id(board):
+    """#34: checkOneTerritoryCanReachAll(int) raised TypeError."""
+    assert board.checkOneTerritoryCanReachAll(CENTER) is False  # Island is only View Only
+    board.deleteTerritory(ISLAND)
+    assert board.checkOneTerritoryCanReachAll(CENTER) is True
+
+
+def test_reachable_territory_ids(board):
+    """#34: the search started from set(territoryID), which split "10" into {"1", "0"}."""
+    connected = {NORTH, EAST, SOUTH, WEST, CENTER}
+    assert board.getReachableTerritoryIDs(NORTH) == connected
+    assert board.getReachableTerritoryIDs(str(NORTH)) == connected
+    assert board.getReachableTerritoryIDs(ISLAND) == {ISLAND}
+
+
+def test_reachable_from_two_digit_string_id(grid4):
+    """#34: set("10") is {"1", "0"}, not territory 10."""
+    assert grid4.getReachableTerritoryIDs("10") == {10}
+
+
+def test_connect_groups_from_int_id(grid4):
+    """#34: SquareGridWGMap.connectTwoGroups had the same set(territoryID) bug."""
+    grid4.connectSeperateGroups(10)
+    assert grid4.checkOneTerritoryCanReachAll(10) is True
+    assert grid4.checkOneTerritoryCanReachAll() is True
