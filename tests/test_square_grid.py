@@ -31,3 +31,11 @@ def test_no_wrapping(grid):
 def test_in_borders(grid):
     assert grid.inBorders((0, 0)) and grid.inBorders((2, 2))
     assert not grid.inBorders((3, 0)) and not grid.inBorders((0, -1))
+
+
+def test_ids_from_names_keeps_id_zero(grid):
+    """#42: getTerritoryIDsFromNames turned ID 0 into None, because 0 == False."""
+    first = grid.getTerritoryIDFromName("0_0")
+    last = grid.getTerritoryIDFromName("2_2")
+    assert first == 0
+    assert grid.getTerritoryIDsFromNames(["0_0", "2_2", "nowhere"]) == [first, last, None]

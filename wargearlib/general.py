@@ -871,20 +871,13 @@ class WGMap(object):
         '''
         given a collection of territoryNames, return a collection of corresponding IDs, with None in place for missed names
         '''
-        territoryIds = []
-        for name in territoryNames:
-            tid = self.getTerritoryIDFromName(name)
-            if (tid != False):
-                territoryIds.append(tid)
-            else:
-                territoryIds.append(None)
-
-        return territoryIds
+        # getTerritoryIDFromName already returns None for a missed name. Don't test the ID for
+        # truthiness: 0 is a valid ID (SquareGridWGMap numbers from 0) and 0 == False (#42).
+        return [self.getTerritoryIDFromName(name) for name in territoryNames]
 
     def getTerritoryIDFromName(self, territoryName):
         '''
-        Given a territory name find the ID for that territory (or False if not found)
-        @TODO: should this return None instead of false?
+        Given a territory name find the ID for that territory (or None if not found)
         Args:
           territoryName (str): The name to look for.
         '''
