@@ -202,6 +202,25 @@ class WGMap(object):
         return False
 
     # todo, check getNeighbors() to take into account one-way borders
+    def getReachableTerritoryIDs(self, territoryID):
+        '''
+        Return the set of territory IDs (ints) reachable from territoryID by following borders,
+        including territoryID itself.
+
+        Args:
+        territoryID (int or str): The territory to start from.
+        '''
+        # IDs are ints everywhere in the search: getNeighborIDsFromID returns ints.
+        # (This used to start from set(territoryID), which fails on an int and splits "10" into {"1", "0"}; #34.)
+        start = int(territoryID)
+        territoriesReached = {start}
+        territoriesToCheck = set(self.getNeighborIDsFromID(start))  # reached, but neighbors not looked at yet
+        while territoriesToCheck:
+            territoryID = territoriesToCheck.pop()
+            territoriesReached.add(territoryID)
+            territoriesToCheck |= self.getNeighborIDsFromID(territoryID) - territoriesReached
+        return territoriesReached
+
     def checkOneTerritoryCanReachAll(self, territoryID=None):
         '''
         Test if the specified territory can reach all other territories.
@@ -223,27 +242,7 @@ class WGMap(object):
 
         if territoryID == None:
             territoryID = self.DOM.getElementsByTagName("territory")[0].getAttribute("tid")
-        # print("territoryID",territoryID
-        territoriesReached = set(territoryID)
-        # print("territoriesReached",territoriesReached
-        territoriesToCheck = set()  # territories that have neighbors we may not have looked at yet
-
-        # account for neighbors of first territory
-        territoriesToCheck |= self.getNeighborIDsFromID(territoryID)
-
-        # print("territoriesToCheck", territoriesToCheck
-        while len(territoriesToCheck) > 0:
-            # get a territory to check/reach
-            territoryID = territoriesToCheck.pop()
-            # print("looking at",territoryID
-            # find all of it's neighbors
-            neighbors = self.getNeighborIDsFromID(territoryID)
-            # print("neighbors", neighbors
-            # add any newly available territories
-            territoriesToCheck |= (neighbors - territoriesReached)
-            # print("territoriesToCheck", territoriesToCheck
-
-            territoriesReached.add(territoryID)
+        territoriesReached = self.getReachableTerritoryIDs(territoryID)
 
         # get a set of all the territory ID
         allTerritories = set()
@@ -2161,27 +2160,7 @@ class SquareGridWGMap(WGMap):
         # initial setup
         if territoryID == None:
             territoryID = self.DOM.getElementsByTagName("territory")[0].getAttribute("tid")
-        # print("territoryID",territoryID
-        territoriesReached = set(territoryID)
-        # print("territoriesReached",territoriesReached
-        territoriesToCheck = set()  # territories that have neighbors we may not have looked at yet
-
-        # account for neighbors of first territory
-        territoriesToCheck |= self.getNeighborIDsFromID(territoryID)
-
-        # print("territoriesToCheck", territoriesToCheck
-        while len(territoriesToCheck) > 0:
-            # get a territory to check/reach
-            territoryID = territoriesToCheck.pop()
-            # print("looking at",territoryID
-            # find all of it's neighbors
-            neighbors = self.getNeighborIDsFromID(territoryID)
-            # print("neighbors", neighbors
-            # add any newly available territories
-            territoriesToCheck |= (neighbors - territoriesReached)
-            # print("territoriesToCheck", territoriesToCheck
-
-            territoriesReached.add(territoryID)
+        territoriesReached = self.getReachableTerritoryIDs(territoryID)
 
         # get a set of all the territory ID
         allTerritories = set()

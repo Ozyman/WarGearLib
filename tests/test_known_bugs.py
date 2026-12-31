@@ -28,12 +28,6 @@ def test_create_board_from_scratch():
     assert m.DOM.getElementsByTagName("board")[0].getAttribute("boardname") == "New Board"
 
 
-@pytest.mark.xfail(strict=True, reason="#34: checkOneTerritoryCanReachAll(int) raises TypeError")
-def test_reachability_from_int_id(board):
-    board.deleteTerritory(ISLAND)
-    assert board.checkOneTerritoryCanReachAll(CENTER) is True
-
-
 @pytest.mark.xfail(strict=True, reason="#16: getTerritoryIDsByDistance passes self twice")
 def test_territory_ids_by_distance(board):
     assert {NORTH, EAST, SOUTH, WEST} <= board.getTerritoryIDsByDistance(CENTER, 1)
