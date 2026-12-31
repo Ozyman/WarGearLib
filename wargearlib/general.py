@@ -3355,7 +3355,7 @@ def createNetworkStatistics(inXML='//DISKSTATION/data/wargear development/Maze/R
         ("pagerank", nx.pagerank),
         ("closeness_centrality", nx.closeness_centrality),
         ("current_flow_closeness_centrality", nx.current_flow_closeness_centrality),
-        ("communicability_centrality", nx.communicability_centrality),
+        ("subgraph_centrality", nx.subgraph_centrality),  # was communicability_centrality before networkx 2.0
         ("load_centrality", nx.load_centrality),
         ("node_clique_number", nx.node_clique_number),
         ("number_of_cliques", nx.number_of_cliques)
