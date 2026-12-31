@@ -3,9 +3,12 @@
 import inspect
 import re
 
+import pytest
+
 import wargearlib.general
 from conftest import CENTER, EAST, NORTH, SOUTH, continents, rules
 from wargearlib import WGMap
+from wargearlib.general import territoryIDOrNone
 
 
 def test_neighbor_lookup_is_quiet_unless_debug(board, capsys):
@@ -67,3 +70,36 @@ def test_add_fixed_bonus_continents_with_base_set(board):
     board.addFixedBonusContinents(baseIDSet={CENTER}, targetIDSet={NORTH, EAST}, factoryType="Universal")
     added = set(continents(board)) - set(before)
     assert added == {f"FB-{CENTER}-{NORTH}", f"FB-{CENTER}-{EAST}"}
+
+
+@pytest.mark.parametrize("identifier, expected", [
+    (5, 5), ("5", 5), ("12", 12),
+    ("1_0", None), ("0_0", None), ("North", None), ("", None), (" 5", None), (None, None),
+])
+def test_territory_id_or_none(identifier, expected):
+    """#31: int() accepts "1_0" (PEP 515), so grid names were read as IDs."""
+    assert territoryIDOrNone(identifier) == expected
+
+
+def test_grid_lookup_by_name(grid):
+    """#31: "1_1" was looked up as territory ID 11."""
+    assert grid.getTerritoryElement("1_1").getAttribute("name") == "1_1"
+
+
+def test_grid_block_continents(grid):
+    """#31: createBlockContinents looks territories up by grid name."""
+    grid.createBlockContinents(2)
+    assert len(continents(grid)) == 4  # one per 2x2 block in a 3x3 grid
+
+
+def test_grid_delete_territory_by_name(grid):
+    """#31: deleteTerritory("0_0") deleted territory ID 0 instead."""
+    grid.deleteTerritory("0_0")
+    names = {t.getAttribute("name") for t in grid.getAllTerritoryElements()}
+    assert "0_0" not in names and len(names) == 8
+
+
+def test_grid_add_border_by_name(grid):
+    """#31: addBorder("0_0", "2_2") added a border between IDs 0 and 22."""
+    grid.addBorder("0_0", "2_2")
+    assert grid.doTheyBorder(grid.getTerritoryIDFromName("0_0"), grid.getTerritoryIDFromName("2_2"))
