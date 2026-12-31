@@ -349,30 +349,29 @@ class WGMap(object):
     def addFixedBonusContinents(self, baseIDSet=None, targetIDSet=None, factoryType="", factoryValue=1, baseName="FB"):
         if baseIDSet == None:
             baseIDSet = self.getTerritoryIDsFromNameRegex(".*")
-            if targetIDSet == None:
-                targetIDSet = self.getTerritoryIDsFromNameRegex(".*")
+        if targetIDSet == None:
+            targetIDSet = self.getTerritoryIDsFromNameRegex(".*")
 
-            for tid in baseIDSet:
-                neighbors = set(self.getNeighborIDsFromID(tid))
-                neighbors = set.intersection(neighbors, targetIDSet)
-                factoryBonus = int(factoryValue)
-                for subsetSize in range(len(neighbors)):
-                    combinations = itertools.combinations(neighbors, subsetSize)
-                    # continentName = baseName + "-" + str(tid)
-                    for combo in combinations:
-                        if len(combo) == 0:
-                            continue
-                        continentName = baseName + "-" + str(tid) + "-"
-                        continentName = continentName + '.'.join(str(x) for x in combo)
-                        print("cn: " + continentName + "   combo: " + str(combo))
-                        # for comboMembers in combo:
-                        self.addContinentFromMemberIDSet(continentName, combo, bonus=factoryBonus,
-                                                         factory=tid,
-                                                         factoryType=factoryType)
-                    factoryBonus *= -1
+        for tid in baseIDSet:
+            neighbors = set(self.getNeighborIDsFromID(tid))
+            neighbors = set.intersection(neighbors, targetIDSet)
+            factoryBonus = int(factoryValue)
+            for subsetSize in range(len(neighbors)):
+                combinations = itertools.combinations(neighbors, subsetSize)
+                # continentName = baseName + "-" + str(tid)
+                for combo in combinations:
+                    if len(combo) == 0:
+                        continue
+                    continentName = baseName + "-" + str(tid) + "-"
+                    continentName = continentName + '.'.join(str(x) for x in combo)
+                    print("cn: " + continentName + "   combo: " + str(combo))
+                    # for comboMembers in combo:
+                    self.addContinentFromMemberIDSet(continentName, combo, bonus=factoryBonus,
+                                                     factory=tid,
+                                                     factoryType=factoryType)
+                factoryBonus *= -1
 
-                # This is the function that makes all the continents.
-
+    # This is the function that makes all the continents.
     # You give it a bunch of values (arguments), and they tell it how to add the factories.
     def addFixedBonusContinents2(self, baseIDSet, memberIDSet, fixedBonus, factory_type, CNPrefix, neighbor_distance,
                                  factoryTarget, border_types_allowed=None):
@@ -879,8 +878,8 @@ class WGMap(object):
                 # if (self.debug):
                 # print("found a match",territory.getAttribute("name"),territoryName,"with id",territory.getAttribute("tid")
                 return int(territory.getAttribute("tid"))
-            print("found no match for", territoryName)
-            return None
+        print("found no match for", territoryName)
+        return None
 
     def getTerritoryNameFromIDs(self, territory_IDs):
         """
@@ -3032,9 +3031,9 @@ def setupTWBB():
                                    deposit2ID, "Universal")
 
             # add N to top of the well
-        wgmap.addContinent(deposit + "." + oilWell + "." + str(i1), territoryIDs, OilAddition,
-                           wgmap.getTerritoryIDFromName(oilWell), "Universal")
-        territoryIDs.remove(depositID)
+            wgmap.addContinent(deposit + "." + oilWell + "." + str(i1), territoryIDs, OilAddition,
+                               wgmap.getTerritoryIDFromName(oilWell), "Universal")
+            territoryIDs.remove(depositID)
 
     wgmap.save_map_to_file('//DISKSTATION/data/wargear development/ThereWillBeBlood/There Will Be Blood!Out.xml', False)
 

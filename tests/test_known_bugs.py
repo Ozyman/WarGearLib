@@ -13,24 +13,6 @@ from wargearlib import WGMap
 from wargearlib.general import createNetworkStatistics
 
 
-@pytest.mark.xfail(strict=True, reason="#30: getTerritoryIDFromName only checks the first territory")
-def test_territory_id_from_any_name(board):
-    assert board.getTerritoryIDFromName("South") == SOUTH
-
-
-@pytest.mark.xfail(strict=True, reason="#30: addBorder by name relies on getTerritoryIDFromName")
-def test_add_border_by_name(board):
-    board.addBorder("South", "North")
-    assert board.doTheyBorder(SOUTH, NORTH)
-
-
-@pytest.mark.xfail(strict=True, reason="#30: addFixedBonusContinents does nothing when baseIDSet is passed")
-def test_add_fixed_bonus_continents_with_base_set(board):
-    before = len(continents(board))
-    board.addFixedBonusContinents(baseIDSet={CENTER}, targetIDSet={NORTH, EAST}, factoryType="Universal")
-    assert len(continents(board)) > before
-
-
 @pytest.mark.xfail(strict=True, reason='#31: "1_1" is parsed as the ID 11 (int() accepts underscores)')
 def test_grid_lookup_by_name(grid):
     assert grid.getTerritoryElement("1_1").getAttribute("name") == "1_1"

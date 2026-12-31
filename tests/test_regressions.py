@@ -4,7 +4,7 @@ import inspect
 import re
 
 import wargearlib.general
-from conftest import CENTER, rules
+from conftest import CENTER, EAST, NORTH, SOUTH, continents, rules
 from wargearlib import WGMap
 
 
@@ -46,3 +46,24 @@ def test_seat_balance_labels_each_player(capsys):
     start = max(i for i, line in enumerate(lines) if line.startswith("For 3 players"))
     labels = [int(re.match(r"Player (\d+)", line).group(1)) for line in lines[start:] if line.startswith("Player")]
     assert labels[3:9] == [0, 1, 2, 0, 1, 2]
+
+
+def test_territory_id_from_any_name(board):
+    """#30: getTerritoryIDFromName gave up after checking the first territory."""
+    assert board.getTerritoryIDFromName("North") == NORTH
+    assert board.getTerritoryIDFromName("South") == SOUTH
+    assert board.getTerritoryIDFromName("Nowhere") is None
+
+
+def test_add_border_by_name(board):
+    """#30: addBorder by name relies on getTerritoryIDFromName."""
+    board.addBorder("South", "North")
+    assert board.doTheyBorder(SOUTH, NORTH)
+
+
+def test_add_fixed_bonus_continents_with_base_set(board):
+    """#30: addFixedBonusContinents did nothing when baseIDSet was passed."""
+    before = continents(board)
+    board.addFixedBonusContinents(baseIDSet={CENTER}, targetIDSet={NORTH, EAST}, factoryType="Universal")
+    added = set(continents(board)) - set(before)
+    assert added == {f"FB-{CENTER}-{NORTH}", f"FB-{CENTER}-{EAST}"}
