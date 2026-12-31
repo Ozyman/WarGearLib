@@ -1,5 +1,5 @@
 # from xml.dom.minidom import parse, Document, parseString
-from xml.dom.minidom import parse, parseString
+from xml.dom.minidom import Document, parse, parseString
 # import xml.etree.ElementTree as ET --- is this better than minidom?  TODO: research
 # import random
 import re
@@ -140,14 +140,15 @@ class WGMap(object):
                     available_players="2,3,4,5,7,8,9,10,12,13,14,15,16",
                     gameplay_type="Turn Based"):
         '''
-        Add a <board> element to the DOM.
+        Start a new, empty board: replaces self.DOM with a new document holding a <board> element
+        plus empty <territories>, <continents>, <borders> and <rules> elements.
 
         note: all arguments are strings
-        note: some problems?  Better to create a new board on wargear.net, export the XML, and use
-        loadMapFromFile()
+        note: <rules> starts with no attributes, so WarGear's defaults apply. For a board with
+        WarGear's full settings, create it on wargear.net, export the XML, and use load_map_from_file().
 
         '''
-        # self.DOM = Document()
+        self.DOM = Document()
         newWGXMLElement = self.DOM.createElement("WarGearXML")
         self.DOM.appendChild(newWGXMLElement)
 
@@ -161,6 +162,9 @@ class WGMap(object):
         newBoardElement.setAttribute("gameplay_type", str(gameplay_type))
 
         newWGXMLElement.appendChild(newBoardElement)
+        # Same order as WarGear's exported boards. Other methods expect these to exist.
+        for tagName in ("territories", "continents", "borders", "rules"):
+            newWGXMLElement.appendChild(self.DOM.createElement(tagName))
 
     def checkForChokePoint(self, tid):
         '''

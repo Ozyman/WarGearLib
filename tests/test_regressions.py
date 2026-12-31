@@ -149,3 +149,36 @@ def test_add_border_writes_all_modifiers(board):
               if (b.getAttribute("fromid"), b.getAttribute("toid")) == (str(NORTH), str(SOUTH))][0]
     mods = {a: border.getAttribute(a) for a in ("ftattackmod", "ftdefendmod", "tfattackmod", "tfdefendmod")}
     assert mods == {"ftattackmod": "1", "ftdefendmod": "2", "tfattackmod": "3", "tfdefendmod": "4"}
+
+
+def test_create_board_from_scratch(tmp_path):
+    """#33: createBoard on a new WGMap failed, because there was no document to add to."""
+    m = WGMap()
+    m.createBoard("New Board", max_players="4")
+    board_element = m.DOM.getElementsByTagName("board")[0]
+    assert board_element.getAttribute("boardname") == "New Board"
+    assert board_element.getAttribute("max_players") == "4"
+    sections = [e.tagName for e in m.DOM.documentElement.childNodes]
+    assert sections == ["board", "territories", "continents", "borders", "rules"]
+
+    # The new board works with the rest of the library, and survives a save and reload.
+    a = m.addTerritory("A", 10, 10)
+    b = m.addTerritory("B", 30, 10)
+    m.addBorder(a, b)
+    m.addContinent("Both", [a, b], bonus=2)
+    m.setEliminationBonus(5)
+    path = tmp_path / "new_board.xml"
+    m.save_map_to_file(str(path), print_stats=False)
+
+    loaded = WGMap()
+    loaded.load_map_from_file(str(path))
+    assert loaded.getTerritoryIDFromName("B") == b
+    assert loaded.doTheyBorder(a, b)
+    assert rules(loaded).getAttribute("elimination_bonus") == "5"
+
+
+def test_create_board_replaces_loaded_board(board):
+    """#33: createBoard starts a new document instead of adding a second root to a loaded one."""
+    board.createBoard("Fresh")
+    assert [e.getAttribute("boardname") for e in board.DOM.getElementsByTagName("board")] == ["Fresh"]
+    assert list(board.getAllTerritoryElements()) == []
