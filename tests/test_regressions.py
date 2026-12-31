@@ -140,3 +140,12 @@ def test_connect_groups_from_int_id(grid4):
     grid4.connectSeperateGroups(10)
     assert grid4.checkOneTerritoryCanReachAll(10) is True
     assert grid4.checkOneTerritoryCanReachAll() is True
+
+
+def test_add_border_writes_all_modifiers(board):
+    """#32: addBorder wrote ftdefendmod twice and never wrote tfdefendmod."""
+    board.addBorder(NORTH, SOUTH, ftattackmod="1", ftdefendmod="2", tfattackmod="3", tfdefendmod="4")
+    border = [b for b in board.getAllBorderElements()
+              if (b.getAttribute("fromid"), b.getAttribute("toid")) == (str(NORTH), str(SOUTH))][0]
+    mods = {a: border.getAttribute(a) for a in ("ftattackmod", "ftdefendmod", "tfattackmod", "tfdefendmod")}
+    assert mods == {"ftattackmod": "1", "ftdefendmod": "2", "tfattackmod": "3", "tfdefendmod": "4"}
