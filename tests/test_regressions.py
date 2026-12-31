@@ -186,6 +186,10 @@ def test_create_board_replaces_loaded_board(board):
 
 def test_network_statistics_run(tmp_path, capsys):
     """#22: nx.communicability_centrality (renamed subgraph_centrality in networkx 2.0) crashed the whole run."""
+    # networkx needs numpy and scipy for several of these metrics (pagerank, current-flow closeness, ...).
+    # They come with the "imaging" extra.
+    pytest.importorskip("numpy")
+    pytest.importorskip("scipy")
     # Use a connected copy of the sample board: some metrics need a connected graph.
     m = WGMap()
     m.load_map_from_file(str(SAMPLE_BOARD))

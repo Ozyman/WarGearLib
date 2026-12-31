@@ -51,7 +51,7 @@ pip install -e ".[dev]"   # add ,imaging to also test the image tools: ".[dev,im
 pytest
 ```
 
-The tests use a small sample board, `tests/fixtures/sample_board.xml`. Image-tool tests are skipped when the `imaging` extra isn't installed.
+The tests use a small sample board, `tests/fixtures/sample_board.xml`. Image-tool and network-statistics tests are skipped when the `imaging` extra (which brings numpy and scipy) isn't installed.
 
 GitHub Actions runs the suite on every pull request and every push to `main` (`.github/workflows/tests.yml`): Python 3.12, 3.13 and 3.14 with the `imaging` extra, and 3.15 without it.
 
