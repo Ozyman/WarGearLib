@@ -1649,7 +1649,7 @@ class WGMap(object):
         newBorderElement.setAttribute("ftattackmod", str(ftattackmod))
         newBorderElement.setAttribute("ftdefendmod", str(ftdefendmod))
         newBorderElement.setAttribute("tfattackmod", str(tfattackmod))
-        newBorderElement.setAttribute("ftdefendmod", str(ftdefendmod))
+        newBorderElement.setAttribute("tfdefendmod", str(tfdefendmod))
         newBorderElement.setAttribute("ftattackmin", str(ftattackmin))
         newBorderElement.setAttribute("ftdefendmin", str(ftdefendmin))
         newBorderElement.setAttribute("tfattackmin", str(tfattackmin))

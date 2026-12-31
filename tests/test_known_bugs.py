@@ -8,17 +8,9 @@ Each test is marked xfail (expected to fail) and strict, so:
 
 import pytest
 
-from conftest import CENTER, EAST, ISLAND, NORTH, SAMPLE_BOARD, SOUTH, WEST, continents
+from conftest import CENTER, EAST, ISLAND, NORTH, SAMPLE_BOARD, SOUTH, WEST
 from wargearlib import WGMap
 from wargearlib.general import createNetworkStatistics
-
-
-@pytest.mark.xfail(strict=True, reason="#32: tfdefendmod is never written")
-def test_add_border_writes_tfdefendmod(board):
-    board.addBorder(NORTH, SOUTH, tfdefendmod="3")
-    border = [b for b in board.getAllBorderElements()
-              if (b.getAttribute("fromid"), b.getAttribute("toid")) == (str(NORTH), str(SOUTH))][0]
-    assert border.getAttribute("tfdefendmod") == "3"
 
 
 @pytest.mark.xfail(strict=True, reason="#33: createBoard needs an existing document")
