@@ -176,6 +176,43 @@ class FSMWGMapComplex(WGMap):
       self.PC[1].append(self.getTerritoryIDFromName("1-pc-"+str(nPC)))
           
           
+  def _headFactoryDeltas(self, nPlayer):
+    """
+    Compute (mask, direction, bonus) triples for a player's 3-bit head lookup.
+
+    Each 3-bit state 000..111 maps to one direction via getPCDirection(nPlayer, state).
+    Inclusion-exclusion over the 3 state bits yields the exact delta per
+    (bitmask, direction) so that for every bit pattern the firing factories sum
+    to +1 on the target direction and 0 on all others, even when multiple states
+    share a direction territory (such as 000 and 111).
+
+    Positive deltas are emitted before negative ones so sequential
+    floor-at-zero evaluation matches additive evaluation.
+    """
+    directions = ("Up", "Down", "Left", "Right")
+    stateDirs = [self.getPCDirection(nPlayer, state) for state in range(8)]
+    deltas = {}
+    for mask in range(8):
+      for direction in directions:
+        desired = 1 if stateDirs[mask] == direction else 0
+        already = sum(
+          deltas[(sub, direction)]
+          for sub in range(mask)
+          if (sub & mask) == sub
+        )
+        deltas[(mask, direction)] = desired - already
+
+    positive = []
+    negative = []
+    for mask in range(8):
+      for direction in directions:
+        bonus = deltas[(mask, direction)]
+        if bonus > 0:
+          positive.append((mask, direction, bonus))
+        elif bonus < 0:
+          negative.append((mask, direction, bonus))
+    return positive + negative
+
   # head determines which cell to move into.
   # bits & PC determine which heads in cell to turn on/off
   # these factories move the heads around.
@@ -197,11 +234,32 @@ class FSMWGMapComplex(WGMap):
         return 1
       else:
         return 0
-      
+
+    directions = ("Up", "Down", "Left", "Right")
+    gridIDs = {
+      (x, y, direction): self.getTerritoryIDFromName(
+        "grid-" + str(x) + "-" + str(y) + "-" + direction
+      )
+      for x in range(10)
+      for y in range(10)
+      for direction in directions
+    }
+    bitIDs = {
+      (nPlayer, nPC): tuple(
+        str(self.getTerritoryIDFromName(self.getBitName(str(nPlayer), self.states[nPC], bit)))
+        for bit in range(3)
+      )
+      for nPlayer in (0, 1)
+      for nPC in range(8)
+    }
+    playerDeltas = {
+      nPlayer: self._headFactoryDeltas(nPlayer)
+      for nPlayer in (0, 1)
+    }
 
     for xi in range(10):
       for yi in range(10):
-        for nextDirection in  ["Up","Down","Left","Right"]:
+        for nextDirection in directions:
 
           targetX = xi + getXOffset(nextDirection)
           targetY = yi + getYOffset(nextDirection)
@@ -209,129 +267,41 @@ class FSMWGMapComplex(WGMap):
             continue
           if (targetY < 0 or targetY > 9):
             continue
-          
-          members = set()
-          # add member of this xi,yi,nextDirection head.
-          members.add(self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+nextDirection))
-  
-          
-  
+
+          baseMember = gridIDs[(targetX, targetY, nextDirection)]
+
           # have to create separate factories for each player, so that opponent PC arrow does not influence your snake.
-          for nPlayer in [0,1]:
-  
-            #setup factoryIDs for each state
-            direction000 = self.getPCDirection(nPlayer,0)
-            factory000 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction000)
-  
-            direction001 = self.getPCDirection(nPlayer,1)
-            factory001 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction001)
-   
-            direction010 = self.getPCDirection(nPlayer,0)
-            factory010 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction010)
-           
-            direction011 = self.getPCDirection(nPlayer,0)
-            factory011 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction011)
-  
-            direction100 = self.getPCDirection(nPlayer,0)
-            factory100 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction100)
-  
-            direction101 = self.getPCDirection(nPlayer,0)
-            factory101 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction101)
-  
-            direction110 = self.getPCDirection(nPlayer,0)
-            factory110 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction110)
-  
-            direction111 = self.getPCDirection(nPlayer,0)
-            factory111 = self.getTerritoryIDFromName("grid-"+str(targetX)+"-"+str(targetY)+"-"+direction111)
-  
+          for nPlayer in [0, 1]:
+            deltas = playerDeltas[nPlayer]
+
             for nPC in range(8):
-  
-              b0 = str(self.getTerritoryIDFromName(self.getBitName(str(nPlayer),self.states[nPC],0)))
-              b1 = str(self.getTerritoryIDFromName(self.getBitName(str(nPlayer),self.states[nPC],1)))
-              b2 = str(self.getTerritoryIDFromName(self.getBitName(str(nPlayer),self.states[nPC],2)))     
-              
+              b0, b1, b2 = bitIDs[(nPlayer, nPC)]
+
               # add PC arrow to members set.
               # members set is now PC Arrow & current head
-              PCHMembers = list(members)
-              PCHMembers.append(self.PC[nPlayer][nPC])
-  
-              #Add Factory - In case no bits are set, use factory000 direction as the default 
-              name = nextDirection + str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-A1"           
-              self.addContinent(name,PCHMembers,factory=factory000,bonus=1,factoryType="AutoCapture")
-                      
-              # if 1 bit is set
-              # add factory001, 010, 100  (for each factory add on bit as member)
-              # remove factory000     
-              tempMembers = list(PCHMembers)       
-              tempMembers.append(b0)
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-B1"         
-              self.addContinent(name,tempMembers,factory=factory001,bonus=1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-B2"         
-              self.addContinent(name,tempMembers,factory=factory000,bonus=-1,factoryType="AutoCapture")
-  
-              tempMembers = list(PCHMembers)       
-              tempMembers.append(b1)
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-B3"         
-              self.addContinent(name,tempMembers,factory=factory010,bonus=1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-B4"         
-              self.addContinent(name,tempMembers,factory=factory000,bonus=-1,factoryType="AutoCapture")
-  
-              tempMembers = list(PCHMembers)       
-              tempMembers.append(b2)
-              name =nextDirection + str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-B5"         
-              self.addContinent(name,tempMembers,factory=factory100,bonus=1,factoryType="AutoCapture")
-              name =nextDirection + str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-B6"         
-              self.addContinent(name,tempMembers,factory=factory000,bonus=-1,factoryType="AutoCapture")
-           
-              # if 2 bits are set
-              # remove factory001, 010, 100
-              # add factory 011, 101, 110
-              tempMembers = list(PCHMembers)       
-              tempMembers.append(b0)
-              tempMembers.append(b1)
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C1"         
-              self.addContinent(name,tempMembers,factory=factory011,bonus=1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C2"         
-              self.addContinent(name,tempMembers,factory=factory001,bonus=-1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C3"         
-              self.addContinent(name,tempMembers,factory=factory010,bonus=-1,factoryType="AutoCapture")
-  
-              tempMembers = list(PCHMembers)       
-              tempMembers.append(b1)
-              tempMembers.append(b2)
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C4"         
-              self.addContinent(name,tempMembers,factory=factory110,bonus=1,factoryType="AutoCapture")
-              name =nextDirection + str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C5"         
-              self.addContinent(name,tempMembers,factory=factory010,bonus=-1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C6"         
-              self.addContinent(name,tempMembers,factory=factory100,bonus=-1,factoryType="AutoCapture")
-  
-              tempMembers = list(PCHMembers)       
-              tempMembers.append(b0)
-              tempMembers.append(b2)
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C7"         
-              self.addContinent(name,tempMembers,factory=factory101,bonus=1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C8"         
-              self.addContinent(name,tempMembers,factory=factory001,bonus=-1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-C9"         
-              self.addContinent(name,tempMembers,factory=factory100,bonus=-1,factoryType="AutoCapture")
-  
-   
-              # if 3 bits are set
-              # removefactory 011, 101, 110
-              # add factory 111
-              tempMembers = list(PCHMembers)       
-              tempMembers.append(b0)
-              tempMembers.append(b1)
-              tempMembers.append(b2)
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-D1"         
-              self.addContinent(name,tempMembers,factory=factory111,bonus=1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-D2"         
-              self.addContinent(name,tempMembers,factory=factory001,bonus=-1,factoryType="AutoCapture")
-              name =nextDirection + str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-D3"         
-              self.addContinent(name,tempMembers,factory=factory010,bonus=-1,factoryType="AutoCapture")
-              name = nextDirection +str(xi)+","+str(yi)+"_"+str(nPlayer)+"-State"+str(nPC)+"-D4"         
-              self.addContinent(name,tempMembers,factory=factory100,bonus=-1,factoryType="AutoCapture")
+              PCHMembers = [baseMember, self.PC[nPlayer][nPC]]
+
+              for mask, direction, bonus in deltas:
+                tempMembers = list(PCHMembers)
+                if mask & 1:
+                  tempMembers.append(b0)
+                if mask & 2:
+                  tempMembers.append(b1)
+                if mask & 4:
+                  tempMembers.append(b2)
+
+                name = (
+                  nextDirection + str(xi) + "," + str(yi)
+                  + "_" + str(nPlayer) + "-State" + str(nPC)
+                  + "-" + self.states[mask] + "-" + direction
+                )
+                self.addContinent(
+                  name,
+                  tempMembers,
+                  factory=gridIDs[(targetX, targetY, direction)],
+                  bonus=bonus,
+                  factoryType="AutoCapture",
+                )
 
  
         

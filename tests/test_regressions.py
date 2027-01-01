@@ -9,6 +9,7 @@ import wargearlib.general
 from conftest import CENTER, EAST, EMPTY_BOARD_XML, ISLAND, NORTH, SAMPLE_BOARD, SOUTH, WEST, continents, rules
 from wargearlib import WGMap
 from wargearlib.general import SquareGridWGMap, createNetworkStatistics, territoryIDOrNone
+from wargearlib.maps.fsm_complex import FSMWGMapComplex
 
 
 def test_neighbor_lookup_is_quiet_unless_debug(board, capsys):
@@ -201,3 +202,93 @@ def test_network_statistics_run(tmp_path, capsys):
     printed = [line.split(":")[0] for line in capsys.readouterr().out.splitlines() if ": " in line]
     assert "subgraph_centrality" in printed
     assert len(printed) == 15  # one line per metric
+
+
+def _build_fsm_complex_board():
+    """Minimal FSMWGMapComplex board with the 10x10 grid, PCs, and state bits."""
+    m = FSMWGMapComplex()
+    m.load_map_from_XML_string(EMPTY_BOARD_XML)
+    m.addGrid()
+    states = ["000", "001", "010", "011", "100", "101", "110", "111"]
+    for player in (0, 1):
+        for pc in range(8):
+            m.addTerritory(f"{player}-pc-{pc}", 0, 0)
+            for bit in range(3):
+                m.addTerritory(m.getBitName(str(player), states[pc], bit), 0, 0)
+    m.loadIDSets()
+    return m
+
+
+def test_fsm_complex_head_factories_all_states(capsys):
+    """#21: FSMWGMapComplex.addHeadFactories placed wrong or missing heads for 2+ state bits."""
+    m = _build_fsm_complex_board()
+    real_add_continent = m.addContinent
+    recorded = []
+
+    def record_and_sample(name, memberIDs, bonus=1, factory=-1, factoryType="Standard"):
+        members = frozenset(str(tid) for tid in memberIDs)
+        recorded.append((name, members, bonus, str(factory), factoryType))
+        if name.startswith("Right5,5_"):
+            real_add_continent(name, memberIDs, bonus=bonus, factory=factory, factoryType=factoryType)
+
+    m.addContinent = record_and_sample
+    m.addHeadFactories()
+    capsys.readouterr()  # discard WGMap.addContinentFromMemberIDSet debug prints
+
+    # Sanity-check emitted factories and names across the whole 10x10 grid.
+    assert len(recorded) > 0
+    assert len({name for name, *_ in recorded}) == len(recorded)
+    assert all(
+        ftype == "AutoCapture" and bonus != 0 and factory != "None" and "None" not in members
+        for _, members, bonus, factory, ftype in recorded
+    )
+
+    # Check the real XML continents written for cell (5, 5) moving Right -> target (6, 5),
+    # across both players, all 8 PC states, and all 8 3-bit patterns (000..111).
+    directions = ("Up", "Down", "Left", "Right")
+    dir_by_tid = {
+        str(m.getTerritoryIDFromName(f"grid-6-5-{d}")): d
+        for d in directions
+    }
+    head_tid = str(m.getTerritoryIDFromName("grid-6-5-Right"))
+    xml_factories = [
+        (
+            frozenset(c.getAttribute("members").split(",")),
+            int(c.getAttribute("bonus")),
+            c.getAttribute("factory"),
+            c.getAttribute("factory_type"),
+        )
+        for c in m.getAllContinentElements()
+    ]
+    assert len(xml_factories) > 0
+    assert all(ftype == "AutoCapture" and factory in dir_by_tid for _, _, factory, ftype in xml_factories)
+
+    expected_directions = {
+        0: ["Right", "Down", "Left", "Up", "Left", "Down", "Up", "Right"],
+        1: ["Left", "Down", "Right", "Up", "Right", "Down", "Up", "Left"],
+    }
+
+    for player in (0, 1):
+        for pc in range(8):
+            pc_tid = str(m.PC[player][pc])
+            bit_tids = [
+                str(m.getTerritoryIDFromName(m.getBitName(str(player), m.states[pc], bit)))
+                for bit in range(3)
+            ]
+            for bits in range(8):
+                owned = {head_tid, pc_tid} | {
+                    bit_tids[bit] for bit in range(3) if bits & (1 << bit)
+                }
+                additive = {d: 0 for d in directions}
+                floored = {d: 0 for d in directions}
+                for members, bonus, factory, _ in xml_factories:
+                    if members <= owned:
+                        direction = dir_by_tid[factory]
+                        additive[direction] += bonus
+                        floored[direction] = max(0, floored[direction] + bonus)
+
+                want_dir = expected_directions[player][bits]
+                assert want_dir == m.getPCDirection(player, bits)
+                want_totals = {d: (1 if d == want_dir else 0) for d in directions}
+                assert additive == want_totals, f"additive mismatch player={player} pc={pc} bits={bits:03b}"
+                assert floored == want_totals, f"floored mismatch player={player} pc={pc} bits={bits:03b}"
