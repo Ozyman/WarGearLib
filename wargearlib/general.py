@@ -93,7 +93,7 @@ class WGMap(object):
           file_path (str):
           print_stats(bool): optional stats printed when file is saved.
 
-            saveMapToFile(//SERVER/path/to/map/MapName.xml)
+            save_map_to_file(data_path("Maze/MapName.xml"))
         """
         # if(printStats):
         #  self.printStatistics()
@@ -115,7 +115,7 @@ class WGMap(object):
     def load_map_from_XML_string(self, xml):
         """
     Hope this works!
-    @todo can I combine this with loadMapFromFile & ducktype/autodetect?
+    @todo can I combine this with load_map_from_file & ducktype/autodetect?
     """
         self.filePath = None
         self.DOM = parseString(xml)
@@ -3335,8 +3335,12 @@ def createNetworkStatisticsForSeveralMaps():
         createNetworkStatistics(inXML, boardImage)
 
 
-def createNetworkStatistics(inXML=data_path('Maze/RandomMaze16x16B.xml'),
-                            boardImage=data_path('Maze/RandomMaze16x16B-Board.png')):
+def createNetworkStatistics(inXML, boardImage):
+    '''
+    Compute network metrics for the board in inXML, and draw each one over boardImage
+    (a PNG of the board), saved next to it as <boardImage minus "png"><metric>.png.
+    If boardImage can't be drawn on, each metric is printed instead.
+    '''
     # print(sys.path
     wgmap = WGMap()
     wgmap.load_map_from_file(inXML)

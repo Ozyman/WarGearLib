@@ -427,10 +427,10 @@ def build_wargear_borders_from_colored_map(image_path, xml_path, output_path=Non
     return adjacency
 
 
-# if main
-adj_map = build_wargear_borders_from_colored_map(
-    image_path=data_path('Roman Empire - ChatGPT/roman_map_colored.png'),
-    xml_path=data_path('Roman Empire - ChatGPT/117AD-out.xml'),
-    output_path=data_path('Roman Empire - ChatGPT/117AD-out-out.xml'),
-    radius=3
-)
+if __name__ == "__main__":
+    adj_map = build_wargear_borders_from_colored_map(
+        image_path=data_path('Roman Empire - ChatGPT/roman_map_colored.png'),
+        xml_path=data_path('Roman Empire - ChatGPT/117AD-out.xml'),
+        output_path=data_path('Roman Empire - ChatGPT/117AD-out-out.xml'),
+        radius=3
+    )

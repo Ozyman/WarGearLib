@@ -905,65 +905,65 @@ def addKnightViewBorders():
   
 
   '''
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 25x4 - Random.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 25x4 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 25x4 - Random - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 25x4 - Random - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 26x6 - Stripes.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 26x6 - Stripes.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 26x6 - Stripes - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 26x6 - Stripes - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 25x6 - Random.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 25x6 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 25x6 - Random.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 25x6 - Random.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 20x21 - Cells.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 20x21 - Cells.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 20x21 - Cells - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 20x21 - Cells - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 20x20 - Snake.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 20x20 - Snake.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 20x20 - Snake - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 20x20 - Snake - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 19x19 - Grid.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 19x19 - Grid.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 19x19 - Grid - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 19x19 - Grid - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Stripes.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Stripes.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Stripes - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Stripes - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Snake.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Snake.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Snake - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Snake - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Random.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Random - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Random - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Grid.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Grid.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 16x16 - Grid - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Grid - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 16x15 - Cells.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x15 - Cells.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 16x15 - Cells - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x15 - Cells - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 13x13 - Grid.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 13x13 - Grid.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 13x13 - Grid - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 13x13 - Grid - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 12x12 - Snake.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Snake.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 12x12 - Snake - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Snake - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 12x12 - Random.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 12x12 - Random - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Random - Out.xml'),False)
   
-  wgmap.loadMapFromFile(data_path('Knights Tour/Knights Tour NxN - 10x10 - Random.xml'))
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 10x10 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile(data_path('Knights Tour/Knights Tour NxN - 10x10 - Random - Out.xml'),False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 10x10 - Random - Out.xml'),False)
   '''
 
 def createRandomKnightTour():
