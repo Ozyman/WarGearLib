@@ -572,14 +572,14 @@ class TechWGMap(WGMap):
   
 def fixFBorders():
   wgmap = TechWGMap()
-  wgmap.load_map_from_file(data_path('Technology/Invention(6).xml'))
+  wgmap.load_map_from_file(data_path('Invention/Invention(6).xml'))
   for border in wgmap.DOM.getElementsByTagName("border"):
  
     if (border.getAttribute("type") =="Fortify"):
       print("borderbetween",border.getAttribute("fromid"),border.getAttribute("toid"))
       border.setAttribute("type","Fortify Only")
     
-  wgmap.save_map_to_file(data_path('Technology/InventionOut.xml'), False)
+  wgmap.save_map_to_file(data_path('Invention/InventionOut.xml'), False)
   
   
   
@@ -652,7 +652,7 @@ def addTechFlaskFortifies():
 
 def addTechFlaskContinents():
   wgmap = TechWGMap()
-  wgmap.load_map_from_file(data_path('Technology/Invention(7).xml'))
+  wgmap.load_map_from_file(data_path('Invention/Invention(7).xml'))
   wgmap.debug = True
   flaskTerritories = set()
   # need to make these ints before adding - getTerritoryNameFromIDs, thinks 65 is 6,5
@@ -703,7 +703,7 @@ def addTechFlaskContinents():
         wgmap.addContinent(abName,set([a,b,capital]),pairBonus,flask)
         
         
-  wgmap.save_map_to_file(data_path('Technology/InventionOut.xml'), False)
+  wgmap.save_map_to_file(data_path('Invention/InventionOut.xml'), False)
 
     
 
