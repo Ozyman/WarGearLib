@@ -12,6 +12,7 @@ import string
 # import ImageFont, ImageDraw
 
 from wargearlib.general import SquareGridWGMap
+from wargearlib.paths import data_path
 #import General
 
 class MazeWGMap(SquareGridWGMap):
@@ -609,7 +610,7 @@ class MazeWGMap(SquareGridWGMap):
     # add some text  
     #draw = ImageDraw.Draw(imFill)
     # use a truetype font
-    #font = ImageFont.truetype("//BHO/data/wargear development/scripts/nayla.ttf", 15)
+    #font = ImageFont.truetype(data_path('scripts/nayla.ttf'), 15)
 
     #draw.text((10, 25), "TESETING world TSETING", font=font)
 
@@ -872,39 +873,39 @@ class MazeWGMap(SquareGridWGMap):
 
 def createHugeMazeMaps():
   wgmap = MazeWGMap()
-  wgmap.load_map_from_file('//BHO/data/wargear development/Maze/Random Mazes.xml')
+  wgmap.load_map_from_file(data_path('Maze/Random Mazes.xml'))
   
   size = 30
     
   wgmap.rows = size
   wgmap.cols = size
   extension = "C"
-  wgfile = '//BHO/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+  wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
   wgmap.createMazeGame(wgfile,25,25)
     
   wgmap.setWideOpenParameters()
   extension = "A"    
-  wgfile = '//BHO/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+  wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
   wgmap.createMazeGame(wgfile,25,25)
 
   wgmap.setOpenParameters()
   extension = "B"    
-  wgfile = '//BHO/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+  wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
   wgmap.createMazeGame(wgfile,25,25)
     
   wgmap.setTightParameters()
   extension = "D"    
-  wgfile = '//BHO/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+  wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
   wgmap.createMazeGame(wgfile,25,25)
 
   wgmap.setTighterParameters()
   extension = "E"    
-  wgfile = '//BHO/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+  wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
   wgmap.createMazeGame(wgfile,25,25)
   
 def createSimpleMazeMaps():
   wgmap = MazeWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Maze/Random Mazes.xml')
+  wgmap.load_map_from_file(data_path('Maze/Random Mazes.xml'))
   wgmap.doWrap = False;
   size = 12
   if (size <= 12):
@@ -917,7 +918,7 @@ def createSimpleMazeMaps():
   wgmap.rows = size
   wgmap.cols = size
   extension = "C"
-  wgfile = '//DISKSTATION/data/wargear development/Maze/RandomMaze-EZ-'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+  wgfile = data_path('Maze/RandomMaze-EZ-')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
   import pdb
   pdb.set_trace()
   wgmap.createMazeGame(wgfile,territoryWidth,territoryWidth)
@@ -926,7 +927,7 @@ def createSimpleMazeMaps():
   
 def createMazeMaps():
   wgmap = MazeWGMap()
-  originalXML='//DISKSTATION/data/wargear development/Maze/Random Mazes(7).xml'
+  originalXML=data_path('Maze/Random Mazes(7).xml')
   wgmap.load_map_from_file(originalXML)
   print("loading from "+originalXML)
   wgmap.doWrap = False;
@@ -1042,17 +1043,17 @@ def createMazeMaps():
       #wgmap.setDefaultParameters()
       wgmap.setOpenParameters()
       extension = "-" + mazeType
-      wgfile = '//DISKSTATION/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+      wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
       wgmap.createMazeGame(wgfile,territoryWidth,territoryWidth,lineOfSight)
       
       wgmap.setWideOpenParameters()
       extension = "-" + mazeType + "-Open"    
-      wgfile = '//DISKSTATION/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+      wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
       wgmap.createMazeGame(wgfile,territoryWidth,territoryWidth,lineOfSight)
      
       wgmap.setTighterParameters()
       extension = "-" + mazeType + "-Tight"    
-      wgfile = '//DISKSTATION/data/wargear development/Maze/RandomMaze'+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
+      wgfile = data_path('Maze/RandomMaze')+str(wgmap.rows) + 'x' + str(wgmap.cols) + extension
       wgmap.createMazeGame(wgfile,territoryWidth,territoryWidth,lineOfSight)
     
 

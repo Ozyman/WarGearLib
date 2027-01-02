@@ -11,6 +11,7 @@ from math import floor, ceil, sqrt, sin, cos, fabs
 import string
 
 from wargearlib.general import WGMap
+from wargearlib.paths import data_path
 
 class LegoGridWGMap(WGMap):
   """
@@ -310,7 +311,7 @@ make placeable.
   
   def createHordesMap(self):
     self.mapType = 'Hordes'
-    self.backgroundTile = "//DISKSTATION/data/wargear development/LEGO/LEGO_logo20.png"
+    self.backgroundTile = data_path('LEGO/LEGO_logo20.png')
     self.deleteAllContinents(False)
     self.deleteAllBorders()
     self.deleteAllTerritories()
@@ -610,7 +611,7 @@ make placeable.
     # add some text  
     #draw = ImageDraw.Draw(im)
     # use a truetype font
-    #font = ImageFont.truetype("//BHO/data/wargear development/scripts/nayla.ttf", 15)
+    #font = ImageFont.truetype(data_path('scripts/nayla.ttf'), 15)
 
     #draw.text((10, 25), "TESETING world TSETING", font=font)
 
@@ -623,8 +624,8 @@ make placeable.
 
 def setupLegoHordesMap():
   wgmap = LegoGridWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/LEGO/Hoarding LEGO(4).xml')
-  #wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/LEGO/Hoarding LEGO.xml')
+  wgmap.load_map_from_file(data_path('LEGO/Hoarding LEGO(4).xml'))
+  #wgmap.loadMapFromFile(data_path('LEGO/Hoarding LEGO.xml'))
   
   
   wgmap.setRC(20,20)
@@ -637,8 +638,8 @@ def setupLegoHordesMap():
    
   wgmap.createHordesMap()
   wgmap.printGrid()
-  wgmap.createPNG('//DISKSTATION/data/wargear development/LEGO/out')
-  wgmap.save_map_to_file('//DISKSTATION/data/wargear development/LEGO/out.xml')
+  wgmap.createPNG(data_path('LEGO/out'))
+  wgmap.save_map_to_file(data_path('LEGO/out.xml'))
  
  
  
@@ -649,8 +650,8 @@ def setupLegoDuelMap():
   mtype = "Expert"
   
   wgmap = LegoGridWGMap()
-  #wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/LEGO/LFB template - '+mtype+'(4).xml')
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/LEGO/LFB template - Expert.xml')
+  #wgmap.loadMapFromFile(data_path('LEGO/LFB template - ')+mtype+'(4).xml')
+  wgmap.load_map_from_file(data_path('LEGO/LFB template - Expert.xml'))
 
   wgmap.upperLeftX = 197
   wgmap.upperLeftY = 20
@@ -663,8 +664,8 @@ def setupLegoDuelMap():
   wgmap.targetHeight=17
 
 
-  wgmap.boardImage = '//DISKSTATION/data/wargear development/LEGO/legoV2-Board.png'
-  wgmap.fillImage = '//DISKSTATION/data/wargear development/LEGO/legoV2-FILL.png'
+  wgmap.boardImage = data_path('LEGO/legoV2-Board.png')
+  wgmap.fillImage = data_path('LEGO/legoV2-FILL.png')
   #X: 826-197=629  ~= 30*21
   #Y: 739-20=719 ~= 30*24
   #goodMap = False
@@ -673,8 +674,8 @@ def setupLegoDuelMap():
   #  goodMap = wgmap.isThereADeadEnd()
     
   wgmap.printGrid()
-  wgmap.createPNG('//DISKSTATION/data/wargear development/LEGO/out')
-  wgmap.save_map_to_file('//DISKSTATION/data/wargear development/LEGO/out.xml', False)
+  wgmap.createPNG(data_path('LEGO/out'))
+  wgmap.save_map_to_file(data_path('LEGO/out.xml'), False)
  
   
 

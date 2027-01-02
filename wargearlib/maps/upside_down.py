@@ -1,6 +1,7 @@
 
 
 from wargearlib.general import WGMap
+from wargearlib.paths import data_path
 
 class TheUpsideDownMap(WGMap):
     """
@@ -157,8 +158,8 @@ class TheUpsideDownMap(WGMap):
 # main entry point
 if __name__ == "__main__":
     theUpsideDownMap = TheUpsideDownMap()
-    theUpsideDownMap.create_xml(r"C:\Users\paul\Desktop\wargear development\The Upside Down\The Upside Down 3-8.original.xml")
-    theUpsideDownMap.save_map_to_file(r"C:\Users\paul\Desktop\wargear development\The Upside Down\The Upside Down 3-8.xml")
+    theUpsideDownMap.create_xml(data_path('The Upside Down/The Upside Down 3-8.original.xml'))
+    theUpsideDownMap.save_map_to_file(data_path('The Upside Down/The Upside Down 3-8.xml'))
 
 
 # TODO
