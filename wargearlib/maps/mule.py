@@ -11,6 +11,7 @@ from math import floor, ceil, sqrt, sin, cos, fabs
 import string
 
 from wargearlib.general import WGMap
+from wargearlib.paths import data_path
 
 
 class MULEWGMap(WGMap):
@@ -454,9 +455,9 @@ class MULEWGMap(WGMap):
       
 def setupMuleMap():
   wgmap = MULEWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/MULE/M.U.L.E.(6).xml')
+  wgmap.load_map_from_file(data_path('MULE/M.U.L.E.(6).xml'))
   wgmap.doSetup()
-  wgmap.save_map_to_file('//DISKSTATION/data/wargear development/MULE/Out.xml', False)
+  wgmap.save_map_to_file(data_path('MULE/Out.xml'), False)
 
     
     

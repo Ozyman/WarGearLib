@@ -18,6 +18,7 @@ import networkx as nx
 # import noise
 import csv
 import pickle
+from wargearlib.paths import data_path
 
 
 # from wargearlib.maps import knight
@@ -92,7 +93,7 @@ class WGMap(object):
           file_path (str):
           print_stats(bool): optional stats printed when file is saved.
 
-            saveMapToFile(//SERVER/path/to/map/MapName.xml)
+            save_map_to_file(data_path("Maze/MapName.xml"))
         """
         # if(printStats):
         #  self.printStatistics()
@@ -114,7 +115,7 @@ class WGMap(object):
     def load_map_from_XML_string(self, xml):
         """
     Hope this works!
-    @todo can I combine this with loadMapFromFile & ducktype/autodetect?
+    @todo can I combine this with load_map_from_file & ducktype/autodetect?
     """
         self.filePath = None
         self.DOM = parseString(xml)
@@ -2367,43 +2368,43 @@ class AutoVivification(dict):
 
 def hordifySuperMetgear2():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Super Metgear/Super Metgear - 5. Upper Levels.xml')
+    wgmap.load_map_from_file(data_path('Super Metgear/Super Metgear - 5. Upper Levels.xml'))
     wgmap.hordify()
     wgmap.save_map_to_file(
-        '//DISKSTATION/data/wargear development/Super Metgear/Super MetgearHordes - 5. Upper Levels.xml', False)
+        data_path('Super Metgear/Super MetgearHordes - 5. Upper Levels.xml'), False)
 
 
 #
 def hordifySuperMetgear():
     wgmap = WGMap()
-    #  wgmap.loadMapFromFile('//BHO/data/wargear development/Super Metgear/Super_Metgear.xml')
+    #  wgmap.loadMapFromFile(data_path('Super Metgear/Super_Metgear.xml'))
     #  print("Statistics before Hordify\n"
     #  wgmap.printStatistics()
     #  wgmap.hordify()
     #  print("\n\nStatistics after Hordify\n"
-    #  wgmap.saveMapToFile('//BHO/data/wargear development/Super Metgear/Super_MetgearHordes.xml')
+    #  wgmap.saveMapToFile(data_path('Super Metgear/Super_MetgearHordes.xml'))
 
     for name in ["2. Crateria", "3. Tourain", "4. Brinstar", "5. Wrecked Ship", "6. Maridia", "7. Norfair"]:
-        wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Super Metgear/Super Metgear - ' + name + '.xml')
+        wgmap.load_map_from_file(data_path('Super Metgear/Super Metgear - ') + name + '.xml')
         wgmap.hordify()
         wgmap.save_map_to_file(
-            '//DISKSTATION/data/wargear development/Super Metgear/Super MetgearHordes - ' + name + '.xml')
+            data_path('Super Metgear/Super MetgearHordes - ') + name + '.xml')
 
 
 def hordifyPangaea():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//BHO/data/wargear development/pangaea/Pangaea - Land&C.xml')
+    wgmap.load_map_from_file(data_path('pangaea/Pangaea - Land&C.xml'))
     print("Statistics before Hordify\n")
     wgmap.printStatistics()
     wgmap.hordify(1, "", "Ocean.*", "Ocean")
     print("\n\nStatistics after Hordify\n")
-    wgmap.save_map_to_file('//BHO/data/wargear development/pangaea/Pangaea - Land&CHordes.xml')
+    wgmap.save_map_to_file(data_path('pangaea/Pangaea - Land&CHordes.xml'))
 
 
 def testHordify():
     ''' Testing - Hordify '''
     wgmap = WGMap()
-    wgmap.load_map_from_file('//BHO/data/wargear development/scripts/KnightsTour8x8.xml')
+    wgmap.load_map_from_file(data_path('scripts/KnightsTour8x8.xml'))
     print("Statistics before Hordify\n")
     wgmap.printStatistics()
     wgmap.hordify(2, "_h", r"new", r"new", True)
@@ -2411,12 +2412,12 @@ def testHordify():
     print("\n\nStatistics after Hordify\n")
     wgmap.hordify(2, "_h", r"new", r"new", True)
 
-    wgmap.save_map_to_file('//BHO/data/wargear development/scripts/SimpleBoardHordes.xml')
+    wgmap.save_map_to_file(data_path('scripts/SimpleBoardHordes.xml'))
 
 
 def addDnDGridTerritories():
     wgmap = SquareGridWGMap()
-    wgmap.load_map_from_file('//BHO/data/wargear development/Dungeons & Dragons/Dungeons & Dragons.xml')
+    wgmap.load_map_from_file(data_path('Dungeons & Dragons/Dungeons & Dragons.xml'))
     wgmap.rows = 24
     wgmap.cols = 41
     wgmap.doWrap = False
@@ -2424,12 +2425,12 @@ def addDnDGridTerritories():
     LRCR = (24, 41)
     wgmap.createTerritories(1 * 25 + 25 // 2, 7 * 25 + 25 // 2, 25, 25)
     wgmap.addBordersViaRegex(ULCR, LRCR)
-    wgmap.save_map_to_file('//BHO/data/wargear development/Dungeons & Dragons/Dungeons & Dragons.out.xml')
+    wgmap.save_map_to_file(data_path('Dungeons & Dragons/Dungeons & Dragons.out.xml'))
 
 
 def addDnDPCBorders():
     wgmap = SquareGridWGMap()
-    wgmap.load_map_from_file('//BHO/data/wargear development/Dungeons & Dragons/Dungeons & Dragons.xml')
+    wgmap.load_map_from_file(data_path('Dungeons & Dragons/Dungeons & Dragons.xml'))
     wgmap.rows = 24
     wgmap.cols = 41
     wgmap.doWrap = False
@@ -2539,29 +2540,29 @@ def addDnDPCBorders():
     for rogue1NID in rogue1Neighbors:
         WGMap.addBorder(wgmap, rogue5ID, rogue1NID, "One-way", "Default", "5")
 
-    wgmap.save_map_to_file('//BHO/data/wargear development/Dungeons & Dragons/Dungeons & Dragons.out.xml', False)
+    wgmap.save_map_to_file(data_path('Dungeons & Dragons/Dungeons & Dragons.out.xml'), False)
 
 
 def addDnDRodContinents():
     wgmap = SquareGridWGMap()
-    wgmap.load_map_from_file('//BHO/data/wargear development/Dungeons & Dragons/Dungeons & Dragons(5).xml')
+    wgmap.load_map_from_file(data_path('Dungeons & Dragons/Dungeons & Dragons(5).xml'))
 
     rodIDs = wgmap.getTerritoryIDsFromNameRegex("Rod")
     print("ROD IDs", rodIDs)
     wgmap.addCollectorContinents(rodIDs, 3, 3)
-    wgmap.save_map_to_file('//BHO/data/wargear development/Dungeons & Dragons/Dungeons & Dragons(5).out.xml', False)
+    wgmap.save_map_to_file(data_path('Dungeons & Dragons/Dungeons & Dragons(5).out.xml'), False)
 
 
 def addQbertViewTerritories():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//BHO/data/wargear development/qbert/qbert.xml')
+    wgmap.load_map_from_file(data_path('qbert/qbert.xml'))
     wgmap.addBordersViaRegex("Disk", "^[1234567890]*$", "One-way", "View Only")
-    wgmap.save_map_to_file('//BHO/data/wargear development/qbert/qbertOut.xml')
+    wgmap.save_map_to_file(data_path('qbert/qbertOut.xml'))
 
 
 def addBackForMoreDiceContinents():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//BHO/data/wargear development/Back For More/Back For More.xml')
+    wgmap.load_map_from_file(data_path('Back For More/Back For More.xml'))
 
     diceTerritoryNames = ["2x", "4x", "8x", "16x", "32x", "64x"]
     diceMultipliers = [1, 3, 7, 15, 31, 63]
@@ -2719,12 +2720,12 @@ def addBackForMoreDiceContinents():
                                                           d5Multiplier, d6Multiplier) * checkerValue
                                 wgmap.addContinent(continentName, continentMembers, continentValue)
 
-    wgmap.save_map_to_file('//BHO/data/wargear development/Back For More/Back For More - Out.xml')
+    wgmap.save_map_to_file(data_path('Back For More/Back For More - Out.xml'))
 
 
 def addDejeweledContinents():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Dejeweled/Dejeweled.xml')
+    wgmap.load_map_from_file(data_path('Dejeweled/Dejeweled.xml'))
     wgmap.deleteAllContinents(False)
 
     columns = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k']
@@ -2762,23 +2763,23 @@ def addDejeweledContinents():
             tid = wgmap.getTerritoryIDFromName(c + r)
             wgmap.addContinent(c + r + "_noWin", tid, -1, winnerID, "Universal")
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/Dejeweled/DejeweledOut.xml', False)
+    wgmap.save_map_to_file(data_path('Dejeweled/DejeweledOut.xml'), False)
 
 
 def addSimpleWorldDistantFog():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/simple world/Simple World - Light Fog duel.xml')
+    wgmap.load_map_from_file(data_path('simple world/Simple World - Light Fog duel.xml'))
     # wgmap.debug = True
     wgmap.addViewBordersToNeighbors(3)
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/simple world/Simple World - Distant Fog duel.xml',
+    wgmap.save_map_to_file(data_path('simple world/Simple World - Distant Fog duel.xml'),
                            False)
 
-    # \\DISKSTATION\data\wargear development\test\hillsanddales
+    # data folder: test/hillsanddales
 
 
 def addHandDHordes():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/test/hillsanddales/Hills and Dales.xml')
+    wgmap.load_map_from_file(data_path('test/hillsanddales/Hills and Dales.xml'))
     # wgmap.debug = True
 
     # wgmap.hordify(1,"","Ocean.*","Ocean")
@@ -2787,12 +2788,12 @@ def addHandDHordes():
     wgmap.hordify(1, "", r"\(2\)", r"\(2\)")
     wgmap.hordify(1, "", r"\(3\)", r"\(3\)")
     wgmap.hordify(1, "", r"\(4\)", r"\(4\)")
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/test/hillsanddales/out.xml', False)
+    wgmap.save_map_to_file(data_path('test/hillsanddales/out.xml'), False)
 
 
 def fixCCJustGems():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/crystal caves/Crystal Caves - Just Gems(3).xml')
+    wgmap.load_map_from_file(data_path('crystal caves/Crystal Caves - Just Gems(3).xml'))
     wgmap.debug = True
 
     '''  
@@ -2817,13 +2818,13 @@ def fixCCJustGems():
     Gems = wgmap.getTerritoryIDsFromNameRegex("Purple")
     wgmap.addCollectorContinents(Gems, 1, 1)
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/crystal caves/Crystal Caves - Just Gems - Out.xml',
+    wgmap.save_map_to_file(data_path('crystal caves/Crystal Caves - Just Gems - Out.xml'),
                            False)
 
 
 def setupLegotaurus():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/legotaurus/Legotaurus.xml')
+    wgmap.load_map_from_file(data_path('legotaurus/Legotaurus.xml'))
     wgmap.debug = True
     rows = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u",
             "v", "w", "x", "y", "z", "aa", "bb", "cc", "dd"]
@@ -2909,12 +2910,12 @@ def setupLegotaurus():
             target = wgmap.getTerritoryIDFromName(r + c)
             wgmap.addContinent("Builder-" + r + c, members, factory=target, factoryType="Universal")
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/legotaurus/Legotaurus-out.xml', False)
+    wgmap.save_map_to_file(data_path('legotaurus/Legotaurus-out.xml'), False)
 
 
 def setupTWBB():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/ThereWillBeBlood/There Will Be Blood!(4).xml')
+    wgmap.load_map_from_file(data_path('ThereWillBeBlood/There Will Be Blood!(4).xml'))
     wgmap.debug = True
 
     wgmap.hordify(1, "", "Land", "Land")
@@ -2982,12 +2983,12 @@ def setupTWBB():
                                wgmap.getTerritoryIDFromName(oilWell), "Universal")
             territoryIDs.remove(depositID)
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/ThereWillBeBlood/There Will Be Blood!Out.xml', False)
+    wgmap.save_map_to_file(data_path('ThereWillBeBlood/There Will Be Blood!Out.xml'), False)
 
 
 def testWGAME():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/test/hordify test - SelfFactories.xml')
+    wgmap.load_map_from_file(data_path('test/hordify test - SelfFactories.xml'))
     baseIDList = []
     baseIDList.append(1)
     baseIDList.append(2)
@@ -3001,12 +3002,12 @@ def testWGAME():
     wgmap.continentsFromNeighbors(baseIDList, bonus, neighborIds=neighborIDList, neighborDistance=_neighborDistance,
                                   continentSuffix=_continentSuffix, factory=_factory, factoryType=_factoryType)
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/test/hordify test - SelfFactories-out.xml')
+    wgmap.save_map_to_file(data_path('test/hordify test - SelfFactories-out.xml'))
 
 
 def setupDFMap():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/darkness falls/Darkness Falls.xml')
+    wgmap.load_map_from_file(data_path('darkness falls/Darkness Falls.xml'))
 
     targetList = ["Kill Factory 1", "Kill Factory 2", "Kill Factory 3", "Kill Factory 4", "Kill Factory 5",
                   "Kill Factory 6"]
@@ -3032,12 +3033,12 @@ def setupDFMap():
             name = "KeepAlive-" + wt + "-" + target
             wgmap.addContinent(name, tempList, 1, wgmap.getTerritoryIDFromName(target), "AutoCapture")
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/darkness falls/Darkness Falls-out.xml', False)
+    wgmap.save_map_to_file(data_path('darkness falls/Darkness Falls-out.xml'), False)
 
 
 def setupTrivialPursuit():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Trivial Pursuit/Trivial Pursuit(7).xml')
+    wgmap.load_map_from_file(data_path('Trivial Pursuit/Trivial Pursuit(7).xml'))
     Players = ["1", "2", "3", "4", "5", "6", "7", "8"]
     Pies = frozenset(["A", "B", "C", "D", "E", "F"])
 
@@ -3151,12 +3152,12 @@ def setupTrivialPursuit():
                 #  targetID = wgmap.getTerritoryIDFromName("Player "+player2 + " Pie "+pie)
                 # wgmap.addBorder(pid,targetID,borderType="View Only")
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/Trivial Pursuit/Trivial Pursuit-out.xml')
+    wgmap.save_map_to_file(data_path('Trivial Pursuit/Trivial Pursuit-out.xml'))
 
 
 def setupLizardEscher():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/ESCHER/Lizard Tesselations - M.C. Escher.xml')
+    wgmap.load_map_from_file(data_path('ESCHER/Lizard Tesselations - M.C. Escher.xml'))
     targetIDList = []
     targetIDList.append(wgmap.getTerritoryIDFromName("L1"))
     targetIDList.append(wgmap.getTerritoryIDFromName("L102"))
@@ -3168,12 +3169,12 @@ def setupLizardEscher():
 
     wgmap.addEliminationCombinationContinents(targetIDList, 3, continentSuffix="_Elimination")
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/ESCHER/Lizard Tesselations - M.C. Escher-out.xml')
+    wgmap.save_map_to_file(data_path('ESCHER/Lizard Tesselations - M.C. Escher-out.xml'))
 
 
 def setupDiatoms():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/diatoms/Diatoms(7).xml')
+    wgmap.load_map_from_file(data_path('diatoms/Diatoms(7).xml'))
     triangleTerritories = wgmap.getTerritoryIDsFromNameRegex("^T")
     rhombusTerritories = wgmap.getTerritoryIDsFromNameRegex("^R")
     hexagonTerritories = wgmap.getTerritoryIDsFromNameRegex("^H")
@@ -3256,7 +3257,7 @@ def setupDiatoms():
 
     wgmap.DOM = newDOM
 
-    wgmap.save_map_to_file('//DISKSTATION/data/wargear development/diatoms/Diatoms-out.xml')
+    wgmap.save_map_to_file(data_path('diatoms/Diatoms-out.xml'))
 
 
 def loadDirectedGraphFromDOM(wgmap):
@@ -3320,11 +3321,11 @@ def createWGImageMetric(wgmap, metric, boardImage, outputImage):
 
 
 def createNetworkStatisticsForSeveralMaps():
-    mapdata = ['//DISKSTATION/data/wargear development/networkx/Simple World',
-               '//DISKSTATION/data/wargear development/networkx/Hoarding LEGO',
+    mapdata = [data_path('networkx/Simple World'),
+               data_path('networkx/Hoarding LEGO'),
 
-               '//DISKSTATION/data/wargear development/networkx/RandomMaze16x16E',
-               '//DISKSTATION/data/wargear development/networkx/RandomMaze16x16A'
+               data_path('networkx/RandomMaze16x16E'),
+               data_path('networkx/RandomMaze16x16A')
                ]
 
     for mapdatum in mapdata:
@@ -3334,8 +3335,12 @@ def createNetworkStatisticsForSeveralMaps():
         createNetworkStatistics(inXML, boardImage)
 
 
-def createNetworkStatistics(inXML='//DISKSTATION/data/wargear development/Maze/RandomMaze16x16B.xml',
-                            boardImage="//DISKSTATION/data/wargear development/Maze/RandomMaze16x16B-Board.png"):
+def createNetworkStatistics(inXML, boardImage):
+    '''
+    Compute network metrics for the board in inXML, and draw each one over boardImage
+    (a PNG of the board), saved next to it as <boardImage minus "png"><metric>.png.
+    If boardImage can't be drawn on, each metric is printed instead.
+    '''
     # print(sys.path
     wgmap = WGMap()
     wgmap.load_map_from_file(inXML)
@@ -3429,7 +3434,7 @@ def isTwoSets(cards):
 
 
 def testNewWorldConstant():
-    inXML = '//DISKSTATION/data/wargear development/TheNewWorld/berickf-TheNewWorld-SmallPox - Ozy Test (1).xml'
+    inXML = data_path('TheNewWorld/berickf-TheNewWorld-SmallPox - Ozy Test (1).xml')
 
     # print(sys.path
     wgmap = WGMap()
@@ -3440,7 +3445,7 @@ def testNewWorldConstant():
     wgmap.addFixedBonusContinents(baseIDSet=territorySet, targetIDSet=territorySet, factoryType="Universal+N",
                                   factoryValue=1, baseName="SmallPox")
     wgmap.save_map_to_file(
-        '//DISKSTATION/data/wargear development/TheNewWorld/berickf-TheNewWorld-SmallPox - Ozy Test - out.xml')
+        data_path('TheNewWorld/berickf-TheNewWorld-SmallPox - Ozy Test - out.xml'))
 
 
 def twoSetsInSixCards():
@@ -3460,20 +3465,20 @@ def twoSetsInSixCards():
 
 def setupJanuary6():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/January 6, 2021/January 6, 2021(6).xml')
+    wgmap.load_map_from_file(data_path('January 6, 2021/January 6, 2021(6).xml'))
     wgmap.hordify(1, "", r"\[O\]", r"\[O\]")
     wgmap.hordify(2, "", r"\[I\]", r"\[I\]")
     wgmap.addViewBordersToNeighbors(3,r"\[I\]",r"\[I\]")
     wgmap.addViewBordersToNeighbors(3,r"\[O\]",r"\[O\]")
     wgmap.save_map_to_file(
-        '//DISKSTATION/data/wargear development/January 6, 2021/January6.xml', True)
+        data_path('January 6, 2021/January6.xml'), True)
 
 def setupHexField():
     wgmap = WGMap()
-    wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Hex Field/Hex Field.xml')
+    wgmap.load_map_from_file(data_path('Hex Field/Hex Field.xml'))
     wgmap.addViewBordersToNeighbors(2)
     wgmap.save_map_to_file(
-        '//DISKSTATION/data/wargear development/Hex Field/Hex Field-View.xml', True)
+        data_path('Hex Field/Hex Field-View.xml'), True)
 
 
 if __name__ == '__main__':

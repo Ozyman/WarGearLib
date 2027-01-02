@@ -7,6 +7,7 @@ import logging
 import time
 from pathlib import Path
 from collections import defaultdict
+from wargearlib.paths import data_path
 
 
 
@@ -502,19 +503,19 @@ def generate_territory_xml(
 
 if __name__ == "__main__":
     # Example usage
-    #input_png = r"C:\Users\paul\Desktop\wargear development\midwest\Mid_West_board_1.png"   # Replace with your PNG file
+    #input_png = data_path('midwest/Mid_West_board_1.png')   # Replace with your PNG file
     #timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
     #output_xml = f"territories_{timestamp}.xml"
 
     #generate_territory_xml(input_png, output_xml, preview_file="centroids.png")
 
 
-    image_path = r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\117AD_board_cleanedup.png"
-    territory_xml_in = r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\117 AD.xml"
-    territory_xml_out = r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\117AD-out.xml"
-    save_labeled_image_path = r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\117AD_board_labeled.png"
-    save_adjacency_image_path = r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\117AD_board_adjacency.png"
-    log_file= r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\117AD.log"
+    image_path = data_path('Roman Empire - ChatGPT/117AD_board_cleanedup.png')
+    territory_xml_in = data_path('Roman Empire - ChatGPT/117 AD.xml')
+    territory_xml_out = data_path('Roman Empire - ChatGPT/117AD-out.xml')
+    save_labeled_image_path = data_path('Roman Empire - ChatGPT/117AD_board_labeled.png')
+    save_adjacency_image_path = data_path('Roman Empire - ChatGPT/117AD_board_adjacency.png')
+    log_file= data_path('Roman Empire - ChatGPT/117AD.log')
     extract_borders_from_outline(
         image_path,
         territory_xml_in,

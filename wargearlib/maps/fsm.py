@@ -11,6 +11,7 @@ from math import floor, ceil, sqrt, sin, cos, fabs
 import string
 
 from wargearlib.general import WGMap
+from wargearlib.paths import data_path
       
 class FSMWGMap(WGMap):
   """
@@ -293,11 +294,11 @@ class FSMWGMap(WGMap):
        
 def setupFSMMap():
   wgmap = FSMWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Finite State Machine/Finite State Machine(6).xml')
-  #wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/LEGO/Hoarding LEGO.xml')
+  wgmap.load_map_from_file(data_path('Finite State Machine/Finite State Machine(6).xml'))
+  #wgmap.loadMapFromFile(data_path('LEGO/Hoarding LEGO.xml'))
 
   wgmap.doFullSetup()
-  wgmap.save_map_to_file('//DISKSTATION/data/wargear development/Finite State Machine/out.xml', False)
+  wgmap.save_map_to_file(data_path('Finite State Machine/out.xml'), False)
  
 
 

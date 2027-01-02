@@ -44,6 +44,26 @@ Board scripts run as modules:
 python -m wargearlib.maps.maze
 ```
 
+### Data folder
+
+The board scripts read and write files in a "wargear development" folder, through `data_path()`:
+
+```python
+from wargearlib.paths import data_path
+
+board.load_map_from_file(data_path("Maze/Random Mazes.xml"))
+```
+
+By default that folder is this repository's `resources/`, so scripts run from a clone with no setup. To use another copy, such as a network share, set `WARGEAR_DATA_DIR`:
+
+```bash
+export WARGEAR_DATA_DIR="/Volumes/data/wargear development"
+```
+
+On Windows (PowerShell): `$env:WARGEAR_DATA_DIR = "\\server\share\wargear development"`.
+
+Scripts save their output next to their input, so a run shows up in `git status` as new or changed files under `resources/`.
+
 ## Tests
 
 ```bash

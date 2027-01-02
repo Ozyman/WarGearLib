@@ -12,6 +12,7 @@ import string
 # import ImageFont, ImageDraw
 
 from wargearlib.general import SquareGridWGMap, WGMap
+from wargearlib.paths import data_path
 
 class KnightWGMap(SquareGridWGMap):
   """
@@ -848,7 +849,7 @@ class KnightWGMap(SquareGridWGMap):
     # add some text  
     #draw = ImageDraw.Draw(im)
     # use a truetype font
-    #font = ImageFont.truetype("//BHO/data/wargear development/scripts/nayla.ttf", 15)
+    #font = ImageFont.truetype(data_path('scripts/nayla.ttf'), 15)
 
     #draw.text((10, 25), "TESETING world TSETING", font=font)
 
@@ -898,102 +899,102 @@ class KnightWGMap(SquareGridWGMap):
 def addKnightViewBorders():
   wgmap = WGMap()
   
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 20x20 - Random.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 20x20 - Random.xml'))
   wgmap.addViewBordersToNeighbors(2)
-  wgmap.save_map_to_file('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 20x20 - Random - Out.xml', False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 20x20 - Random - Out.xml'), False)
   
 
   '''
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 25x4 - Random.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 25x4 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 25x4 - Random - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 25x4 - Random - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 26x6 - Stripes.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 26x6 - Stripes.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 26x6 - Stripes - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 26x6 - Stripes - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 25x6 - Random.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 25x6 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 25x6 - Random.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 25x6 - Random.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 20x21 - Cells.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 20x21 - Cells.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 20x21 - Cells - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 20x21 - Cells - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 20x20 - Snake.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 20x20 - Snake.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 20x20 - Snake - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 20x20 - Snake - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 19x19 - Grid.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 19x19 - Grid.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 19x19 - Grid - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 19x19 - Grid - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Stripes.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Stripes.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Stripes - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Stripes - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Snake.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Snake.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Snake - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Snake - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Random.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Random - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Random - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Grid.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Grid.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Grid - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Grid - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x15 - Cells.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x15 - Cells.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x15 - Cells - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 16x15 - Cells - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 13x13 - Grid.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 13x13 - Grid.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 13x13 - Grid - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 13x13 - Grid - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 12x12 - Snake.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Snake.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 12x12 - Snake - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Snake - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 12x12 - Random.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 12x12 - Random - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Random - Out.xml'),False)
   
-  wgmap.loadMapFromFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 10x10 - Random.xml')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 10x10 - Random.xml'))
   wgmap.addViewBordersTo2Neighbors()
-  wgmap.saveMapToFile('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 10x10 - Random - Out.xml',False)
+  wgmap.save_map_to_file(data_path('Knights Tour/Knights Tour NxN - 10x10 - Random - Out.xml'),False)
   '''
 
 def createRandomKnightTour():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knight\'s Tour(1).xml')
-  #  wgmap.setKnightIcons('//DISKSTATION/data/wargear development/Knights Tour/WhiteKnightIcon34.png',
-  #                     '//DISKSTATION/data/wargear development/Knights Tour/BlackKnightIcon34.png')
+  wgmap.load_map_from_file(data_path("Knights Tour/Knight's Tour(1).xml"))
+  #  wgmap.setKnightIcons(data_path('Knights Tour/WhiteKnightIcon34.png'),
+  #                     data_path('Knights Tour/BlackKnightIcon34.png'))
 
-  wgmap.setKnightIcons('//DISKSTATION/data/wargear development/Knights Tour/Parquet1.png',
-                       '//DISKSTATION/data/wargear development/Knights Tour/Parquet2.png')
+  wgmap.setKnightIcons(data_path('Knights Tour/Parquet1.png'),
+                       data_path('Knights Tour/Parquet2.png'))
 
 
-  wgmap.setMoreKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png'
+  wgmap.setMoreKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png')
                             )
-  wgmap.setMoreerKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/DeadKnightLight.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/DeadKnightDark.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png'                    
+  wgmap.setMoreerKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/DeadKnightLight.png'),
+                            data_path('Knights Tour/DeadKnightDark.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png')                    
                             )
-  wgmap.setMoreerKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png' ,                            
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png'                  
+  wgmap.setMoreerKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png') ,                            
+                            data_path('Knights Tour/WoodBlack45.png'),
+                            data_path('Knights Tour/WoodWhite45.png')                  
                             )
   wgmap.rows = 16
   wgmap.cols = 32
@@ -1001,7 +1002,7 @@ def createRandomKnightTour():
   numAttempts = 0
   while (numAttempts < 200):  
     if (wgmap.createRandomGame(
-        "//DISKSTATION/data/wargear development/Knights Tour/KnightsTour")):
+        data_path('Knights Tour/KnightsTour'))):
       print("succesfully created a map :^) after", numAttempts+1,"attempts")
       break
     else:
@@ -1012,22 +1013,22 @@ def createCellsKnightTour():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
   
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knight\'s Tour(1).xml')
-  wgmap.setMoreerKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png' ,                            
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png'                  
+  wgmap.load_map_from_file(data_path("Knights Tour/Knight's Tour(1).xml"))
+  wgmap.setMoreerKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png') ,                            
+                            data_path('Knights Tour/WoodBlack45.png'),
+                            data_path('Knights Tour/WoodWhite45.png')                  
                             )
 
   wgmap.rows = 12
   wgmap.cols = 24
  
-  if wgmap.createFunctionGame("//DISKSTATION/data/wargear development/Knights Tour/KnightsTour",
+  if wgmap.createFunctionGame(data_path('Knights Tour/KnightsTour'),
                               wgmap.placeCells):    
 #  if (wgmap.createCellsGame(
-#      "//BHO/data/wargear development/Knights Tour/KnightsTour")):
+#      data_path('Knights Tour/KnightsTour'))):
     print("succesfully created a map :^)")
   else:
     print("map creation failed. :^( ")
@@ -1035,16 +1036,16 @@ def createCellsKnightTour():
 def createVerticalStripesKnightsTour():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 16x16 - Stripes.xml')
-  wgmap.setKnightIcons('//DISKSTATION/data/wargear development/Knights Tour/WhiteKnightIcon34.png',
-                       '//DISKSTATION/data/wargear development/Knights Tour/BlackKnightIcon34.png')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 16x16 - Stripes.xml'))
+  wgmap.setKnightIcons(data_path('Knights Tour/WhiteKnightIcon34.png'),
+                       data_path('Knights Tour/BlackKnightIcon34.png'))
 
   wgmap.rows = 16
   wgmap.cols = 16
   numAttempts = 0
   while (numAttempts < 20):
     if (wgmap.createFunctionGame(
-                                 "//DISKSTATION/data/wargear development/Knights Tour/KnightsTour",wgmap.placeRandomVerticalStripes)):
+                                 data_path('Knights Tour/KnightsTour'),wgmap.placeRandomVerticalStripes)):
       print("succesfully created a map :^) after", numAttempts+1,"attempts")
       break
     else:
@@ -1055,9 +1056,9 @@ def createVerticalStripesKnightsTour():
 def createSnakesGame():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knights Tour NxN - 20^2 - Random Snake.xml')
-  wgmap.setKnightIcons('//DISKSTATION/data/wargear development/Knights Tour/WhiteKnightIcon34.png',
-                       '//DISKSTATION/data/wargear development/Knights Tour/BlackKnightIcon34.png')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 20^2 - Random Snake.xml'))
+  wgmap.setKnightIcons(data_path('Knights Tour/WhiteKnightIcon34.png'),
+                       data_path('Knights Tour/BlackKnightIcon34.png'))
 
   wgmap.rows = 20
   wgmap.cols = 20
@@ -1065,7 +1066,7 @@ def createSnakesGame():
   numAttempts = 0
   while (numAttempts < 20):
     if (wgmap.createFunctionGame(
-                                 "//BHO/data/wargear development/Knights Tour/KnightsTour",wgmap.placeRandomSnake)):
+                                 data_path('Knights Tour/KnightsTour'),wgmap.placeRandomSnake)):
       print("succesfully created a map :^) after", numAttempts+1,"attempts")
       break
     else:
@@ -1075,13 +1076,13 @@ def createSnakesGame():
 def createFunctionCellGame():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knight\'s Tour(1).xml')
-  wgmap.setMoreerKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png' ,                            
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png'                  
+  wgmap.load_map_from_file(data_path("Knights Tour/Knight's Tour(1).xml"))
+  wgmap.setMoreerKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png') ,                            
+                            data_path('Knights Tour/WoodBlack45.png'),
+                            data_path('Knights Tour/WoodWhite45.png')                  
                             )
 
   wgmap.rows = 11
@@ -1090,7 +1091,7 @@ def createFunctionCellGame():
   numAttempts = 0
   while (numAttempts < 30):
     if (wgmap.createFunctionGame(
-                                 "//DISKSTATION/data/wargear development/Knights Tour/KnightsTour",wgmap.placeCells)):
+                                 data_path('Knights Tour/KnightsTour'),wgmap.placeCells)):
       print("succesfully created a map :^) after", numAttempts+1,"attempts")
       break
     else:
@@ -1100,13 +1101,13 @@ def createFunctionCellGame():
 def createFunctionFourSquareGame():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knight\'s Tour(1).xml')
-  wgmap.setMoreerKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png' ,                            
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png'                  
+  wgmap.load_map_from_file(data_path("Knights Tour/Knight's Tour(1).xml"))
+  wgmap.setMoreerKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png') ,                            
+                            data_path('Knights Tour/WoodBlack45.png'),
+                            data_path('Knights Tour/WoodWhite45.png')                  
                             )
 
   wgmap.rows = 15
@@ -1115,7 +1116,7 @@ def createFunctionFourSquareGame():
   numAttempts = 0
   while (numAttempts < 30):
     if (wgmap.createFunctionGame(
-                                 "//DISKSTATION/data/wargear development/Knights Tour/KnightsTour",wgmap.placeFourSquare)):
+                                 data_path('Knights Tour/KnightsTour'),wgmap.placeFourSquare)):
       print("succesfully created a map :^) after", numAttempts+1,"attempts")
       break
     else:
@@ -1125,13 +1126,13 @@ def createFunctionFourSquareGame():
 def createStripesGame():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/Knight\'s Tour(1).xml')
-  wgmap.setMoreerKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png' ,                            
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png'                  
+  wgmap.load_map_from_file(data_path("Knights Tour/Knight's Tour(1).xml"))
+  wgmap.setMoreerKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png') ,                            
+                            data_path('Knights Tour/WoodBlack45.png'),
+                            data_path('Knights Tour/WoodWhite45.png')                  
                             )
 
   wgmap.rows = 16
@@ -1140,7 +1141,7 @@ def createStripesGame():
   numAttempts = 0
   while (numAttempts < 30):
     if (wgmap.createFunctionGame(
-                                 "//DISKSTATION/data/wargear development/Knights Tour/KnightsTour",wgmap.placeStripes)):
+                                 data_path('Knights Tour/KnightsTour'),wgmap.placeStripes)):
       print("succesfully created a map :^) after", numAttempts+1,"attempts")
       break
     else:
@@ -1149,13 +1150,13 @@ def createStripesGame():
     
 def createStringGame():
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//DISKSTATION/data/wargear development/Knights Tour/KnightsTour.xml')
-  wgmap.setMoreerKnightIcons( '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightLightWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/PlayerKnightDarkWood45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png' ,                            
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodBlack45.png',
-                            '//DISKSTATION/data/wargear development/Knights Tour/WoodWhite45.png'                  
+  wgmap.load_map_from_file(data_path('Knights Tour/KnightsTour.xml'))
+  wgmap.setMoreerKnightIcons( data_path('Knights Tour/PlayerKnightLightWood45.png'),
+                            data_path('Knights Tour/PlayerKnightDarkWood45.png'),
+                            data_path('Knights Tour/WoodWhite45.png'),
+                            data_path('Knights Tour/WoodBlack45.png') ,                            
+                            data_path('Knights Tour/WoodBlack45.png'),
+                            data_path('Knights Tour/WoodWhite45.png')                  
                             )
 
   knightString = """\
@@ -1209,7 +1210,7 @@ _______K________KKK_K______KKKKK
 _______K_________K____________K_
 """
   if (wgmap.createStringGame(
-                                 "//DISKSTATION/data/wargear development/Knights Tour/KnightsTour",knightString)):
+                                 data_path('Knights Tour/KnightsTour'),knightString)):
       print("succesfully created a map :^)")
   else:
       print("map creation failed. :^(")
@@ -1220,9 +1221,9 @@ _______K_________K____________K_
 def createGridGame():
   ''' Create a Knight Tour's map '''
   wgmap = KnightWGMap()
-  wgmap.load_map_from_file('//BHO/data/wargear development/Knights Tour/Knights Tour NxN - 12x12 - Grid.xml')
-  wgmap.setKnightIcons('//BHO/data/wargear development/Knights Tour/WhiteKnightIcon34.png',
-                       '//BHO/data/wargear development/Knights Tour/BlackKnightIcon34.png')
+  wgmap.load_map_from_file(data_path('Knights Tour/Knights Tour NxN - 12x12 - Grid.xml'))
+  wgmap.setKnightIcons(data_path('Knights Tour/WhiteKnightIcon34.png'),
+                       data_path('Knights Tour/BlackKnightIcon34.png'))
 
   wgmap.rows = 13
   wgmap.cols = 13
@@ -1230,7 +1231,7 @@ def createGridGame():
   numAttempts = 0
   while (numAttempts < 1):
     if (wgmap.createFunctionGame(
-                                 "//BHO/data/wargear development/Knights Tour/KnightsTour",wgmap.placeGrid)):
+                                 data_path('Knights Tour/KnightsTour'),wgmap.placeGrid)):
       print("succesfully created a map :^) after", numAttempts+1,"attempts")
       break
     else:

@@ -16,9 +16,8 @@ IMAGING_REQUIREMENTS = {
     "wargearlib.imaging.remove_borders_and_recolor": ["numpy", "matplotlib", "skimage"],
 }
 
-KNOWN_IMPORT_FAILURES = {
-    "wargearlib.imaging.find_neighbors": "#10/#13: runs code with a hard-coded C:\\Users path at import time",
-}
+# Modules that can't be imported yet, with the issue number: {"wargearlib.x": "#NN: why"}.
+KNOWN_IMPORT_FAILURES = {}
 
 
 def test_found_all_modules():

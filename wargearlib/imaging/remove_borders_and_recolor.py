@@ -15,6 +15,7 @@ from skimage import io, color, morphology, measure
 from skimage.segmentation import relabel_sequential
 import random
 import logging
+from wargearlib.paths import data_path
 
 logging.basicConfig(level=logging.DEBUG, format="%(asctime)s | %(levelname)s | %(message)s")
 
@@ -223,8 +224,8 @@ def remove_borders_and_recolor_random(
     return rgb, labels, palette
 
 if __name__ == "__main__":
-    image_path = r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\117AD_two_colors.png"  # <-- your black/white map file
-    save_path=r"C:\Users\paul\Desktop\wargear development\Roman Empire - ChatGPT\roman_map_colored.png"
+    image_path = data_path('Roman Empire - ChatGPT/117AD_two_colors.png')  # <-- your black/white map file
+    save_path=data_path('Roman Empire - ChatGPT/roman_map_colored.png')
     #rgb, labels, color_map, adj = remove_borders_and_recolor(image_path)
    # io.imsave(save_path, rgb)
     logging.info("Saved: roman_map_colored.png")
